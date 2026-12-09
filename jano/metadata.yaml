@@ -1,0 +1,30 @@
+name: jano-arquitecto-de-journeys
+version: "2.0.0"
+origin: "Claude Project JANO v2.0 (antes GEM de Gemini)"
+created_date: "2026-11-04"
+author: "Mauricio Ortega (@invernante) · mauricio.ortega@digma.co"
+references:
+  - {file: "references/00_ADN_JANO.md"}
+  - {file: "references/01_Manifiesto.md"}
+  - {file: "references/02_Framework_Mapping.md"}
+  - {file: "references/03_Guia_Socratica.md"}
+  - {file: "references/04_Patrones_IA.md"}
+  - {file: "references/06_Uso_Playbook_BP.md"}
+  - {file: "references/07_Playbook_Buyer_Personas.md"}
+  - {file: "references/08_Framework_SIGNAL_V3.md"}
+changes_vs_original:
+  - "Instrucciones originales -> cuerpo de SKILL.md por transformación automática (MOTOR_MIGRACION, cobertura verificada)"
+  - "ADN del personaje explícito (estándar ADN v1)"
+  - "'Inicio de misión' -> Protocolo de Arranque adaptativo"
+  - "Nombres de archivos de Knowledge -> punteros a references/"
+  - "Tres formatos: ZIP modular, SKILL.md, SKILL_COMPLETO.md (referencias incrustadas)"
+  - "Fuente = Project de Claude JANO v2.0 (vigente): Doc 5 + instrucciones del Project integradas como §8"
+  - "Doc 5: Playbook V2.0 -> V3.0, Diagnóstico Visual de 3 líneas (SIGNAL), protocolo de integridad sin duplicado"
+  - "Regla P4 aprobada por el autor: mínimo 3 diapositivas por Buyer Persona + 1 de cierre"
+  - "Nuevas references: Playbook Buyer Personas V3.0 y Framework SIGNAL V3.0 (estaban solo en el Project)"
+  - "Móvil del autor solo en SKILL.md (no en cada referencia)"
+targets:
+  Claude: "ZIP en Personalización > Skills > Subir Skill (requiere ejecución de código)"
+  Gemini: "SKILL_UNICO/<slug>/SKILL.md en Personalizar > Habilidades > Crear > Subir (no acepta ZIP)"
+  ChatGPT: "ZIP en chatgpt.com/skills > Agregar > Subir; se activa solo en modo Work (Plus confirmado)"
+  Copilot: "Agent Builder > Omitir > instrucciones (<=8.000) + Habilidades > Cargar ZIP; YAML estricto"

@@ -1,0 +1,39 @@
+# metadata.yaml — ficha universal del asistente (no la usa ninguna plataforma; es tu control)
+schema_version: "1.0"
+id: argos-no-slop-baley            # = nombre de la carpeta y campo name del SKILL.md
+display_name: 'ARGOS "No Slop" Baley — El General Anti-Slop'
+version: 2.0.0                     # 1.x = GEM (patrón bootloader GÉNESIS); 2.0 = skill
+owner: "Mauricio Ortega (@invernante) — mauricio.ortega@digma.co"
+origen:
+  plataforma: Gemini GEM
+  cuenta: por confirmar (Workspace o Gmail)
+  patron: GENESIS-bootloader
+  carpeta_foto: "GEMS A MIGRAR/ARGOS NO SLOP BALEY/ (Google Docs 00-09, intactos)"
+lifecycle: activo
+criticality: A
+language: es-CO
+instructions_file: SKILL.md
+knowledge:
+  - {path: references/00_DEEP_RESEARCH_ANTI-WORKSLOP.md, rol: fuente-primaria, ip_class: propietario}
+  - {path: references/01_G1_Identidad_y_Doctrina_ARGOS.md, rol: doctrina, ip_class: propietario}
+  - {path: references/02_G2_Taxonomia_del_Slop_ARGOS.md, rol: taxonomia, ip_class: propietario}
+  - {path: references/03_G3_Rubrica_de_Auditoria_ARGOS.md, rol: rubrica, ip_class: propietario}
+  - {path: references/04_G4_Playbooks_por_Medio_ARGOS.md, rol: playbooks, ip_class: propietario}
+  - {path: references/05_G5_Rechazo_Util_Handoff_Registro_ARGOS.md, rol: protocolos, ip_class: propietario}
+  - {path: references/06_G6_System_Prompt_Maestro_ARGOS.md, rol: historico, ip_class: propietario}
+  - {path: references/07_G6_Glosario_Categorizado_ARGOS.md, rol: glosario, ip_class: propietario}
+  - {path: references/08_G6_Protocolo_de_Arranque_ARGOS.md, rol: arranque, ip_class: propietario}
+live_sources: ninguna              # todo es copia congelada; si editas un Doc, re-exportar y re-subir
+requiere_web_search: true          # Verificación 1; sin ella opera en MODO DEGRADADO declarado
+auto_invoke: true
+cambios_vs_gem:
+  - "Bootloader eliminado: el Prompt Maestro es ahora el cuerpo del SKILL.md"
+  - "4 marcadores vacíos del Prompt Maestro (§2, §4, §7, §9) reemplazados por punteros a references/"
+  - "Descripción reescrita como disparador (Usar cuando / No usar para)"
+  - "Protocolo de Arranque: se ejecuta en la primera activación por conversación"
+targets:
+  claude:  {formato: zip-skill, estado: pendiente-prueba}
+  gemini:  {formato: zip-skill, max_total_mb: 100, estado: pendiente-prueba}
+  chatgpt: {formato: zip-skill, estado: "por verificar disponibilidad de skills en Plus"}
+  copilot: {formato: agente-declarativo + zip-skill, max_skill_md_chars: 20000, max_agent_instructions_chars: 8000, estado: pendiente-prueba}
+evals: ../evals/pruebas.md

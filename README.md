@@ -1,0 +1,78 @@
+# 🧟 digma-marketing-stack — El Frankenstein de .digma.
+
+*[English below](#english)*
+
+**Un sistema de asistentes de IA, cosidos entre sí, para que cualquier empresa o persona tenga un sitio web de primera, que la encuentren en Google y en las IAs, y que funcione después de publicado.** Gratis y open source.
+
+Diseñado por **Mauricio Ortega** (.digma. · [@invernante](https://bit.ly/invernante)), con más de 25 años en marketing digital.
+
+## El recorrido: de "tengo un negocio" a "tengo una web que vende"
+
+```mermaid
+flowchart LR
+    A[🎅 JANO<br/>¿A quién le hablo?] --> B[🗝️ Laura Gate<br/>¿Qué vendo y por qué no se vende?]
+    B --> C[🏰 Avalon Gate<br/>Construye la web]
+    C --> D[🦈 REMOR-IA<br/>Que te encuentren en Google y en las IAs]
+    D --> E[📺 Kubrick Kusama<br/>Cómo repartir la pauta]
+    E --> F[❤️‍🩹 Jane Triage<br/>Atender los comentarios]
+    S[📐 SIGNAL V3.0<br/>Piezas gráficas y presentaciones] -.-> C
+    S -.-> E
+    G[🚯 Argos<br/>Nada sale con slop] -.revisa cada entrega.-> C
+    G -.-> D
+    G -.-> F
+    H[🩺 Salud del Chat<br/>Que el chat no se muera] -.acompaña todo el camino.-> A
+```
+
+| Paso | Asistente | Qué te entrega |
+| --- | --- | --- |
+| 1 | [🎅 JANO](jano/) | Buyer Personas, Customer Journey y Service Blueprint de tu marca |
+| 2 | [🗝️ Laura Gate](laura-gate/) | Un dossier de tu producto: qué vendes, a quién y dónde se cae la venta |
+| 3 | [🏰 Avalon Gate](avalon-gate/) | La landing page lista para publicar, con medición y SEO/AEO/GEO |
+| 4 | [🦈 REMOR-IA](remor-ia/) | Plan para aparecer en Google y en respuestas de IA en días |
+| 5 | [📺 Kubrick Kusama](kubrick-kusama/) | Plan de medios: cómo repartir tu presupuesto de pauta |
+| 6 | [❤️‍🩹 Jane Triage](jane-triage/) | Clasificación y respuesta sugerida a comentarios y reseñas |
+| Siempre | [📐 SIGNAL V3.0](signal-v3/) | Prompts para piezas gráficas, presentaciones e infografías sin slop |
+| Siempre | [🚯 Argos No Slop Baley](argos-no-slop-baley/) | Auditoría de calidad antes de publicar cualquier cosa |
+| Siempre | [🩺 Salud del Chat](diagnostico-integridad/) | Aviso de cuándo el chat se está degradando y hay que cambiar |
+| Extra | [🐕‍🦺 Jarvis Leonardo Cerbero](jarvis-leonardo-cerbero/) | Si todavía es una idea: validarla, prototiparla y pitchearla |
+
+Cada asistente funciona solo, pero juntos son el Frankenstein: la salida de uno es la entrada del siguiente.
+
+## Caso real: Academia Musical Jorge Villamil
+
+*(Próximamente: cómo se construyó la web de la academia del profe Fernando pasando por este recorrido.)*
+
+## Caso real
+
+Mira cómo se usó con la [Academia Musical Jorge Villamil](demo/academia-jorge-villamil/README.md) en Bogotá: [academiamusicaljorgevillamil.com](https://academiamusicaljorgevillamil.com/).
+
+## Cómo empezar
+
+1. Instala los asistentes que necesites (cada carpeta tiene su README con instrucciones para Claude, ChatGPT, Gemini o cualquier IA).
+2. Empieza por JANO o, si ya conoces bien a tu cliente, por Laura Gate.
+3. Lleva el resultado de cada paso al siguiente.
+
+## Metodología
+
+Todos están construidos con el **Modelo de Charla V2.1** (basado en el modelo desarrollado por Benjamín Cordero) y la metodología **VIRGILIO** de ingeniería de contexto, con reglas anti-slop: no inventar cifras, declarar fuentes y separar dato de estimación.
+
+## Contribuir
+
+¿Lo usaste en clase o en tu empresa y lo mejoraste? Abre un *issue* o un *pull request*: casos por sector, traducciones, nuevos playbooks y pruebas son bienvenidos. Este proyecto quiere crecer con estudiantes y colegas.
+
+## Licencia
+
+Licencia [CC BY 4.0](LICENSE): úsalo, cópialo y adáptalo para lo que quieras, incluso comercialmente, siempre que des crédito a **Mauricio Ortega (.digma.)**.
+
+---
+
+<a id="english"></a>
+## English
+
+**digma-marketing-stack** is a set of AI assistants stitched together ("the Frankenstein") so any business or person can get a first-class website that people and AI search engines can find, and that keeps working after launch. Free and open source.
+
+The journey: **JANO** (who am I talking to?) → **Laura Gate** (what am I selling?) → **Avalon Gate** (builds the landing page) → **REMOR-IA** (get found on Google and in AI answers) → **Kubrick Kusama** (media plan) → **Jane Triage** (handle comments). **SIGNAL V3.0**, **Argos** (anti-slop audit) and **Salud del Chat** (chat health) support every step. **Cerbero** helps if you only have an idea.
+
+Each folder is an installable skill for Claude, ChatGPT, Gemini or any AI, with a bilingual README. The assistants speak Spanish by default. Designed by Mauricio Ortega (.digma. · @invernante). Contributions welcome. Real case: [Jorge Villamil Music Academy demo](demo/academia-jorge-villamil/README.md).
+
+**License:** [CC BY 4.0](LICENSE). Use, copy and adapt it for any purpose, even commercially, as long as you credit **Mauricio Ortega (.digma.)**.

@@ -1,0 +1,115 @@
+{
+  "contrato": "laura-gate->avalon-gate",
+  "version_contrato": "1.1",
+  "producto": {
+    "nombre": "New Corp S.A.S. (ficticio)",
+    "que_vende": "Suscripción mensual de café de especialidad colombiano",
+    "industria": "Alimentos y bebidas, D2C",
+    "modelo": "D2C",
+    "precio_visible": null
+  },
+  "coordenadas_avalon": {
+    "c1_industria_negocio": {
+      "valor": "Suscripción D2C de café de especialidad",
+      "estado": "dato"
+    },
+    "c2_objetivo_conversion": {
+      "valor": "Iniciar la suscripción del primer mes",
+      "estado": "dato"
+    },
+    "c3_publico_temperatura": {
+      "publico": "Adultos urbanos que toman café en casa",
+      "temperatura": null,
+      "estado": "inferencia"
+    },
+    "c4_canal_captacion": {
+      "valor": null,
+      "estado": "pendiente"
+    },
+    "c5_marca": {
+      "valor": null,
+      "estado": "pendiente"
+    },
+    "c6_nivel_medicion": {
+      "valor": null,
+      "estado": "pendiente"
+    }
+  },
+  "senales_para_marco_copy": {
+    "conoce_el_problema": "mixto",
+    "tipo_decision": "mixto",
+    "decisor": "individuo"
+  },
+  "falla_cliente": {
+    "en_palabras_del_cliente": [
+      "[EJEMPLO] expresión textual del cliente"
+    ],
+    "estado": "inferencia"
+  },
+  "fuga_venta": {
+    "aplica": false,
+    "punto": null,
+    "estado": "pendiente"
+  },
+  "hallazgos": [
+    {
+      "id": "H1",
+      "pregunta": 3,
+      "hallazgo": "[EJEMPLO. Aquí va un hallazgo real]",
+      "fuente": "[fuente real]",
+      "fecha": "AAAA-MM-DD",
+      "muestra": "[N fuentes]",
+      "semaforo": "amarillo"
+    }
+  ],
+  "banco_mensaje": {
+    "objeciones": [
+      {
+        "objecion": "[EJEMPLO] ¿Puedo cancelar cuando quiera?",
+        "tipo": "riesgo",
+        "hallazgo_ref": "H1"
+      }
+    ],
+    "expresiones_cliente": [
+      {
+        "expresion": "[EJEMPLO]",
+        "tipo": "dolor",
+        "frecuencia": 1,
+        "hallazgo_ref": "H1"
+      }
+    ],
+    "hipotesis_titular": [
+      {
+        "texto": "[EJEMPLO] hipótesis de titular",
+        "estado": "hipotesis"
+      }
+    ]
+  },
+  "diferenciacion": {
+    "patrones_competidores": [],
+    "hueco_sostenible": {
+      "texto": null,
+      "sustento": null,
+      "semaforo": null
+    }
+  },
+  "evidencia": {
+    "existe": [],
+    "falta": [
+      "reseñas verificables",
+      "política de garantía o devolución"
+    ],
+    "no_inventar": true
+  },
+  "claims": {
+    "restricciones": [],
+    "requiere_validacion_legal": null
+  },
+  "preguntas_busqueda": [],
+  "alerta_producto": null,
+  "pendientes_para_avalon": [
+    "c4_canal_captacion",
+    "c5_marca",
+    "c6_nivel_medicion"
+  ]
+}

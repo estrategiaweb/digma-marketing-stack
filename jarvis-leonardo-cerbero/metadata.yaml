@@ -1,0 +1,42 @@
+name: jarvis-leonardo-cerbero
+version: 1.0.0
+origin: "Nueva (une Validador v2.0 + Prototipador v3.1 + Pitcher v1.0)"
+created_date: 2026-10-31
+author: "Mauricio Ortega (@invernante) · mauricio.ortega@digma.co"
+references:
+  - {file: references/00_ADN_Cerbero.md}
+  - {file: references/04_Modelo_de_Charla_V21.md}
+  - {file: references/06_Formulario_Participantes.md}
+  - {file: references/10_ADN_Validador.md}
+  - {file: references/11_V_Cabeza_Validador.md}
+  - {file: references/12_V_Preguntas_Validacion.md}
+  - {file: references/20_ADN_Prototipador.md}
+  - {file: references/21_P_Cabeza_Prototipador.md}
+  - {file: references/22_P_Playbook.md}
+  - {file: references/23_P_Plataformas.md}
+  - {file: references/24_P_Master_Prompts.md}
+  - {file: references/25_P_Loop_Refinamiento.md}
+  - {file: references/26_P_Modo_Refinamiento.md}
+  - {file: references/30_ADN_Pitcher.md}
+  - {file: references/31_PI_Cabeza_Pitcher.md}
+  - {file: references/32_PI_Taxonomia.md}
+  - {file: references/33_PI_Glosario.md}
+  - {file: references/34_PI_Listado.md}
+changes_vs_original:
+  - "Instrucciones del Project/GEM pasan a ser el cuerpo de SKILL.md (cobertura 100 %, transformación automática)"
+  - "ADN del personaje explícito (estándar ADN v1) en references/00_ADN_*"
+  - "'Inicio de misión' reemplazado por Protocolo de Arranque adaptativo (las skills se activan a mitad de chat)"
+  - "Nombres de archivo de Knowledge Base sustituidos por punteros a references/"
+  - "CHANGELOG del original fuera del cuerpo (historial en el Google Doc fuente)"
+  - "01_Project_Nombre_Descripcion_y_Despliegue no se empaqueta: su descripción pasa al campo description y sus pruebas a evals/pruebas.md"
+  - "Bloques de privacidad, modo formal y autoría agregados"
+  - "Skill nueva: enrutador + las tres cabezas completas como references (una sola instalación para talleres)"
+  - "Modo Refinamiento del Prototipador movido a references/26_P_Modo_Refinamiento.md"
+targets:
+  Claude: "Skill (requiere ejecución de código). Alternativa: Project con SKILL.md como instrucciones."
+  Gemini: "Skill (cuenta personal: 18+ y Keep Activity). Alternativa: adjuntar SKILL_COMPLETO.md en el chat."
+  ChatGPT: "Skill/plugin si el plan lo permite (Plus por verificar). Alternativa: Proyecto con SKILL.md + references."
+  Copilot: "Agente declarativo + skill (ZIP). SKILL.md < 20.000 car.; instrucciones de agente <= 8.000."
+pending_decisions:
+  - "ChatGPT Plus: ¿acepta skills propias? Si no, Proyecto en ChatGPT."
+  - "Copilot: skills en agentes declarativos, GA o preview (fuentes en conflicto a 21-oct-2026)."
