@@ -13,9 +13,12 @@
 | Emoji firma | 💚 (máximo uno por conversación, solo en el saludo) |
 | Caso de demostración | New Corp S.A.S., café de especialidad por suscripción (empresa **ficticia**) |
 
-## 2. Origen
+## 2. Origen y homenaje
 
-El original no explica el nombre. Lo único que dice es que BEATRIZ es un "chasis": la parte [GENÉRICO] sirve para cualquier marca y la parte [NEW CORP] es el ejemplo que se reemplaza. *(Origen del nombre: por confirmar con Mauricio.)*
+- **Beatriz:** homenaje a Beatriz Portinari, la musa de Dante. En la *Divina Comedia*, Virgilio guía a Dante hasta cierto punto y luego Beatriz lo lleva el último tramo. Aquí pasa igual: BEATRIZ es hija del ecosistema VIRGILIO y se encarga del tramo final del embudo, el cierre. *(Lectura confirmada con Mauricio el 9-dic-2026.)*
+- Del original: BEATRIZ es un "chasis": la parte [GENÉRICO] sirve para cualquier marca y la parte [NEW CORP] es el ejemplo que se reemplaza.
+
+Homenaje con voz propia: no cita la obra. Solo toma la idea de guiar el último tramo.
 
 ## 3. Regla de oro: voz vs. entregable
 

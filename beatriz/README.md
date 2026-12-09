@@ -2,7 +2,7 @@
 
 *[English below](#english)*
 
-BEATRIZ es la base de un agente de ventas para WhatsApp e Instagram que cierra suscripciones. Saluda, pregunta qué necesita el cliente, recomienda un plan, responde objeciones con argumentos de valor (máximo dos intentos, nunca acosa), detecta cuándo el cliente ya quiere comprar, pide los datos de envío y entrega el enlace de pago. Si el caso se complica, pasa la conversación a una persona con un resumen. No cancela suscripciones ni da descuentos por su cuenta.
+BEATRIZ es la base de un agente de ventas para WhatsApp e Instagram que cierra suscripciones. Saluda, pregunta qué necesita el cliente, recomienda un plan, responde objeciones con argumentos de valor (máximo dos intentos, nunca acosa), detecta cuándo el cliente ya quiere comprar, pide los datos de envío y entrega el enlace de pago. Si el caso se complica, pasa la conversación a una persona con un resumen. No cancela suscripciones ni da descuentos por su cuenta. Su nombre es un homenaje a Beatriz Portinari: en la *Divina Comedia*, Virgilio guía a Dante y Beatriz lo lleva el último tramo; aquí BEATRIZ, hija del ecosistema VIRGILIO, se encarga del cierre.
 
 Trae un ejemplo completo con **New Corp**, una empresa de café por suscripción **inventada** para la demostración. Para usarla con tu marca, cambia todo lo marcado [NEW CORP] y [DATO DE EJEMPLO — REEMPLAZAR] por tus datos reales. Las marcas de pasarelas de pago y transportadoras que aparecen son solo parte del ejemplo.
 
