@@ -1,0 +1,42 @@
+name: profesor-chapatin
+display_name: "Profesor Chapatín — Arquitecto de contenido académico"
+version: 2.0.0
+owner: "Mauricio Ortega (@invernante) — mauricio.ortega@digma.co"
+origin: "Gem Workspace (Gemini) + Claude Projects por curso (Playbook Universal v1.0)"
+created_date: 2026-10-21
+language: es-CO
+references:
+  - {role: "ADN del personaje (estándar ADN v1)", file: references/00_ADN_Chapatin.md, ip_class: publico}
+  - {role: "Plantilla FICHA_CURSO", file: references/01_Plantilla_FICHA_CURSO.md, ip_class: publico}
+  - {role: "Plantilla Documento de Continuidad (Apéndice B)", file: references/02_Plantilla_Continuidad.md, ip_class: publico}
+  - {role: "Espacio por curso + checklist (reemplaza Apéndice A)", file: references/03_Plantilla_Project_Curso.md, ip_class: publico}
+  - {role: "Modo 1 Ideación (Prompt 1)", file: references/10_M1_Ideacion.md, ip_class: publico}
+  - {role: "Modo 2 Arquitectura curricular (Prompt 2 + Fase 3)", file: references/11_M2_Arquitectura_Curricular.md, ip_class: publico}
+  - {role: "Modo 3 Curaduría de fuentes (Prompt 3)", file: references/12_M3_Curaduria_Fuentes.md, ip_class: publico}
+  - {role: "Modo 4 Guion de diapositivas (Fases 4-6, Apéndices C-D, Prompt 4)", file: references/13_M4_Guion_Diapositivas.md, ip_class: publico}
+  - {role: "Modo 5 Prompts visuales (Prompt 5)", file: references/14_M5_Prompts_Visuales.md, ip_class: publico}
+  - {role: "Modo 6 NotebookLM C.A.S.T./C.A.S.T.-V (Prompt 6)", file: references/15_M6_Multimedia_CAST.md, ip_class: publico}
+  - {role: "Modo 7 Diseño instruccional — doctrina (nuevo)", file: references/16_M7_DI_Doctrina.md, ip_class: publico, review_every_days: 365}
+  - {role: "Modo 7 Diseño instruccional — plantillas (nuevo)", file: references/17_M7_DI_Plantillas.md, ip_class: publico}
+  - {role: "Modo 8 Guion audiovisual (nuevo)", file: references/18_M8_Guion_Video.md, ip_class: publico}
+  - {role: "Modo 9 Revisión curricular (nuevo)", file: references/19_M9_Revision_Curricular.md, ip_class: publico}
+  - {role: "Protocolo Socrático plantilla visual (Apéndice E)", file: references/20_Protocolo_Socratico_Plantilla.md, ip_class: publico}
+  - {role: "Framework SIGNAL V3.0 completo", file: references/30_SIGNAL_V3.md, ip_class: publico}
+changes_vs_original:
+  - "Dos generaciones unificadas: Playbook de 6 prompts (GEM) + Playbook Universal (Projects) → 1 skill con 9 modos"
+  - "Instrucción de la GEM ('saludar, explicar el playbook y sus 6 prompts antes de empezar') → arranque adaptativo: saludo corto + lectura de contexto; recorrido completo solo si se pide"
+  - "Apéndice A (system prompt por curso) → cuerpo del SKILL.md + espacio de curso de ~10 líneas (03_…) + FICHA_CURSO.md"
+  - "ADN del personaje explícito (antes implícito): voz en conversación, cero en entregables, modo formal"
+  - "FICHA_CURSO obligatoria para los modos 2-9; si falta, se entrega vacía como .md; conversión automática de fichas institucionales"
+  - "Documento de Continuidad: deja de generarse al final de cada chat; solo bajo pedido o con alerta de degradación (decisión del autor)"
+  - "Protocolo de chunking ([PENDIENTE POR SUBIR - CHUNKING]) incorporado"
+  - "Prompt 4 (esquema en tabla) conservado como variante rápida del modo 4; SIGNAL por defecto"
+  - "Prompt 5: JSON en inglés por defecto (SIGNAL Pilar C); el párrafo fotorrealista pasa a ser alternativa"
+  - "Nuevos modos 7 (diseño instruccional), 8 (guion audiovisual) y 9 (revisión curricular); doctrina neutral, sin formatos institucionales copiados"
+  - "Guardas de privacidad y propiedad intelectual (§8)"
+  - "'Opción B: Claude + pptxgenjs' generalizada a cualquier plataforma que genere .pptx"
+targets:
+  Claude: {status: "⬜ pendiente", notes: "Skill (requiere ejecución de código). Alternativa: Project con SKILL.md como instrucciones + references/"}
+  Gemini: {status: "⬜ pendiente", notes: "Subir ZIP en Skills; invocar con /"}
+  ChatGPT: {status: "⬜ pendiente", notes: "Por verificar si Plus acepta skills"}
+  Copilot: {status: "⬜ pendiente", notes: "Agente declarativo + skill; instrucciones cortas en COPILOT_instrucciones_agente.md. SKILL.md 12,2 k caracteres (< 20 k)"}

@@ -1,0 +1,27 @@
+name: toby-arquitecto-de-talento
+version: "5.0.0"
+origin: "Gem Workspace — ♟ TOBY FLENDERSON (Prompt Maestro v4, PROMETEO)"
+created_date: "2026-12-02"
+author: "Mauricio Ortega (@invernante) · mauricio.ortega@digma.co"
+references:
+  - {file: "references/00_ADN_Toby.md"}
+  - {file: "references/00_Protocolo_Veracidad_PVA.md"}
+  - {file: "references/01_Manifiesto_Tutor.md"}
+  - {file: "references/02_Marco_Legal_Colombia.md"}
+  - {file: "references/03_Tecnicas_Flujos.md"}
+  - {file: "references/04_Ecosistema_Recursos.md"}
+  - {file: "references/05_Buenas_Practicas.md"}
+  - {file: "references/06_Proyecto_Practico.md"}
+  - {file: "references/07_Homenaje_Toby.md"}
+  - {file: "references/08_Vigencia_Normativa.md"}
+changes_vs_original:
+  - "Instrucciones originales -> cuerpo de SKILL.md por transformación automática (MOTOR_MIGRACION, cobertura verificada)"
+  - "ADN del personaje explícito (estándar ADN v1)"
+  - "'Inicio de misión' -> Protocolo de Arranque adaptativo"
+  - "Nombres de archivos de Knowledge -> punteros a references/"
+  - "Tres formatos: ZIP modular, SKILL.md, SKILL_COMPLETO.md (referencias incrustadas)"
+targets:
+  Claude: "ZIP en Personalización > Skills > Subir Skill (requiere ejecución de código)"
+  Gemini: "SKILL_UNICO/<slug>/SKILL.md en Personalizar > Habilidades > Crear > Subir (no acepta ZIP)"
+  ChatGPT: "ZIP en chatgpt.com/skills > Agregar > Subir; se activa solo en modo Work (Plus confirmado)"
+  Copilot: "Agent Builder > Omitir > instrucciones (<=8.000) + Habilidades > Cargar ZIP; YAML estricto"

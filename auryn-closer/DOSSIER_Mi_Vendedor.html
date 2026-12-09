@@ -1,0 +1,888 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dossier Mi Vendedor</title>
+<style>
+:root{
+  --ink:#0b1b2b; --mut:#5b6b7a; --line:#c8d2dc; --soft:#eef3f6;
+  --cy:#0892a5; --cy-lt:#e3f4f7; --am:#a8781a; --am-lt:#fdf6e6;
+  --ok:#1d7a3d; --no:#a42220; --bg:#fff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#e8edf1;color:var(--ink);
+  font-family:"Inter","Segoe UI",system-ui,sans-serif;font-size:14px;
+  padding:0 0 60px}
+
+/* ---- toolbar ---- */
+.bar{position:sticky;top:0;z-index:50;background:var(--ink);color:#fff;
+  padding:9px 16px;display:flex;gap:9px;align-items:center;flex-wrap:wrap;
+  box-shadow:0 2px 12px rgba(0,0,0,.2)}
+.bar .t{font-weight:700;font-size:13px;margin-right:auto;letter-spacing:.3px}
+.bar .t small{display:block;font-weight:400;opacity:.62;font-size:10.5px}
+button{font:inherit;font-size:12.5px;font-weight:600;cursor:pointer;
+  border-radius:6px;padding:7px 14px;border:1px solid transparent;
+  transition:.15s}
+.b1{background:var(--cy);color:#fff}
+.b1:hover{filter:brightness(1.12)}
+.b2{background:transparent;color:#fff;border-color:rgba(255,255,255,.3)}
+.b2:hover{background:rgba(255,255,255,.1)}
+.b3{background:transparent;color:#ffb4ac;border-color:rgba(255,180,172,.35)}
+.b3:hover{background:rgba(255,180,172,.12)}
+.saved{font-size:11px;opacity:.6;min-width:92px;text-align:right}
+
+/* ---- import ---- */
+.imp{max-width:900px;margin:14px auto;background:var(--bg);
+  border:2px dashed var(--cy);border-radius:10px;padding:14px 16px}
+.imp h2{font-size:14px;color:var(--cy);margin-bottom:4px}
+.imp p{font-size:12px;color:var(--mut);line-height:1.5;margin-bottom:9px}
+.imp textarea{width:100%;min-height:90px;border:1px solid var(--line);
+  border-radius:7px;padding:9px 11px;font-family:ui-monospace,Menlo,monospace;
+  font-size:11.5px;line-height:1.5;resize:vertical}
+.imp .row{display:flex;gap:8px;align-items:center;margin-top:9px;flex-wrap:wrap}
+.imp .msg{font-size:12px;font-weight:600}
+
+/* ---- sheet ---- */
+.sheet{max-width:900px;margin:14px auto;background:var(--bg);
+  border-radius:10px;overflow:hidden;box-shadow:0 1px 10px rgba(11,27,43,.09)}
+.hd{padding:20px 26px 16px;border-bottom:3px solid var(--cy);
+  display:flex;justify-content:space-between;align-items:flex-end;gap:16px}
+.hd h1{font-size:21px;letter-spacing:-.4px}
+.hd .s{font-size:11.5px;color:var(--mut);margin-top:3px}
+.hd .br{font-size:10.5px;color:var(--mut);text-align:right;line-height:1.5}
+
+section{padding:16px 26px;border-bottom:1px solid var(--line)}
+section:last-of-type{border-bottom:0}
+h3{font-size:11px;letter-spacing:1.9px;text-transform:uppercase;
+  color:var(--cy);font-weight:700;margin-bottom:3px}
+.note{font-size:11.5px;color:var(--mut);margin-bottom:10px;line-height:1.5}
+.note b{color:var(--am)}
+
+.grid{display:grid;gap:10px}
+.g2{grid-template-columns:1fr 1fr}
+.g3{grid-template-columns:repeat(3,1fr)}
+.f label{display:block;font-size:10px;text-transform:uppercase;
+  letter-spacing:.8px;color:var(--mut);font-weight:600;margin-bottom:3px}
+.f .v{border:1px solid var(--line);border-radius:6px;padding:7px 10px;
+  min-height:34px;font-size:13px;line-height:1.5;background:#fdfeff;
+  white-space:pre-wrap;word-break:break-word}
+.f .v:focus{outline:2px solid var(--cy);outline-offset:-1px;background:#fff}
+.f .v:empty::before{content:attr(data-ph);color:#aab8c4;font-style:italic}
+.f .v.big{min-height:66px}
+.f .v.mono{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:11px;
+  background:var(--soft);max-height:none}
+.f .v.tall{min-height:170px}
+
+table{width:100%;border-collapse:collapse;font-size:12px}
+th{background:var(--cy);color:#fff;font-size:10px;letter-spacing:.9px;
+  text-transform:uppercase;padding:6px 9px;text-align:left;font-weight:700}
+td{border:1px solid var(--line);padding:0}
+td .v{border:0;border-radius:0;min-height:30px;font-size:12px;padding:6px 9px}
+td.n{text-align:center;color:var(--mut);font-size:11px;width:30px;
+  padding:6px 0;background:var(--soft)}
+
+.sem{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+.sm{border:1px solid var(--line);border-left-width:4px;border-radius:6px;
+  padding:7px 10px}
+.sm b{display:block;font-size:11.5px;margin-bottom:3px}
+.s1{border-left-color:var(--ok)} .s1 b{color:var(--ok)}
+.s2{border-left-color:var(--am)} .s2 b{color:var(--am)}
+.s3{border-left-color:var(--no)} .s3 b{color:var(--no)}
+.sm .v{min-height:30px;font-size:12px;margin-top:3px}
+
+.chk{display:grid;grid-template-columns:repeat(2,1fr);gap:4px 16px;
+  font-size:12px;color:var(--mut)}
+.chk span{display:block;line-height:1.7}
+.ck{display:inline-block;width:10px;height:10px;border:1.4px solid var(--mut);
+  border-radius:2px;margin-right:6px;vertical-align:-1px}
+
+footer{padding:14px 26px;background:var(--soft);font-size:11px;
+  color:var(--mut);display:flex;justify-content:space-between;gap:14px;
+  flex-wrap:wrap;line-height:1.5}
+
+@media(max-width:720px){
+  .g2,.g3,.sem,.chk{grid-template-columns:1fr}
+  .sheet,.imp{margin:10px}
+  section,.hd{padding-left:16px;padding-right:16px}
+}
+
+/* ================= MODO VENDEDOR ================= */
+#seller{display:none;max-width:700px;margin:12px auto;padding:0 10px}
+body.sell .sheet,body.sell .imp{display:none}
+body.sell #seller{display:block}
+.sv{background:var(--bg);border:1px solid var(--line);border-radius:11px;
+  padding:14px 16px;margin-bottom:11px}
+.sv h2{font-size:12px;letter-spacing:1.6px;text-transform:uppercase;
+  color:var(--cy);margin-bottom:9px;font-weight:700}
+.sv .hint{font-size:11.5px;color:var(--mut);margin-bottom:9px;line-height:1.45}
+#q{width:100%;border:2px solid var(--cy);border-radius:9px;padding:13px 14px;
+  font:inherit;font-size:16px;background:var(--cy-lt)}
+#q:focus{outline:none;background:#fff}
+#res{margin-top:10px}
+.hitc{border:1px solid var(--line);border-left:4px solid var(--am);
+  border-radius:8px;padding:10px 12px;margin-bottom:8px;background:#fffdf7}
+.hitc .tag{font-size:9.5px;letter-spacing:1.2px;text-transform:uppercase;
+  color:var(--am);font-weight:700;margin-bottom:4px}
+.hitc .tx{font-size:14px;line-height:1.55;white-space:pre-wrap}
+.none{font-size:13px;color:var(--mut);line-height:1.55;padding:10px 2px}
+.gcard{border:1px solid var(--line);border-radius:9px;margin-bottom:8px;
+  overflow:hidden}
+.gcard .gh{display:flex;align-items:center;gap:9px;padding:10px 12px;
+  background:var(--soft);cursor:pointer;user-select:none}
+.gcard .gh b{color:var(--cy);font-size:13px;flex:0 0 26px}
+.gcard .gh span{flex:1;font-size:13.5px;font-weight:600}
+.gcard .gh i{font-style:normal;color:var(--mut);font-size:12px}
+.gcard .gb{display:none;padding:11px 12px;font-size:14px;line-height:1.6;
+  white-space:pre-wrap;border-top:1px solid var(--line)}
+.gcard.open .gb{display:block}
+.cp{margin-top:9px;background:var(--cy);color:#fff;border:0;border-radius:7px;
+  padding:9px 15px;font-size:13px;font-weight:600;cursor:pointer}
+.cp:active{transform:scale(.97)}
+.cp.alt{background:#fff;color:var(--cy);border:1.5px solid var(--cy)}
+.cp.am{background:var(--am)}
+.wa{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.wa input,.wa select{border:1px solid var(--line);border-radius:7px;
+  padding:11px 12px;font:inherit;font-size:15px;width:100%}
+.wa .full{grid-column:1/-1}
+.sts{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:8px 0}
+.sts button{padding:11px 4px;font-size:12px;border-radius:7px;
+  border:1.5px solid var(--line);background:#fff;color:var(--mut)}
+.sts button.on{color:#fff;border-color:transparent}
+.sts button[data-s="pagado"].on{background:var(--ok)}
+.sts button[data-s="agendado"].on{background:var(--cy)}
+.sts button[data-s="pendiente"].on{background:var(--am)}
+.sts button[data-s="perdido"].on{background:var(--no)}
+#logList{margin-top:10px}
+.lg{display:flex;gap:9px;align-items:flex-start;border-top:1px solid var(--line);
+  padding:8px 0;font-size:12.5px}
+.lg .pill{flex:0 0 auto;font-size:9.5px;text-transform:uppercase;
+  letter-spacing:.8px;font-weight:700;padding:3px 8px;border-radius:10px;color:#fff}
+.p-pagado{background:var(--ok)} .p-agendado{background:var(--cy)}
+.p-pendiente{background:var(--am)} .p-perdido{background:var(--no)}
+.lg .d{flex:1;line-height:1.5}
+.lg .d b{display:block}
+.lg .d em{font-style:italic;color:var(--mut)}
+.lg .x{background:none;border:0;color:var(--mut);font-size:16px;cursor:pointer;
+  padding:0 4px}
+.kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-bottom:9px}
+.kpi div{text-align:center;border:1px solid var(--line);border-radius:8px;
+  padding:9px 3px}
+.kpi b{display:block;font-size:19px;color:var(--cy)}
+.kpi span{font-size:9.5px;text-transform:uppercase;letter-spacing:.7px;
+  color:var(--mut)}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);
+  background:var(--ink);color:#fff;padding:11px 20px;border-radius:9px;
+  font-size:13px;z-index:200;opacity:0;pointer-events:none;transition:.22s}
+.toast.on{opacity:1}
+@media print{ #seller{display:none!important} body.sell .sheet{display:block!important} }
+
+@media print{
+  body{background:#fff;padding:0;font-size:11pt}
+  .bar,.imp,.noprint{display:none!important}
+  .sheet{max-width:100%;margin:0;box-shadow:none;border-radius:0}
+  section{page-break-inside:avoid;padding:10px 0}
+  .hd{padding:0 0 10px}
+  .f .v{background:#fff!important}
+  .f .v:empty::before{content:""}
+  @page{size:A4;margin:12mm}
+}
+</style>
+</head>
+<body>
+
+<div class="bar noprint">
+  <div class="t">Dossier · Mi Vendedor
+    <small>Aceleratón Go To Market · Auryn Closer v2.0</small></div>
+  <span class="saved" id="saved"></span>
+  <button class="b1" id="btnMode" onclick="toggleMode()">Modo Vendedor</button>
+  <button class="b2" onclick="window.print()">Guardar como PDF</button>
+  <button class="b2 noSell" onclick="save(1)">Guardar avance</button>
+  <button class="b3 noSell" onclick="wipe()">Limpiar</button>
+</div>
+
+<div class="imp noprint">
+  <h2>1 · Pega aquí lo que te dio Auryn Closer</h2>
+  <p>Funciona con <b>cualquiera de los dos entregables</b>: el <b>Prompt Maestro</b> de tu vendedor,
+  o el <b>bloque del dossier</b> con marcadores. Pega uno de los dos — o los dos, uno después del otro —
+  y los campos de abajo se llenan solos. Después puedes editar todo a mano.</p>
+  <textarea id="raw" placeholder="# NOMBRE — Vendedor de TU NEGOCIO&#10;## 1. ROL&#10;...&#10;&#10;— o bien —&#10;&#10;[[PROYECTO]]&#10;..."></textarea>
+  <div class="row">
+    <button class="b1" onclick="parse()">Importar y llenar</button>
+    <span class="msg" id="msg"></span>
+  </div>
+</div>
+
+<div class="sheet" id="sheet">
+
+  <div class="hd">
+    <div>
+      <h1>Mi Vendedor — <span class="v" style="display:inline-block;min-width:180px;border:0;border-bottom:1.5px dashed var(--line);padding:0 4px;min-height:auto" contenteditable data-k="vendedor" data-ph="nombre del vendedor"></span></h1>
+      <div class="s">Dossier comercial · Aceleratón Go To Market · Workshop 4</div>
+    </div>
+    <div class="br">Construido con <b>Auryn Closer</b><br>Jarvis Leonardo · Go To Ender<br>Mauricio Ortega — @invernante</div>
+  </div>
+
+  <section>
+    <h3>Identidad</h3>
+    <div class="grid g3">
+      <div class="f"><label>Participante</label><div class="v" contenteditable data-k="participante" data-ph="tu nombre"></div></div>
+      <div class="f"><label>Negocio o proyecto</label><div class="v" contenteditable data-k="proyecto" data-ph="cómo se llama"></div></div>
+      <div class="f"><label>Nivel · Ventana de venta</label><div class="v" contenteditable data-k="nivel" data-ph="V1 / V2 / V3 — desde, hasta"></div></div>
+    </div>
+  </section>
+
+  <section>
+    <h3>Go To Ender Express · las tres decisiones</h3>
+    <p class="note">Estas tres quedan <b>codificadas dentro del vendedor</b>. No son teoría: son sus parámetros.</p>
+    <div class="grid g3">
+      <div class="f"><label>1 · A quién — quien paga</label><div class="v big" contenteditable data-k="aquien" data-ph="perfil + un nombre propio real"></div></div>
+      <div class="f"><label>2 · Por dónde — el canal de hoy</label><div class="v big" contenteditable data-k="pordonde" data-ph="el canal que ya tienes, y por qué ese"></div></div>
+      <div class="f"><label>3 · A cuánto — precio y competencia</label><div class="v big" contenteditable data-k="acuanto" data-ph="precio, y contra qué compite de verdad"></div></div>
+    </div>
+  </section>
+
+  <section>
+    <h3>A.U.R.Y.N. · las cinco variables del vendedor</h3>
+    <div class="grid g2">
+      <div class="f"><label>A · Activo vendible — la oferta completa</label><div class="v big" contenteditable data-k="oferta" data-ph="[qué recibe] por [precio], entregado [cuándo], a [quién]"></div></div>
+      <div class="f"><label>U · Usuario que paga — su lenguaje literal</label><div class="v big" contenteditable data-k="cliente" data-ph="cómo nombra él su propio problema, con sus palabras"></div></div>
+    </div>
+    <div class="grid g2" style="margin-top:10px">
+      <div class="f"><label>R · Ruta de cobro — y la llamada a la acción</label><div class="v" contenteditable data-k="ruta" data-ph="ruta 1 a 6 + cómo se paga exactamente"></div></div>
+      <div class="f"><label>N · Número que decide</label><div class="v" contenteditable data-k="meta" data-ph="venta válida + umbral + qué la invalida"></div></div>
+    </div>
+    <div class="grid" style="margin-top:10px">
+      <div class="f"><label>Y · Yacimiento — los primeros nombres</label><div class="v big" contenteditable data-k="yacimiento" data-ph="los nombres propios con los que arrancas"></div></div>
+    </div>
+  </section>
+
+  <section>
+    <h3>Las objeciones reales</h3>
+    <p class="note">Literales, con las palabras del cliente. Una objeción inventada se responde en abstracto; una real se responde con precisión.</p>
+    <div class="grid g3">
+      <div class="f"><label>Objeción 1 → respuesta</label><div class="v big" contenteditable data-k="obj1" data-ph='"…" → …'></div></div>
+      <div class="f"><label>Objeción 2 → respuesta</label><div class="v big" contenteditable data-k="obj2" data-ph='"…" → …'></div></div>
+      <div class="f"><label>Objeción 3 → respuesta</label><div class="v big" contenteditable data-k="obj3" data-ph='"…" → …'></div></div>
+    </div>
+  </section>
+
+  <section>
+    <h3>El guardrail · qué puedo prometer</h3>
+    <p class="note">Promesas sin respaldo = <b>0</b>. Esta regla queda escrita dentro del vendedor y la sigue cumpliendo cuando nadie la vigila.</p>
+    <div class="sem">
+      <div class="sm s1"><b>🟢 Verificado — ya lo entregué</b>
+        <div class="v" contenteditable data-k="verde" data-ph="qué puedo afirmar en directo"></div></div>
+      <div class="sm s2"><b>🟡 Estimado — no lo he probado</b>
+        <div class="v" contenteditable data-k="amarillo" data-ph="entrega y plazo, nunca resultado"></div></div>
+      <div class="sm s3"><b>🔴 Supuesto — es mi intuición</b>
+        <div class="v" contenteditable data-k="rojo" data-ph="nada como entrega, solo reserva"></div></div>
+    </div>
+  </section>
+
+  <section>
+    <h3>La matriz de cinco guiones</h3>
+    <table>
+      <tr><th style="width:34px"></th><th style="width:170px">Situación</th><th>Mi guion</th></tr>
+      <tr><td class="n">G1</td><td><div class="v">Primer contacto en frío</div></td><td><div class="v" contenteditable data-k="g1"></div></td></tr>
+      <tr><td class="n">G2</td><td><div class="v">Pidió precio</div></td><td><div class="v" contenteditable data-k="g2"></div></td></tr>
+      <tr><td class="n">G3</td><td><div class="v">"Déjame pensarlo"</div></td><td><div class="v" contenteditable data-k="g3"></div></td></tr>
+      <tr><td class="n">G4</td><td><div class="v">No contestó en 24 h</div></td><td><div class="v" contenteditable data-k="g4"></div></td></tr>
+      <tr><td class="n">G5</td><td><div class="v">Cierre numerado</div></td><td><div class="v" contenteditable data-k="g5"></div></td></tr>
+    </table>
+    <div class="f" style="margin-top:10px"><label>Mis cuatro opciones del cierre numerado</label>
+      <div class="v big" contenteditable data-k="cierre" data-ph="1️⃣ … 2️⃣ … 3️⃣ … 4️⃣ Por ahora no  —  si vendes B2B, la 2 es la que cuentas"></div></div>
+  </section>
+
+  <section>
+    <h3>El Prompt Maestro de mi vendedor</h3>
+    <p class="note">Esto es lo que se pega en el Gem, el GPT, el Project o el Agent. <b>Guárdalo: es tu activo.</b></p>
+    <div class="f"><div class="v mono tall" contenteditable data-k="prompt" data-ph="pega aquí el Prompt Maestro completo que te entregó Auryn Closer"></div></div>
+    <div class="grid g2" style="margin-top:10px">
+      <div class="f"><label>Dónde lo pegué</label><div class="v" contenteditable data-k="plataforma" data-ph="Gem / GPT / Project / Agent"></div></div>
+      <div class="f"><label>Fecha de construcción</label><div class="v" contenteditable data-k="fecha" data-ph="dd/mm/aaaa"></div></div>
+    </div>
+  </section>
+
+  <section>
+    <h3>Cierre</h3>
+    <div class="chk">
+      <span><i class="ck"></i>Tres decisiones escritas</span>
+      <span><i class="ck"></i>Oferta con las cuatro variables</span>
+      <span><i class="ck"></i>Vendedor con nombre, respondiendo</span>
+      <span><i class="ck"></i>20 mensajes generados</span>
+      <span><i class="ck"></i>Enlaces de un clic funcionando</span>
+      <span><i class="ck"></i>Cobro probado o agendamiento definido</span>
+      <span><i class="ck"></i>Cero promesas sin respaldo</span>
+      <span><i class="ck"></i>Tablero abierto con la columna de objeciones</span>
+    </div>
+  </section>
+
+  <section id="regPrint">
+    <h3>Registro de conversaciones</h3>
+    <p class="note">Se llena desde el <b>Modo Vendedor</b>. La columna de objeciones es la más valiosa: el monto dice cuánto vendiste, la objeción dice por qué no vendiste más.</p>
+    <div id="regTable"></div>
+  </section>
+
+  <footer>
+    <div><b>Mañana presento:</b> qué vendí o agendé, con qué herramienta,
+      y la objeción que más me repitieron.</div>
+    <div style="text-align:right">El monto dice cuánto vendí.<br>La objeción dice por qué no vendí más.</div>
+  </footer>
+
+</div>
+
+
+<div id="seller">
+
+  <div class="sv">
+    <h2>&iquest;Qu&eacute; te dijo el cliente?</h2>
+    <input id="q" placeholder="est&aacute; muy caro &middot; d&eacute;jame pensarlo &middot; no me sirve&hellip;" autocomplete="off">
+    <div id="res"></div>
+  </div>
+
+  <div class="sv">
+    <h2>Mis guiones</h2>
+    <div class="hint">Toca para abrir. El bot&oacute;n copia el texto listo para pegar.</div>
+    <div id="guiones"></div>
+  </div>
+
+  <div class="sv">
+    <h2>Abrir WhatsApp con el mensaje puesto</h2>
+    <div class="wa">
+      <input id="waTel" inputmode="numeric" placeholder="573001234567">
+      <select id="waG"></select>
+      <button class="cp full" onclick="waGo()">Abrir WhatsApp</button>
+    </div>
+    <div class="hint" style="margin:8px 0 0">Con indicativo y sin signos ni espacios.</div>
+  </div>
+
+  <div class="sv">
+    <h2>Registrar lo que pas&oacute;</h2>
+    <input id="rgName" placeholder="Nombre del cliente" style="width:100%;border:1px solid var(--line);border-radius:7px;padding:11px 12px;font:inherit;font-size:15px">
+    <div class="sts" id="rgSts">
+      <button data-s="pagado">Pag&oacute;</button>
+      <button data-s="agendado">Agend&oacute;</button>
+      <button data-s="pendiente">Pendiente</button>
+      <button data-s="perdido">Perdido</button>
+    </div>
+    <input id="rgMonto" inputmode="numeric" placeholder="Monto, si pag&oacute;" style="width:100%;border:1px solid var(--line);border-radius:7px;padding:11px 12px;font:inherit;font-size:15px;margin-bottom:8px">
+    <textarea id="rgObj" placeholder="La objeci&oacute;n, con sus palabras exactas" style="width:100%;border:1px solid var(--line);border-radius:7px;padding:11px 12px;font:inherit;font-size:15px;min-height:62px;resize:vertical"></textarea>
+    <button class="cp" onclick="rgSave()">Guardar</button>
+    <button class="cp am" onclick="askSeller()">Pasarle esto a mi vendedor</button>
+    <div class="hint" style="margin-top:8px">Si la objeci&oacute;n es nueva, el segundo bot&oacute;n copia todo el contexto para que lo pegues en tu Gem o GPT.</div>
+  </div>
+
+  <div class="sv">
+    <h2>Mi d&iacute;a</h2>
+    <div class="kpi" id="kpi"></div>
+    <div id="logList"></div>
+  </div>
+
+</div>
+<div class="toast" id="toast"></div>
+<script>
+const KEY="dossier_mi_vendedor_v1", LKEY="dossier_mi_vendedor_log";
+const fields=()=>document.querySelectorAll("[data-k]");
+const val=k=>{const e=document.querySelector('[data-k="'+k+'"]');return e?e.innerText.trim():"";};
+const G_NAMES={g1:"Primer contacto en frío",g2:"Pidió precio",g3:'"Déjame pensarlo"',
+  g4:"No contestó en 24 h",g5:"Cierre numerado"};
+
+/* ---------- guardado ---------- */
+function save(manual){
+  const o={}; fields().forEach(e=>o[e.dataset.k]=e.innerText);
+  try{ localStorage.setItem(KEY,JSON.stringify(o)); flash(manual?"Guardado":"Guardado automático"); }
+  catch(err){ flash("Sin guardado automático"); }
+}
+function load(){
+  let o=null; try{o=JSON.parse(localStorage.getItem(KEY)||"null");}catch(e){}
+  if(o){ fields().forEach(e=>{if(o[e.dataset.k])e.innerText=o[e.dataset.k];}); flash("Avance recuperado"); }
+  renderLog();
+}
+function wipe(){
+  if(!confirm("¿Borrar todo lo diligenciado? No se puede deshacer."))return;
+  fields().forEach(e=>e.innerText="");
+  try{localStorage.removeItem(KEY);}catch(e){}
+  flash("Limpio");
+}
+let ft;
+function flash(t){const s=document.getElementById("saved");if(!s)return;
+  s.textContent=t;clearTimeout(ft);ft=setTimeout(()=>s.textContent="",2600);}
+let tt;
+function toast(t){const e=document.getElementById("toast");e.textContent=t;
+  e.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>e.classList.remove("on"),1900);}
+
+/* ---------- copiar, con respaldo para archivos locales ---------- */
+function copy(txt){
+  const done=()=>toast("Copiado");
+  if(navigator.clipboard&&window.isSecureContext){
+    navigator.clipboard.writeText(txt).then(done).catch(()=>legacy(txt,done));
+  } else legacy(txt,done);
+}
+function legacy(txt,done){
+  const ta=document.createElement("textarea");
+  ta.value=txt; ta.style.position="fixed"; ta.style.opacity="0";
+  document.body.appendChild(ta); ta.focus(); ta.select();
+  let ok=false; try{ok=document.execCommand("copy");}catch(e){}
+  document.body.removeChild(ta);
+  ok?done():toast("No pude copiar: selecciona y copia a mano");
+}
+
+// ---- Parser dual: bloque de marcadores  |  Prompt Maestro ----
+const MAP={
+  PROYECTO:"proyecto", PARTICIPANTE:"participante", VENDEDOR:"vendedor",
+  NIVEL:"nivel", AQUIEN:"aquien", PORDONDE:"pordonde", ACUANTO:"acuanto",
+  OFERTA:"oferta", CLIENTE:"cliente", RUTA:"ruta", YACIMIENTO:"yacimiento",
+  META:"meta", OBJECION1:"obj1", OBJECION2:"obj2", OBJECION3:"obj3",
+  VERDE:"verde", AMARILLO:"amarillo", ROJO:"rojo",
+  G1:"g1", G2:"g2", G3:"g3", G4:"g4", G5:"g5",
+  CIERRE:"cierre", PROMPT:"prompt", PLATAFORMA:"plataforma", FECHA:"fecha"
+};
+
+function clean(s){
+  return (s||"").replace(/^\s*[:\-–—]\s*/,"").replace(/\*\*/g,"").trim();
+}
+// texto entre un inicio y el primer corte posterior
+function between(txt, startRe, stops){
+  const re = new RegExp(startRe.source, "im");
+  const m = re.exec(txt);
+  if(!m) return "";
+  const from = m.index + m[0].length;
+  const rest = txt.slice(from);
+  let end = rest.length;
+  for(const s of stops){
+    const r = new RegExp(s.source, "m");
+    const mm = r.exec(rest);
+    if(mm && mm.index < end) end = mm.index;
+  }
+  return clean(rest.slice(0, end));
+}
+const STOP_FIELD = [/\n\s*\*\*/, /\n\s*#{1,4}\s/];
+const STOP_SEC   = [/\n\s*#{1,4}\s/];
+
+function parseMarkers(raw){
+  const out={}; const re=/\[\[\s*([A-ZÁÉÍÓÚÑ0-9_]+)\s*\]\]/g;
+  const marks=[]; let m;
+  while((m=re.exec(raw))!==null) marks.push({k:m[1],i:m.index,len:m[0].length});
+  if(!marks.length) return null;
+  marks.forEach((mk,n)=>{
+    const end = n+1<marks.length ? marks[n+1].i : raw.length;
+    const val = raw.slice(mk.i+mk.len,end).trim();
+    const key = MAP[mk.k];
+    if(key && val) out[key]=val;
+  });
+  return out;
+}
+
+function parsePrompt(raw){
+  // ¿parece un Prompt Maestro?
+  if(!/##\s*1\.\s*ROL/i.test(raw) && !/^#\s+.+—\s*Vendedor/im.test(raw)) return null;
+  const o={};
+  o.prompt = raw.trim();
+
+  // # MATEO — Vendedor de Artesanías de Mauricio
+  const t = /^#\s+(.+?)\s+[—–-]\s+Vendedor\s+de\s+(.+)$/im.exec(raw);
+  if(t){ o.vendedor = clean(t[1]); o.proyecto = clean(t[2]); }
+
+  o.oferta  = between(raw, /\*\*La oferta[^*]*\*\*/, STOP_FIELD);
+  const inc = between(raw, /\*\*Lo que incluye[^*]*\*\*/, STOP_FIELD);
+  const nin = between(raw, /\*\*Lo que NO incluye[^*]*\*\*/, STOP_FIELD);
+  if(inc||nin) o.oferta = [o.oferta, inc&&("Incluye: "+inc), nin&&("No incluye: "+nin)]
+                          .filter(Boolean).join("\n");
+
+  o.nivel   = between(raw, /\*\*Ventana de venta[^*]*\*\*/, STOP_FIELD);
+  o.ruta    = between(raw, /\*\*C[óo]mo se paga[^*]*\*\*/, STOP_FIELD);
+  o.aquien  = between(raw, /\*\*Quien paga[^*]*\*\*/, STOP_FIELD);
+  o.cliente = between(raw, /\*\*C[óo]mo nombra[^*]*\*\*/, STOP_FIELD);
+  o.acuanto = between(raw, /\*\*Contra qu[ée] compito[^*]*\*\*/, STOP_FIELD);
+
+  const exito  = between(raw, /Estado que cuenta como [ée]xito\s*:/i, STOP_FIELD.concat([/\n\s*Umbral/]));
+  const umbral = between(raw, /Umbral de la campa[ñn]a\s*:/i, STOP_FIELD);
+  if(exito||umbral) o.meta = [exito&&("Venta válida: "+exito), umbral&&("Umbral: "+umbral)]
+                              .filter(Boolean).join("\n");
+
+  // guiones G1..G5
+  for(let i=1;i<=5;i++){
+    const body = between(raw, new RegExp("###\\s*G"+i+"\\s*[—–-][^\\n]*"), STOP_SEC);
+    if(!body) continue;
+    const ej = /Ejemplo base\s*:?\s*\n*["“]?([\s\S]*?)["”]?\s*$/i.exec(body);
+    o["g"+i] = clean(ej ? ej[1] : body);
+  }
+  // objeciones dentro de G3
+  const g3 = between(raw, /###\s*G3\s*[—–-][^\n]*/, STOP_SEC);
+  if(g3){
+    const objs = g3.split(/\n(?=\s*\d+\.\s)/).filter(l=>/^\s*\d+\.\s/.test(l));
+    objs.slice(0,3).forEach((l,n)=> o["obj"+(n+1)] = clean(l.replace(/^\s*\d+\.\s*/,"")));
+    if(objs.length>3) o.obj3 = [o.obj3, ...objs.slice(3).map(l=>clean(l.replace(/^\s*\d+\.\s*/,"")))].join("\n\n");
+  }
+  // cierre numerado dentro de G5
+  const g5 = between(raw, /###\s*G5\s*[—–-][^\n]*/, STOP_SEC);
+  if(g5){
+    const nums = g5.split("\n").filter(l=>/^\s*[1-4][️⃣\.\)]/.test(l.trim()));
+    if(nums.length) o.cierre = nums.map(s=>s.trim()).join("\n");
+  }
+  // semáforo
+  const sem = [["verde","🟢"],["amarillo","🟡"],["rojo","🔴"]];
+  sem.forEach(([k,e])=>{
+    const r = new RegExp(e+"[^\\n]*","m").exec(raw);
+    if(r) o[k] = clean(r[0].replace(e,"").replace(/^\s*(VERIFICADO|ESTIMADO|SUPUESTO)\s*:?\s*/i,""));
+  });
+  Object.keys(o).forEach(k=>{ if(!o[k]) delete o[k]; });
+  return o;
+}
+
+function parseAny(raw){
+  return parseMarkers(raw) || parsePrompt(raw);
+}
+
+/* ---------- importar ---------- */
+function parse(){
+  const raw=document.getElementById("raw").value;
+  const m=document.getElementById("msg");
+  if(!raw.trim()){m.style.color="#a42220";m.textContent="Pega primero el texto.";return;}
+  const byMark=parseMarkers(raw)||{}, byPrompt=parsePrompt(raw)||{};
+  const data=Object.assign({},byPrompt,byMark);
+  if(!Object.keys(data).length){
+    m.style.color="#a42220";
+    m.textContent="No reconocí el formato. Pega el Prompt Maestro completo (desde el título que empieza con #) o el bloque con marcadores [[CAMPO]].";
+    return;
+  }
+  let n=0;
+  Object.keys(data).forEach(k=>{
+    const el=document.querySelector('[data-k="'+k+'"]');
+    if(el&&data[k]){el.innerText=data[k];n++;}
+  });
+  const modo=Object.keys(byMark).length?"bloque del dossier":"Prompt Maestro";
+  m.style.color="#1d7a3d";
+  m.textContent="Listo: "+n+" campos llenos desde el "+modo+". Revisa y completa lo que falte.";
+  save(); buildSeller();
+  document.getElementById("sheet").scrollIntoView({behavior:"smooth"});
+}
+
+/* ================= MODO VENDEDOR ================= */
+function toggleMode(){
+  const on=document.body.classList.toggle("sell");
+  document.getElementById("btnMode").textContent=on?"Volver al dossier":"Modo Vendedor";
+  document.querySelectorAll(".noSell").forEach(b=>b.style.display=on?"none":"");
+  if(on){buildSeller();window.scrollTo(0,0);}
+}
+const norm=s=>(s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
+
+function buildSeller(){
+  /* guiones */
+  const cont=document.getElementById("guiones"); cont.innerHTML="";
+  const sel=document.getElementById("waG"); sel.innerHTML="";
+  ["g1","g2","g3","g4","g5"].forEach(k=>{
+    const t=val(k); if(!t)return;
+    const d=document.createElement("div"); d.className="gcard";
+    d.innerHTML='<div class="gh"><b>'+k.toUpperCase()+'</b><span>'+G_NAMES[k]+'</span><i>ver</i></div>'+
+      '<div class="gb"></div>';
+    const body=d.querySelector(".gb");
+    body.textContent=t;
+    const b=document.createElement("button"); b.className="cp"; b.textContent="Copiar";
+    b.onclick=ev=>{ev.stopPropagation();copy(t);};
+    body.appendChild(document.createElement("br")); body.appendChild(b);
+    d.querySelector(".gh").onclick=()=>d.classList.toggle("open");
+    cont.appendChild(d);
+    const o=document.createElement("option"); o.value=k;
+    o.textContent=k.toUpperCase()+" — "+G_NAMES[k]; sel.appendChild(o);
+  });
+  const ci=val("cierre");
+  if(ci){
+    const d=document.createElement("div"); d.className="gcard";
+    d.innerHTML='<div class="gh"><b>★</b><span>Cierre con decisión numerada</span><i>ver</i></div><div class="gb"></div>';
+    const body=d.querySelector(".gb"); body.textContent=ci;
+    const b=document.createElement("button"); b.className="cp"; b.textContent="Copiar";
+    b.onclick=ev=>{ev.stopPropagation();copy(ci);};
+    body.appendChild(document.createElement("br")); body.appendChild(b);
+    d.querySelector(".gh").onclick=()=>d.classList.toggle("open");
+    cont.appendChild(d);
+    const o=document.createElement("option"); o.value="cierre";
+    o.textContent="★ — Cierre numerado"; sel.appendChild(o);
+  }
+  if(!cont.children.length)
+    cont.innerHTML='<div class="none">Todavía no has cargado tus guiones. Vuelve al dossier y pega el Prompt Maestro de tu vendedor.</div>';
+  renderLog();
+}
+
+/* ============ MOTOR DE OBJECIONES ============ */
+const OKEY="dossier_mi_vendedor_obj";
+function getObj(){try{return JSON.parse(localStorage.getItem(OKEY)||"[]");}catch(e){return [];}}
+function setObj(a){try{localStorage.setItem(OKEY,JSON.stringify(a));}catch(e){}}
+
+/* familias de objecion: disparadores + angulos de respuesta */
+const FAM=[
+ {id:"precio",nom:"Precio",
+  w:["caro","costoso","carisimo","plata","presupuesto","descuento","rebaja","economico","barato","cuesta","vale mucho","no me alcanza","mucha plata"],
+  ang:[
+   {t:"Reencuadre de valor",
+    f:d=>"Te entiendo. Por "+d.precio+" te llevas "+d.corto+". "+(d.verde?("Lo que sí te garantizo: "+d.verde+" "):"")+"¿Qué es lo que no te cuadra, el monto o el momento?"},
+   {t:"Reducir alcance, no el precio",
+    f:d=>"Si el tema es el monto, te armo una versión más corta por menos: en vez de todo el paquete, solo la parte que más te sirve. ¿Te la coticé así?"},
+   {t:"Facilitar el pago",
+    f:d=>"¿Y si lo partimos? Abonas una parte ahora para separarlo y el resto contra entrega. Mismo precio, menos golpe. ¿Te sirve?"}
+  ]},
+ {id:"tiempo",nom:"Momento",
+  w:["despues","luego","mas adelante","ahorita no","ahorita","otro mes","proximo mes","no es el momento","ocupado","sin tiempo","mas tarde","la otra semana"],
+  ang:[
+   {t:"Aterrizar el 'después'",
+    f:d=>"Claro. Para no estarte escribiendo por las malas: ¿te busco la otra semana o prefieres que te deje la info y tú me escribes?"},
+   {t:"Costo de esperar",
+    f:d=>"Sin afán. Solo para que lo tengas: "+d.corto+" lo tengo listo ahora; más adelante no te garantizo la misma entrega. ¿Te lo separo mientras decides?"},
+   {t:"Compromiso pequeño",
+    f:d=>"¿Hacemos algo? No decidas hoy el paquete completo. Arranquemos con lo mínimo y si te sirve, seguimos. ¿Te parece?"}
+  ]},
+ {id:"autoridad",nom:"Tiene que consultar",
+  w:["consultar","consultarlo","esposa","esposo","mi socio","socio","jefe","mi equipo","preguntar","hablar con","decidimos","lo pienso con"],
+  ang:[
+   {t:"Facilitarle la conversación",
+    f:d=>"Perfecto, es lo sensato. Te paso en dos líneas lo que le vas a contar: "+d.corto+" por "+d.precio+". ¿Cuándo hablas con esa persona para yo estar pendiente?"},
+   {t:"Entrar a la conversación",
+    f:d=>"¿Quieres que yo le resuelva las dudas directo? Me dices y le escribo, o nos conectamos los tres cinco minutos."},
+   {t:"Fecha concreta",
+    f:d=>"Listo. ¿Te escribo el jueves para saber qué decidieron? Así no te quedo encima."}
+  ]},
+ {id:"confianza",nom:"Riesgo o desconfianza",
+  w:["no te conozco","garantia","si no funciona","estafa","seguro","confio","desconfio","riesgo","como se","prueba","y si no sirve","me devuelven"],
+  ang:[
+   {t:"Reducir el riesgo",
+    f:d=>"Pregunta válida. "+(d.verde?("Lo que puedo afirmarte sin matices: "+d.verde+" "):"")+"Y si al recibirlo no es lo que esperabas, me lo dices y lo arreglamos. ¿Qué te daría tranquilidad?"},
+   {t:"Prueba pequeña",
+    f:d=>"Para no pedirte fe: arranquemos con lo más pequeño. Si te sirve, seguimos. Si no, ahí quedó. ¿Te parece justo?"},
+   {t:"Mostrar antes de cobrar",
+    f:d=>"¿Te muestro primero y decides después? Te mando evidencia de lo que entrego y tú me dices si seguimos."}
+  ]},
+ {id:"necesidad",nom:"No lo necesita",
+  w:["no lo necesito","no me sirve","ya tengo","estoy bien","no me interesa","para que","no me hace falta","ya tenemos"],
+  ang:[
+   {t:"Buscar el dolor real",
+    f:d=>"Puede ser. Una pregunta y te dejo quieto: "+(d.cliente?("¿te suena esto? \""+d.cliente+"\""):"¿qué estás usando hoy para resolver eso?")},
+   {t:"Diferencia con lo que ya tiene",
+    f:d=>"Si ya tienes algo que te funciona, perfecto. Lo mío sirve cuando "+d.corto.toLowerCase()+". ¿Eso te pasa o ya lo tienes cubierto?"},
+   {t:"Salida digna",
+    f:d=>"Tranquilo, no te insisto. Si en algún momento te hace falta, aquí estoy. ¿Te dejo mi contacto guardado?"}
+  ]},
+ {id:"competencia",nom:"Lo consigue en otro lado",
+  w:["mas barato en","temu","amazon","mercadolibre","otro proveedor","ya trabajo con","la competencia","lo consigo","en otro lado","comprar en"],
+  ang:[
+   {t:"Competir donde eres fuerte",
+    f:d=>"Sí existe más barato, no te voy a decir que no. La diferencia es "+(d.verde||"lo que yo sí te respondo si algo sale mal")+". ¿Eso te importa o el precio manda?"},
+   {t:"Lo que no se ve en el precio",
+    f:d=>"El precio no es lo único. Conmigo tienes "+d.corto+", con entrega y con alguien a quien reclamarle. ¿Comparamos de verdad lo que incluye cada uno?"},
+   {t:"No pelear de frente",
+    f:d=>"Si ya tienes proveedor y te cumple, quédate con él. Yo entro cuando te falle o cuando necesites algo que él no hace. ¿Te dejo por aquí?"}
+  ]},
+ {id:"producto",nom:"Le falta algo",
+  w:["no trae","no incluye","no tiene","le falta","no viene con","y si quiero","se puede agregar"],
+  ang:[
+   {t:"Decir la verdad y resolver",
+    f:d=>"Correcto, eso no viene incluido. Lo bueno es que se consigue aparte y no es caro. ¿Quieres que te diga dónde o te lo consigo yo?"},
+   {t:"Agregar valor sin bajar precio",
+    f:d=>"No viene, pero te lo puedo incluir si cerramos hoy. Mismo precio. ¿Lo dejamos así?"},
+   {t:"Confirmar que importa",
+    f:d=>"¿Eso es determinante para ti o es un 'estaría bueno'? Si es determinante lo resolvemos antes de que pagues."}
+  ]}
+];
+
+function dossierData(){
+  const of=val("oferta"); 
+  const pm=/\$\s?\d[\d.,]*\d/.exec(of);
+  const cl=(val("cliente")||"").replace(/^["“]|["”][\s\S]*$/g,"").split("\n")[0].trim();
+  return {
+    oferta:of, precio: pm?pm[0]:"el precio que te di",
+    corto: ((of.split(/,|\(|\bentregad|\bpor separado/i)[0]||of).trim().replace(/[.;:]+$/,"")) || "lo que te ofrecí",
+    verde: (val("verde")||"").split(/[.\n]/)[0].trim(),
+    cliente: cl, vendedor: val("vendedor")||"tu vendedor"
+  };
+}
+function clasificar(q){
+  const n=norm(q); let best=null,bs=0;
+  FAM.forEach(f=>{
+    const s=f.w.reduce((a,w)=>a+(n.includes(norm(w))?w.split(" ").length*2:0),0);
+    if(s>bs){bs=s;best=f;}
+  });
+  return bs?best:null;
+}
+
+const HINTS=[
+  {w:["caro","precio","costoso","vale","cuanto","cuesta","descuento","rebaja"],k:"G2"},
+  {w:["pensarlo","pensar","despues","luego","mirar","consultar","esposa","socio"],k:"G3"},
+  {w:["contesto","respondio","silencio","visto"],k:"G4"},
+  {w:["hola","quien","eres","presentate","primer"],k:"G1"}
+];
+
+function search(){
+  const qraw=document.getElementById("q").value;
+  const q=norm(qraw).trim();
+  const box=document.getElementById("res");
+  if(q.length<3){box.innerHTML="";return;}
+  const toks=q.split(/\s+/).filter(t=>t.length>2);
+  const pool=[];
+  ["obj1","obj2","obj3"].forEach((k,i)=>{const t=val(k); if(t)pool.push({tag:"Objeción "+(i+1),tx:t,b:0});});
+  getObj().forEach(o=>pool.push({tag:"Aprendida · "+o.q.slice(0,34),tx:o.r,b:norm(o.q).split(/\s+/).some(w=>w.length>3&&q.includes(w))?6:0}));
+  ["g1","g2","g3","g4","g5"].forEach(k=>{const t=val(k); if(t)pool.push({tag:k.toUpperCase()+" · "+G_NAMES[k],tx:t,b:0});});
+  const ci=val("cierre"); if(ci)pool.push({tag:"Cierre numerado",tx:ci,b:0});
+  HINTS.forEach(h=>{ if(h.w.some(w=>q.includes(w))) pool.forEach(p=>{ if(p.tag.startsWith(h.k)) p.b+=4; }); });
+  pool.forEach(p=>{ const n=norm(p.tx); p.s=p.b+toks.reduce((a,t)=>a+(n.includes(t)?2:0),0); });
+  const hits=pool.filter(p=>p.s>0).sort((a,b)=>b.s-a.s).slice(0,3);
+
+  box.innerHTML="";
+  hits.forEach(h=>box.appendChild(card(h.tag,h.tx,null)));
+
+  /* ---- objecion nueva: generar respuestas ---- */
+  const fam=clasificar(qraw);
+  if(fam){
+    const d=dossierData();
+    const t=document.createElement("div");
+    t.className="tag"; t.style.cssText="margin:12px 0 6px;color:var(--cy);font-size:10px;letter-spacing:1.4px;text-transform:uppercase;font-weight:700";
+    t.textContent=(hits.length?"Además — ":"")+"Suena a objeción de "+fam.nom+". Tres formas de responder:";
+    box.appendChild(t);
+    fam.ang.forEach(a=>{
+      let tx=""; try{tx=a.f(d);}catch(e){tx="";}
+      if(tx) box.appendChild(card(a.t,tx,qraw));
+    });
+    const w=document.createElement("div");
+    w.className="hint"; w.style.marginTop="8px";
+    w.textContent="Generadas con tu oferta y tu guardrail. Ajústalas antes de enviar: tú conoces a tu cliente, la página no.";
+    box.appendChild(w);
+  } else if(!hits.length){
+    box.innerHTML='<div class="none">No la reconozco y no la puedo clasificar. Es nueva de verdad: anótala abajo en <b>Registrar lo que pasó</b> y toca <b>Pasarle esto a mi vendedor</b>.</div>';
+  }
+  if(fam||hits.length){
+    const b=document.createElement("button");
+    b.className="cp am"; b.style.marginTop="10px";
+    b.textContent="Pedirle una mejor a mi vendedor";
+    b.onclick=()=>askSellerFrom(qraw);
+    box.appendChild(b);
+  }
+}
+
+function card(tag,tx,learnQ){
+  const d=document.createElement("div"); d.className="hitc";
+  const t=document.createElement("div"); t.className="tag"; t.textContent=tag;
+  const x=document.createElement("div"); x.className="tx"; x.textContent=tx;
+  const b=document.createElement("button"); b.className="cp"; b.textContent="Copiar";
+  b.onclick=()=>copy(tx);
+  d.appendChild(t); d.appendChild(x); d.appendChild(b);
+  if(learnQ){
+    const l=document.createElement("button"); l.className="cp alt"; l.style.marginLeft="7px";
+    l.textContent="Guardar en mi matriz";
+    l.onclick=()=>{
+      const a=getObj(); a.unshift({q:learnQ.trim(),r:tx}); setObj(a);
+      toast("Guardada — la próxima vez te la encuentra");
+      const el=document.querySelector('[data-k="obj3"]');
+      if(el) el.innerText=(el.innerText?el.innerText+"\n\n":"")+'"'+learnQ.trim()+'" → '+tx;
+      save();
+    };
+    d.appendChild(l);
+  }
+  return d;
+}
+
+function askSellerFrom(obj){
+  const d=dossierData();
+  const t="Soy "+d.vendedor+". Vendo: "+d.oferta+
+    "\nMi cliente es: "+(val("aquien")||"")+
+    (d.cliente?("\nEl problema, en sus palabras: \""+d.cliente+"\""):"")+
+    "\nLo que SI puedo prometer: "+(val("verde")||"")+
+    "\nLo que NO puedo prometer: "+(val("rojo")||"")+
+    "\n\nUn prospecto me acaba de decir, textual: \""+obj.trim()+"\""+
+    "\n\nDame tres formas distintas de responderle por WhatsApp, cada una de maximo cuatro lineas, "+
+    "sin bajar el precio y sin prometer nada fuera de lo que puedo prometer. "+
+    "Termina cada una en una pregunta cerrada.";
+  copy(t);
+  toast("Copiado — pégalo en tu Gem o GPT");
+}
+
+function waGo(){
+  const tel=(document.getElementById("waTel").value||"").replace(/\D/g,"");
+  const k=document.getElementById("waG").value;
+  if(!tel){toast("Falta el teléfono");return;}
+  const msg=val(k)||"";
+  window.open("https://api.whatsapp.com/send?phone="+tel+"&text="+encodeURIComponent(msg),"_blank");
+}
+
+/* registro */
+let rgState="";
+function getLog(){try{return JSON.parse(localStorage.getItem(LKEY)||"[]");}catch(e){return [];}}
+function setLog(a){try{localStorage.setItem(LKEY,JSON.stringify(a));}catch(e){}}
+function rgSave(){
+  const n=document.getElementById("rgName").value.trim();
+  const o=document.getElementById("rgObj").value.trim();
+  const mo=document.getElementById("rgMonto").value.trim();
+  if(!n&&!o){toast("Pon al menos el nombre o la objeción");return;}
+  const a=getLog();
+  a.unshift({n:n||"(sin nombre)",s:rgState||"pendiente",o:o,m:mo,
+    f:new Date().toLocaleString("es-CO",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"})});
+  setLog(a);
+  document.getElementById("rgName").value="";
+  document.getElementById("rgObj").value="";
+  document.getElementById("rgMonto").value="";
+  document.querySelectorAll("#rgSts button").forEach(b=>b.classList.remove("on"));
+  rgState=""; renderLog(); toast("Registrado");
+}
+function rgDel(i){const a=getLog();a.splice(i,1);setLog(a);renderLog();}
+function renderLog(){
+  const a=getLog();
+  const k=document.getElementById("kpi"), l=document.getElementById("logList");
+  const c=s=>a.filter(x=>x.s===s).length;
+  const monto=a.reduce((t,x)=>t+(parseInt((x.m||"").replace(/\D/g,""))||0),0);
+  if(k) k.innerHTML=
+    '<div><b>'+a.length+'</b><span>Contactos</span></div>'+
+    '<div><b>'+c("pagado")+'</b><span>Pagaron</span></div>'+
+    '<div><b>'+c("agendado")+'</b><span>Agendaron</span></div>'+
+    '<div><b>'+(monto?("$"+monto.toLocaleString("es-CO")):"0")+'</b><span>Monto</span></div>';
+  if(l){
+    l.innerHTML = a.length? "" : '<div class="none">Sin registros todavía.</div>';
+    a.forEach((x,i)=>{
+      const d=document.createElement("div"); d.className="lg";
+      d.innerHTML='<span class="pill p-'+x.s+'">'+x.s+'</span>'+
+        '<div class="d"><b>'+esc(x.n)+(x.m?' · $'+esc(x.m):'')+'</b>'+
+        (x.o?'<em>"'+esc(x.o)+'"</em>':'')+'<span style="font-size:10.5px;color:var(--mut)">'+x.f+'</span></div>';
+      const b=document.createElement("button"); b.className="x"; b.textContent="×";
+      b.onclick=()=>rgDel(i); d.appendChild(b); l.appendChild(d);
+    });
+  }
+  const rt=document.getElementById("regTable");
+  if(rt){
+    if(!a.length){rt.innerHTML='<div class="note">Sin registros.</div>';return;}
+    let h='<table><tr><th>Cliente</th><th style="width:88px">Estado</th><th style="width:88px">Monto</th><th>Objeción literal</th></tr>';
+    a.forEach(x=>{h+='<tr><td><div class="v">'+esc(x.n)+'</div></td><td><div class="v">'+x.s+
+      '</div></td><td><div class="v">'+esc(x.m||"")+'</div></td><td><div class="v">'+esc(x.o||"")+'</div></td></tr>';});
+    rt.innerHTML=h+"</table>";
+  }
+}
+function esc(s){return (s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));}
+
+function askSeller(){
+  const o=document.getElementById("rgObj").value.trim();
+  if(!o){toast("Escribe primero la objeción");return;}
+  return askSellerFrom(o);
+  /* legado:
+  const t="Soy "+(val("vendedor")||"mi vendedor")+", vendo: "+(val("oferta")||"")+
+    "\nMi cliente es: "+(val("aquien")||"")+
+    "\nUn prospecto me acaba de decir, textual: \""+o+"\""+
+    "\n\nDame tres formas distintas de responderle por WhatsApp, cada una de maximo cuatro lineas, "+
+    "respetando mi guardrail: no prometo nada que no pueda entregar. "+
+    "Termina cada una en una pregunta cerrada o en el cierre con decision numerada.";
+  copy(t); */
+}
+
+/* ---------- arranque ---------- */
+document.getElementById("q").addEventListener("input",search);
+document.querySelectorAll("#rgSts button").forEach(b=>{
+  b.onclick=()=>{document.querySelectorAll("#rgSts button").forEach(x=>x.classList.remove("on"));
+    b.classList.add("on"); rgState=b.dataset.s;};
+});
+fields().forEach(el=>{
+  el.addEventListener("blur",()=>save());
+  el.addEventListener("paste",ev=>{
+    ev.preventDefault();
+    const t=(ev.clipboardData||window.clipboardData).getData("text/plain");
+    document.execCommand("insertText",false,t);
+  });
+});
+window.addEventListener("load",()=>{load();buildSeller();});
+</script>
+</body>
+</html>

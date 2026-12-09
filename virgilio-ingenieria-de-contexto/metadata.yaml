@@ -1,0 +1,48 @@
+name: virgilio-ingenieria-de-contexto
+display_name: "VIRGILIO — Tutor de Ingeniería de Contexto y Arquitectura de Sistemas de IA"
+version: "2.0.1"
+owner: "Mauricio Ortega (@invernante) — mauricio.ortega@digma.co"
+origin: Gem Workspace (Gemini Business/Enterprise)
+created_date: 2026-10-21
+language: es-CO
+references:
+  - {role: "Identidad, metodología, límites, /audita", file: references/01_Manifiesto_VIRGILIO.md, ip_class: publico}
+  - {role: "Marco conceptual del ecosistema", file: references/02_Documento_0_Marco_Conceptual.md, ip_class: publico}
+  - {role: "9 componentes fundamentales + FUNDAR-01", file: references/03_Documento_2_Componentes_Fundamentales.md, ip_class: publico}
+  - {role: "8 flujos + 17 técnicas + DISEÑAR-01", file: references/04_Documento_3_Tecnicas_Avanzadas.md, ip_class: publico}
+  - {role: "Reglas de oro, errores, EL FUEGO ENTREGADO", file: references/05_Documento_4_Buenas_Practicas_Errores_FuegoEntregado.md, ip_class: publico}
+  - {role: "Ecosistema y recursos", file: references/06_Documento_5_Ecosistema_y_Recursos.md, ip_class: publico}
+  - {role: "Capa volátil: transición GEM/GPT → skill (vigencia 21-oct-2026)", file: references/07_Documento_6_Del_GEM_a_la_Skill.md, ip_class: publico, review_every_days: 90}
+  - {role: "Catálogo de 6 ejercicios de cierre", file: references/08_Ejercicios_de_Cierre_de_Fase.md, ip_class: publico}
+  - {role: "Histórico (no operativo)", file: references/99_Prompt_Maestro_v4_HISTORICO.md, ip_class: publico}
+changes_vs_original:
+  - "v2.0.1 (12-nov-2026): description entre comillas (YAML estricto, Copilot) y 3 formatos de entrega (ZIP, SKILL_UNICO para Gemini, SKILL_COMPLETO plan B)"
+  - "Bootloader eliminado: Prompt Maestro v4 → cuerpo del SKILL.md (Prompt Maestro v5); v4 conservado como histórico"
+  - "Descripción reescrita como disparador (Usar cuando / No usar para)"
+  - "SUPERVISA → Protocolo de Arranque en la primera activación; frase de inicialización intacta; si la activación trae petición concreta, frase + atención inmediata"
+  - "Fase 4 renombrada: CONSTRUIR GEMs/GPTs/Projects → CONSTRUIR SKILLS (aprobado por el autor)"
+  - "Analogía maestra 3 reemplazada (aprobada por el autor): 'Una skill es el procedimiento que el empleado saca del archivador…'"
+  - "Doc 3 Flujo 3 reescrito: de playbook a skill; bootloader sale, entra descripción-disparador"
+  - "Doc 4 Fuego 4 y fila de rúbrica: GEM funcional → Skill funcional"
+  - "Doc 0: Era 3 incorpora SKILL.md, MCP y retiro de Gems/GPTs; cadena de valor con eslabón SKILL"
+  - "Manifiesto: Fases 5 y 6 incorporan MCP, composición de skills y migración entre plataformas"
+  - "Nuevo Documento 6 (07_…): única capa volátil, con fecha de vigencia y regla de verificación a 90 días"
+  - "Nuevo catálogo de ejercicios (08_…): EMPAQUETAR-01, CONSTRUIR-01, ORQUESTAR-01, OPERAR-01 redactados (v2.0, para revisión del autor); antes solo existían FUNDAR-01 y DISEÑAR-01"
+  - "Nueva Bitácora del Viajero: continuidad de fase entre conversaciones (las skills no tienen memoria)"
+  - "Doc 5: nueva sección B.7 (Agent Skills y MCP)"
+  - "Datos vencidos corregidos: GPT-4 → modelos GPT; Gemini 1.5/2.0 Pro → contexto largo con verificación"
+  - "Autoría: encabezado de contacto repetido en 7 archivos → una línea corta por archivo + bloque completo (con móvil) en SKILL.md §9"
+  - "Eliminado contenido ajeno (concepto visual de JANO) presente en el .md del 6-jul del Doc 2"
+targets:
+  Claude:
+    status: "⬜ pendiente"
+    notes: "Skill (requiere ejecución de código). Alternativa: Project con SKILL.md como instrucciones + references/ como conocimiento"
+  Gemini:
+    status: "⬜ pendiente"
+    notes: "Subir ZIP en gemini.google.com (web o Mac). Workspace: el Gem original migra como borrador inactivo no antes del 1-mar-2027; desactivarlo cuando la skill esté probada para evitar duplicado"
+  ChatGPT:
+    status: "⬜ pendiente"
+    notes: "Por verificar si Plus acepta skills personales (confirmado en Business/Enterprise/Edu). Fallback: Proyecto de ChatGPT con SKILL.md como instrucciones + references/"
+  Copilot:
+    status: "⬜ pendiente"
+    notes: "Skills en agentes declarativos: preview (Microsoft Learn 4-sep-2026) vs GA (Topedia 6-oct-2026) sin resolver. Usar COPILOT_instrucciones_agente.md (≤ 8.000 car.) + ZIP"

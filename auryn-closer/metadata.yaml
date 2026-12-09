@@ -1,0 +1,29 @@
+name: auryn-closer
+version: 2.0.0
+origin: "Gem (Auryn Closer v2.1)"
+created_date: 2026-10-31
+author: "Mauricio Ortega (@invernante) · mauricio.ortega@digma.co"
+references:
+  - {file: references/00_ADN_Auryn.md}
+  - {file: references/03_Plantilla_Mi_Vendedor.md}
+  - {file: references/04_Modelo_de_Charla_V21.md}
+  - {file: references/05_Playbook_90_Minutos.md}
+  - {file: references/06_Formulario_Participantes.md}
+  - {file: references/07_Glosario_Comercial.md}
+  - {file: references/08_Bloque_Dossier.md}
+changes_vs_original:
+  - Instrucciones del Project/GEM pasan a ser el cuerpo de SKILL.md (cobertura 100 %, transformación automática)
+  - ADN del personaje explícito (estándar ADN v1) en references/00_ADN_*
+  - 'Inicio de misión' reemplazado por Protocolo de Arranque adaptativo (las skills se activan a mitad de chat)
+  - Nombres de archivo de Knowledge Base sustituidos por punteros a references/
+  - CHANGELOG del original fuera del cuerpo (historial en el Google Doc fuente)
+  - 01_Project_Nombre_Descripcion_y_Despliegue no se empaqueta: su descripción pasa al campo description y sus pruebas a evals/pruebas.md
+  - Bloques de privacidad, modo formal y autoría agregados
+  - Sección 'EL BLOQUE PARA EL DOSSIER' movida íntegra a references/08_Bloque_Dossier.md (límite Copilot)
+  - DOSSIER_Mi_Vendedor.html se distribuye aparte (no es .md); orden de plataformas para el vendedor: Claude Project primero
+  - Excluidos por superados: v1.0 (framework de facilitador, deep research, playbook de activación) y guiones SIGNAL de la aceleratón
+targets:
+  Claude: "Skill (requiere ejecución de código). Alternativa: Project con SKILL.md como instrucciones."
+  Gemini: "Skill (cuenta personal: 18+ y Keep Activity). Alternativa: adjuntar SKILL_COMPLETO.md en el chat."
+  ChatGPT: "Skill/plugin si el plan lo permite (Plus por verificar). Alternativa: Proyecto con SKILL.md + references."
+  Copilot: "Agente declarativo + skill (ZIP). SKILL.md < 20.000 car.; instrucciones de agente <= 8.000."

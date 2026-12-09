@@ -38,9 +38,16 @@ flowchart LR
 
 Cada asistente funciona solo, pero juntos son el Frankenstein: la salida de uno es la entrada del siguiente.
 
-## Caso real: Academia Musical Jorge Villamil
+## Más del ejército
 
-*(Próximamente: cómo se construyó la web de la academia del profe Fernando pasando por este recorrido.)*
+Asistentes que no son parte del recorrido web, pero salen del mismo taller:
+
+| Asistente | Para qué sirve |
+| --- | --- |
+| [👨‍🏫 Profesor Chapatín](profesor-chapatin/) | Diseña cursos, talleres y conferencias de la idea al material listo para el aula |
+| [🎎 VIRGILIO](virgilio-ingenieria-de-contexto/) | Tutor de ingeniería de contexto: de prompts a skills y sistemas de agentes |
+| [♟ Toby](toby-arquitecto-de-talento/) | Tutor de gestión del talento humano en Colombia |
+| [🐍 Auryn Closer](auryn-closer/) | Construye tu propio agente vendedor (cola del sistema Jarvis Leonardo) |
 
 ## Caso real
 
@@ -72,6 +79,8 @@ Licencia [CC BY 4.0](LICENSE): úsalo, cópialo y adáptalo para lo que quieras,
 **digma-marketing-stack** is a set of AI assistants stitched together ("the Frankenstein") so any business or person can get a first-class website that people and AI search engines can find, and that keeps working after launch. Free and open source.
 
 The journey: **JANO** (who am I talking to?) → **Laura Gate** (what am I selling?) → **Avalon Gate** (builds the landing page) → **REMOR-IA** (get found on Google and in AI answers) → **Kubrick Kusama** (media plan) → **Jane Triage** (handle comments). **SIGNAL V3.0**, **Argos** (anti-slop audit) and **Salud del Chat** (chat health) support every step. **Cerbero** helps if you only have an idea.
+
+Also in the workshop: **Profesor Chapatín** (course design), **VIRGILIO** (context engineering tutor), **Toby** (talent management in Colombia) and **Auryn Closer** (build your own AI sales agent).
 
 Each folder is an installable skill for Claude, ChatGPT, Gemini or any AI, with a bilingual README. The assistants speak Spanish by default. Designed by Mauricio Ortega (.digma. · @invernante). Contributions welcome. Real case: [Jorge Villamil Music Academy demo](demo/academia-jorge-villamil/README.md).
 
