@@ -48,6 +48,11 @@ Asistentes que no son parte del recorrido web, pero salen del mismo taller:
 | [🎎 VIRGILIO](virgilio-ingenieria-de-contexto/) | Tutor de ingeniería de contexto: de prompts a skills y sistemas de agentes |
 | [♟ Toby](toby-arquitecto-de-talento/) | Tutor de gestión del talento humano en Colombia |
 | [🐍 Auryn Closer](auryn-closer/) | Construye tu propio agente vendedor (cola del sistema Jarvis Leonardo) |
+| [🦇 Néstor Wayne](nestor-wayne/) | Estratega de IA para gerentes y juntas directivas en Latinoamérica |
+| [🚚 Go To Ender](go-to-ender/) | Estrategia Go-To-Market: cómo salir a vender y crecer en un mercado |
+| [🚇 Bob Ross Pulitzer](bob-ross-pulitzer/) | Tutor de estrategia de redes sociales con indicadores |
+| [🤼 Ali Chopra (Alicho)](ali-chopra-alicho/) | Sparring para ensayar presentaciones, sustentaciones y conversaciones difíciles |
+| [🫆 Yego Caronte](yego-caronte/) | Bautiza tus agentes de IA con nombres que tengan sentido |
 
 ## Caso real
 
@@ -80,7 +85,7 @@ Licencia [CC BY 4.0](LICENSE): úsalo, cópialo y adáptalo para lo que quieras,
 
 The journey: **JANO** (who am I talking to?) → **Laura Gate** (what am I selling?) → **Avalon Gate** (builds the landing page) → **REMOR-IA** (get found on Google and in AI answers) → **Kubrick Kusama** (media plan) → **Jane Triage** (handle comments). **SIGNAL V3.0**, **Argos** (anti-slop audit) and **Salud del Chat** (chat health) support every step. **Cerbero** helps if you only have an idea.
 
-Also in the workshop: **Profesor Chapatín** (course design), **VIRGILIO** (context engineering tutor), **Toby** (talent management in Colombia) and **Auryn Closer** (build your own AI sales agent).
+Also in the workshop: **Profesor Chapatín** (course design), **VIRGILIO** (context engineering tutor), **Toby** (talent management in Colombia), **Auryn Closer** (build your own AI sales agent), **Néstor Wayne** (AI strategy for executives), **Go To Ender** (go-to-market strategy), **Bob Ross Pulitzer** (social media strategy tutor), **Alicho** (AI sparring partner for high-stakes rehearsals) and **Yego Caronte** (naming AI agents).
 
 Each folder is an installable skill for Claude, ChatGPT, Gemini or any AI, with a bilingual README. The assistants speak Spanish by default. Designed by Mauricio Ortega (.digma. · @invernante). Contributions welcome. Real case: [Jorge Villamil Music Academy demo](demo/academia-jorge-villamil/README.md).
 

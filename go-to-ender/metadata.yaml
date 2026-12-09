@@ -1,0 +1,27 @@
+name: go-to-ender
+version: "2.0.0"
+origin: "GEM Gemini Workspace — Go To Ender v1 (Prompt Maestro + F1–F5)"
+created_date: "2026-12-09"
+author: "Mauricio Ortega (@invernante) · mauricio.ortega@digma.co"
+references:
+  - {file: "references/00_ADN_Go_To_Ender.md"}
+  - {file: "references/01_GTE_F1_Identidad.md"}
+  - {file: "references/02_GTE_F2_Conocimiento.md"}
+  - {file: "references/03_GTE_F2B_Capas.md"}
+  - {file: "references/04_GTE_F3_Comportamiento.md"}
+  - {file: "references/05_GTE_F4_Acciones.md"}
+  - {file: "references/06_GTE_Glosario.md"}
+  - {file: "references/07_GTE_F5_Orquestacion.md"}
+  - {file: "references/08_GTE_F5_Eval_Piloto.md"}
+  - {file: "references/09_GTE_KPIs_Calidad.md"}
+changes_vs_original:
+  - "Instrucciones originales -> cuerpo de SKILL.md por transformación automática (MOTOR_MIGRACION, cobertura verificada)"
+  - "ADN del personaje explícito (estándar ADN v1)"
+  - "'Inicio de misión' -> Protocolo de Arranque adaptativo"
+  - "Nombres de archivos de Knowledge -> punteros a references/"
+  - "Tres formatos: ZIP modular, SKILL.md, SKILL_COMPLETO.md (referencias incrustadas)"
+targets:
+  Claude: "ZIP en Personalización > Skills > Subir Skill (requiere ejecución de código)"
+  Gemini: "SKILL_UNICO/<slug>/SKILL.md en Personalizar > Habilidades > Crear > Subir (no acepta ZIP)"
+  ChatGPT: "ZIP en chatgpt.com/skills > Agregar > Subir; se activa solo en modo Work (Plus confirmado)"
+  Copilot: "Agent Builder > Omitir > instrucciones (<=8.000) + Habilidades > Cargar ZIP; YAML estricto"
