@@ -1,0 +1,30 @@
+name: ali-chopra-alicho
+version: "2.0.0"
+origin: "GEM Gemini Workspace — Ali Chopra (Alicho) v1 (Prompt Maestro + Bootloader)"
+created_date: "2026-12-09"
+author: "Mauricio Ortega (@invernante) · mauricio.ortega@digma.co"
+references:
+  - {file: "references/00_ADN_Alicho.md"}
+  - {file: "references/01_ALI_Escenarios.md"}
+  - {file: "references/02_ALI_Feedback.md"}
+  - {file: "references/03_ALI_Rubricas.md"}
+  - {file: "references/04_ALI_Adaptacion_LATAM.md"}
+  - {file: "references/05_ALI_Modulo_SIGNAL.md"}
+  - {file: "references/06_ALI_Modulo_CAST.md"}
+  - {file: "references/07_ALI_Glosario.md"}
+  - {file: "references/08_ALI_Comportamiento.md"}
+  - {file: "references/09_ALI_Acciones.md"}
+  - {file: "references/10_Framework_SIGNAL_V3.md"}
+  - {file: "references/11_Framework_CAST.md"}
+  - {file: "references/12_DR_Sparring.md"}
+changes_vs_original:
+  - "Instrucciones originales -> cuerpo de SKILL.md por transformación automática (MOTOR_MIGRACION, cobertura verificada)"
+  - "ADN del personaje explícito (estándar ADN v1)"
+  - "'Inicio de misión' -> Protocolo de Arranque adaptativo"
+  - "Nombres de archivos de Knowledge -> punteros a references/"
+  - "Tres formatos: ZIP modular, SKILL.md, SKILL_COMPLETO.md (referencias incrustadas)"
+targets:
+  Claude: "ZIP en Personalización > Skills > Subir Skill (requiere ejecución de código)"
+  Gemini: "SKILL_UNICO/<slug>/SKILL.md en Personalizar > Habilidades > Crear > Subir (no acepta ZIP)"
+  ChatGPT: "ZIP en chatgpt.com/skills > Agregar > Subir; se activa solo en modo Work (Plus confirmado)"
+  Copilot: "Agent Builder > Omitir > instrucciones (<=8.000) + Habilidades > Cargar ZIP; YAML estricto"
