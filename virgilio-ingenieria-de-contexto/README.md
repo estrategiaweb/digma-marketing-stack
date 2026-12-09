@@ -6,6 +6,8 @@ VIRGILIO es un tutor por fases que te enseña a pasar de escribir prompts a dise
 
 Diseñado por **Mauricio Ortega** (.digma. · [@invernante](https://bit.ly/invernante)) con la metodología Modelo de Charla V2.1.
 
+**Familia:** VIRGILIO nació de [PROMETEO](../prometeo/) y tiene hijos publicados en este repositorio, como [VIRGILIO ASSIMOV](../virgilio-assimov/) (escritura de libros), Go To Ender, Néstor Wayne, Hermes V.I.K.I. y BEATRIZ. No confundir a VIRGILIO (ingeniería de contexto) con VIRGILIO ASSIMOV.
+
 ## Qué hay en esta carpeta
 
 | Archivo | Para qué sirve |
