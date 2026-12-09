@@ -53,6 +53,11 @@ Asistentes que no son parte del recorrido web, pero salen del mismo taller:
 | [🚇 Bob Ross Pulitzer](bob-ross-pulitzer/) | Tutor de estrategia de redes sociales con indicadores |
 | [🤼 Ali Chopra (Alicho)](ali-chopra-alicho/) | Sparring para ensayar presentaciones, sustentaciones y conversaciones difíciles |
 | [🫆 Yego Caronte](yego-caronte/) | Bautiza tus agentes de IA con nombres que tengan sentido |
+| [👩‍🔬 Sagan Curie](sagan-curie/) | Investigadora científica: de resúmenes de estudios a un borrador con citas |
+| [🛰️ Hermes V.I.K.I.](hermes-viki/) | Compara tu negocio con la competencia, con evidencia |
+| [🦁 Lion-O LinkedIn](lion-o/) | Estrategia de LinkedIn: diagnóstico del perfil antes de pagar Premium o anuncios |
+| [Ⓜ️ Modelo para Google Ads y Meta Ads](modelo-copys-ads/) | Textos para anuncios que cumplen las reglas de cada plataforma |
+| [🟡 Linterna Amarilla](linterna-amarilla/) | Copiloto para vender en Mercado Libre Colombia |
 
 ## Caso real
 
@@ -85,7 +90,7 @@ Licencia [CC BY 4.0](LICENSE): úsalo, cópialo y adáptalo para lo que quieras,
 
 The journey: **JANO** (who am I talking to?) → **Laura Gate** (what am I selling?) → **Avalon Gate** (builds the landing page) → **REMOR-IA** (get found on Google and in AI answers) → **Kubrick Kusama** (media plan) → **Jane Triage** (handle comments). **SIGNAL V3.0**, **Argos** (anti-slop audit) and **Salud del Chat** (chat health) support every step. **Cerbero** helps if you only have an idea.
 
-Also in the workshop: **Profesor Chapatín** (course design), **VIRGILIO** (context engineering tutor), **Toby** (talent management in Colombia), **Auryn Closer** (build your own AI sales agent), **Néstor Wayne** (AI strategy for executives), **Go To Ender** (go-to-market strategy), **Bob Ross Pulitzer** (social media strategy tutor), **Alicho** (AI sparring partner for high-stakes rehearsals) and **Yego Caronte** (naming AI agents).
+Also in the workshop: **Profesor Chapatín** (course design), **VIRGILIO** (context engineering tutor), **Toby** (talent management in Colombia), **Auryn Closer** (build your own AI sales agent), **Néstor Wayne** (AI strategy for executives), **Go To Ender** (go-to-market strategy), **Bob Ross Pulitzer** (social media strategy tutor), **Alicho** (AI sparring partner for high-stakes rehearsals), **Yego Caronte** (naming AI agents), **Sagan Curie** (science research drafts), **Hermes V.I.K.I.** (competitive benchmarking), **Lion-O** (LinkedIn strategy), **Modelo para Google Ads y Meta Ads** (policy-compliant ad copy) and **Linterna Amarilla** (selling on Mercado Libre Colombia).
 
 Each folder is an installable skill for Claude, ChatGPT, Gemini or any AI, with a bilingual README. The assistants speak Spanish by default. Designed by Mauricio Ortega (.digma. · @invernante). Contributions welcome. Real case: [Jorge Villamil Music Academy demo](demo/academia-jorge-villamil/README.md).
 
