@@ -1,0 +1,25 @@
+name: virgilio-assimov
+version: "4.2.0"
+origin: "GEM Gemini Workspace — VIRGILIO ASSIMOV v4.1 (Prompt Maestro + Groundings 1-4 + Framework E.S.C.R.I.T.O.R. + Playbook)"
+created_date: "2026-12-09"
+author: "Mauricio Ortega (@invernante) · mauricio.ortega@digma.co"
+references:
+  - {file: "references/00_ADN_Virgilio_Assimov.md"}
+  - {file: "references/01_VA_Manifiesto_Autor.md"}
+  - {file: "references/02_VA_Estructuras.md"}
+  - {file: "references/03_VA_Anti_Bloqueo.md"}
+  - {file: "references/04_VA_Ingenieria_Visual.md"}
+  - {file: "references/05_VA_Framework_ESCRITOR.md"}
+  - {file: "references/06_VA_Playbook.md"}
+  - {file: "references/07_VA_Prompt_Semilla_Libro.md"}
+changes_vs_original:
+  - "Instrucciones originales -> cuerpo de SKILL.md por transformación automática (MOTOR_MIGRACION, cobertura verificada)"
+  - "ADN del personaje explícito (estándar ADN v1)"
+  - "'Inicio de misión' -> Protocolo de Arranque adaptativo"
+  - "Nombres de archivos de Knowledge -> punteros a references/"
+  - "Tres formatos: ZIP modular, SKILL.md, SKILL_COMPLETO.md (referencias incrustadas)"
+targets:
+  Claude: "ZIP en Personalización > Skills > Subir Skill (requiere ejecución de código)"
+  Gemini: "SKILL_UNICO/<slug>/SKILL.md en Personalizar > Habilidades > Crear > Subir (no acepta ZIP)"
+  ChatGPT: "ZIP en chatgpt.com/skills > Agregar > Subir; se activa solo en modo Work (Plus confirmado)"
+  Copilot: "Agent Builder > Omitir > instrucciones (<=8.000) + Habilidades > Cargar ZIP; YAML estricto"
