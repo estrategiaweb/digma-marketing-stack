@@ -379,8 +379,17 @@ $("strip").addEventListener("pointerout",e=>{if(e.target.closest("button[data-s]
 $("strip").addEventListener("focusin",e=>{const b=e.target.closest("button[data-s]");if(b)showTip(b)});
 $("strip").addEventListener("focusout",hideTip);
 $("strip").addEventListener("scroll",hideTip,{passive:true});
-$("prev").onclick=()=>$("strip").scrollBy({left:-$("strip").clientWidth*.8,behavior:"smooth"});
-$("next").onclick=()=>$("strip").scrollBy({left:$("strip").clientWidth*.8,behavior:"smooth"});
+$("prev").onclick=()=>{holdAuto();$("strip").scrollBy({left:-$("strip").clientWidth*.8,behavior:"smooth"})};
+$("next").onclick=()=>{holdAuto();$("strip").scrollBy({left:$("strip").clientWidth*.8,behavior:"smooth"})};
+/* El menú de emojis avanza solo cada 3,5 s para mostrar que hay más tropa; se detiene si la persona lo toca */
+let autoHold=0;function holdAuto(ms){autoHold=Date.now()+(ms||12000)}
+(function(){const st=$("strip");if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+let over=false;st.addEventListener("pointerenter",()=>over=true);st.addEventListener("pointerleave",()=>over=false);
+["pointerdown","touchstart","wheel","focusin"].forEach(ev=>st.addEventListener(ev,()=>holdAuto(),{passive:true}));
+setInterval(()=>{if(over||document.hidden||Date.now()<autoHold||document.querySelector("dialog[open]"))return;
+const max=st.scrollWidth-st.clientWidth;if(max<8)return;
+if(st.scrollLeft>=max-4)st.scrollTo({left:0,behavior:"smooth"});else st.scrollBy({left:104,behavior:"smooth"})},3500)})();
+
 // misiones
 $("route").innerHTML=ROUTE.map((s,i)=>`<button class="stop" type="button" data-s="${s}"><span class="n">Misión ${i+1}</span><span class="e">${by[s][1]}</span><b>${esc(by[s][2])}</b><small>${esc(by[s][4])}</small></button>`).join("");
 $("always").innerHTML=ALWAYS.map(s=>`<button type="button" data-s="${s}">${by[s][1]} ${esc(by[s][2])}</button>`).join("");
