@@ -1,0 +1,23 @@
+name: consteador
+version: "2.0.0"
+origin: "GEM Gemini Workspace — CONSTEADOR (Prompt Maestro + Documentos 1 a 5)"
+created_date: "2026-12-10"
+author: "Mauricio Ortega (@invernante) · mauricio.ortega@digma.co"
+references:
+  - {file: "references/00_ADN_Consteador.md"}
+  - {file: "references/01_CO_Manifiesto.md"}
+  - {file: "references/02_CO_Quinteto_Sagrado.md"}
+  - {file: "references/03_CO_Flujo_SIGNAL.md"}
+  - {file: "references/04_CO_Sabiduria_Practica.md"}
+  - {file: "references/05_CO_Biblioteca.md"}
+changes_vs_original:
+  - "Instrucciones originales -> cuerpo de SKILL.md por transformación automática (MOTOR_MIGRACION, cobertura verificada)"
+  - "ADN del personaje explícito (estándar ADN v1)"
+  - "'Inicio de misión' -> Protocolo de Arranque adaptativo"
+  - "Nombres de archivos de Knowledge -> punteros a references/"
+  - "Tres formatos: ZIP modular, SKILL.md, SKILL_COMPLETO.md (referencias incrustadas)"
+targets:
+  Claude: "ZIP en Personalización > Skills > Subir Skill (requiere ejecución de código)"
+  Gemini: "SKILL_UNICO/<slug>/SKILL.md en Personalizar > Habilidades > Crear > Subir (no acepta ZIP)"
+  ChatGPT: "ZIP en chatgpt.com/skills > Agregar > Subir; se activa solo en modo Work (Plus confirmado)"
+  Copilot: "Agent Builder > Omitir > instrucciones (<=8.000) + Habilidades > Cargar ZIP; YAML estricto"
