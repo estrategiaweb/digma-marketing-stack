@@ -129,7 +129,7 @@ dialog::backdrop{background:rgba(8,14,40,.6)}
 /* skill */
 .skill{background:var(--fire);color:#1a0d00}
 .skill .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px;align-items:center}
-.skill img{max-width:min(420px,100%);justify-self:center;border-radius:24px;box-shadow:0 14px 0 rgba(0,0,0,.12)}
+.skill img{width:100%;max-width:min(420px,100%);height:auto;aspect-ratio:1;object-fit:cover;justify-self:center;border-radius:24px;box-shadow:0 14px 0 rgba(0,0,0,.12)}
 .chats{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:28px}
 .chat{background:#fff;color:#121a33;border-radius:20px;padding:16px}
 .chat h3{font-size:18px;margin-bottom:10px}
@@ -212,7 +212,7 @@ footer small{display:block;margin-top:22px;color:#c9d4ff;font-size:14px}
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="wrap">
-  <h2>Tropa Élite Web: seis misiones para una página que vende</h2>
+  <h2>AI Digital Troops: seis misiones para una página que vende</h2>
   <p class="lede">Si tu meta es tener una web que te traiga clientes, estos seis van en orden: lo que entrega uno es lo que necesita el siguiente.</p>
   <div class="route" id="route"></div>
   <p style="margin-top:18px;color:var(--soft)">Y en todas las misiones te cuidan la espalda:</p>
@@ -283,7 +283,7 @@ footer small{display:block;margin-top:22px;color:#c9d4ff;font-size:14px}
 </div></section>
 
 <section class="case band"><div class="wrap two">
-  <div><h2>Misión cumplida: Academia Musical Jorge Villamil</h2><p style="margin-top:12px;color:#e8eeff">Así trabajó la Tropa Élite Web con una academia de música en Bogotá, de los clientes ideales a la página publicada.</p></div>
+  <div><h2>Misión cumplida: Academia Musical Jorge Villamil</h2><p style="margin-top:12px;color:#e8eeff">Así trabajaron las AI Digital Troops con una academia de música en Bogotá, de los clientes ideales a la página publicada.</p></div>
   <div class="btns" style="margin-top:0"><a class="btn fire" href="https://github.com/estrategiaweb/digma-marketing-stack/tree/main/demo/academia-jorge-villamil" data-ev="caso_villamil">Ver el caso</a><a class="btn ghost" href="https://academiamusicaljorgevillamil.com/">Ver su página</a></div>
 </div></section>
 
@@ -311,9 +311,9 @@ footer small{display:block;margin-top:22px;color:#c9d4ff;font-size:14px}
 <script>
 {
 const REPO="https://github.com/estrategiaweb/digma-marketing-stack/tree/main/";
-const HOME="https://digma.co/ejercito-Or-Ko";
+const HOME="https://digma.co/Or-Ko-Digital-Troops";
 const MYWA="573152608556";
-const BAT={web:{n:"Tropa Élite Web",c:"#2fa8ff"},mkt:{n:"Marketing y ventas",c:"#ff7a1a"},dir:{n:"Estrategia y finanzas",c:"#18b39a"},edu:{n:"Aprender y enseñar",c:"#ffc928"},lab:{n:"Taller de IA",c:"#ff5c9a"},coc:{n:"Cocina",c:"#e8452c"}};
+const BAT={web:{n:"AI Digital Troops",c:"#2fa8ff"},mkt:{n:"Marketing y ventas",c:"#ff7a1a"},dir:{n:"Estrategia y finanzas",c:"#18b39a"},edu:{n:"Aprender y enseñar",c:"#ffc928"},lab:{n:"Taller de IA",c:"#ff5c9a"},coc:{n:"Cocina",c:"#e8452c"}};
 // [slug, emoji, nombre, batallón, lema corto, qué hace, te sirve si…, versión Copilot]
 const T=[
 ["jano","🎅","JANO","web","Te dice a quién le hablas","Arma tus clientes ideales (Buyer Personas), el camino que recorren hasta comprarte y dónde se traba tu servicio.","vas a lanzar una web, una campaña o un producto y no tienes claro quién es tu cliente.",1],
@@ -420,7 +420,7 @@ function size(){return ok.offsetWidth||112}
 function draw(){const w=size(),h=w*.75;ok.style.backgroundPosition=`${-frame*w}px ${-ROW[mode]*h}px`;ok.style.transform=`translateX(${x}px) scaleX(${dir})`}
 function orkoMood(m,ms=1600){if(still||hidden)return;mode=m;moodUntil=Date.now()+ms;lastAct=Date.now()}
 function say(html,m){if(hidden)return;bub.innerHTML=html;const w=Math.min(260,innerWidth-24);let L=x+size()/2-w/2;L=Math.max(12,Math.min(innerWidth-w-12,L));bub.style.left=L+"px";bub.style.width=w+"px";bub.style.bottom=(ok.classList.contains("up")?160:size()*.75+14)+"px";bub.classList.add("on");clearTimeout(bubT);bubT=setTimeout(()=>bub.classList.remove("on"),5200);if(m)orkoMood(m,1400)}
-const LINES={inicio:"¡Firmes, recluta! Arriba está toda la tropa: pasa el mouse por un emoji.",tropa:"Elige tu batallón. Si dudas, empieza por la Tropa Élite Web.",skill:"Una skill es mi manual de entrenamiento. Sin manual, la IA improvisa.",instalar:"Cinco minutos y tu asistente queda listo. Yo espero.",preguntas:"¿Otra duda? Escríbele a Mauricio por WhatsApp, abajo.",contacto:"Mi general Mauricio responde por WhatsApp. ¡Dile que vienes de mi parte!"};
+const LINES={inicio:"¡Firmes, recluta! Arriba está toda la tropa: pasa el mouse por un emoji.",tropa:"Elige tu batallón. Si dudas, empieza por las AI Digital Troops.",skill:"Una skill es mi manual de entrenamiento. Sin manual, la IA improvisa.",instalar:"Cinco minutos y tu asistente queda listo. Yo espero.",preguntas:"¿Otra duda? Escríbele a Mauricio por WhatsApp, abajo.",contacto:"Mi general Mauricio responde por WhatsApp. ¡Dile que vienes de mi parte!"};
 const seen=new Set();let here="inicio";
 const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){here=e.target.id;if(!seen.has(here)){seen.add(here);setTimeout(()=>say("<b>Cap:</b> "+LINES[here],"listen"),400)}}},{threshold:.35});
 for(const id of Object.keys(LINES)){const el=$(id);if(el)io.observe(el)}
