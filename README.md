@@ -64,6 +64,12 @@ Asistentes que no son parte del recorrido web, pero salen del mismo taller:
 | [🔰 WhatsApp Link Master Pro](whatsapp-link-master/) | Enlaces de chat directo de WhatsApp sin errores, para cualquier país |
 | [💚 BEATRIZ](beatriz/) | Base de un agente de ventas por suscripción para WhatsApp e Instagram |
 | [🤖 DRFM](drfm/) | Análisis RFM: segmenta tus clientes y define qué hacer con cada grupo |
+| [🧁 Hestia Escoffier](hestia-escoffier/) | Mira la foto de un plato o una bebida y reconstruye la receta |
+| [👩‍🍳 La Mulata con Sabor](la-mulata-con-sabor/) | Adapta recetas españolas a la cocina colombiana |
+| [📋 Ariadna Brainiac](ariadna-brainiac/) | Pasa PDFs y presentaciones a Markdown completo, sin resumir |
+| [👷 Py-Metron Cadmo](py-metron-cadmo/) | Tutor para automatizar informes con Python, de los datos al PowerPoint |
+| [💵 Liquidador PILA Pro](liquidador-pila-independientes/) | Calcula y revisa la seguridad social de independientes en Colombia |
+| [🛃 Gorgori Controller](gorgori-controller/) | Controller financiero: costos, presupuesto y P&L con datos reales |
 
 ## Caso real
 
@@ -96,7 +102,7 @@ Licencia [CC BY 4.0](LICENSE): úsalo, cópialo y adáptalo para lo que quieras,
 
 The journey: **JANO** (who am I talking to?) → **Laura Gate** (what am I selling?) → **Avalon Gate** (builds the landing page) → **REMOR-IA** (get found on Google and in AI answers) → **Kubrick Kusama** (media plan) → **Jane Triage** (handle comments). **SIGNAL V3.0**, **Argos** (anti-slop audit) and **Salud del Chat** (chat health) support every step. **Cerbero** helps if you only have an idea.
 
-Also in the workshop: **Profesor Chapatín** (course design), **VIRGILIO** (context engineering tutor), **Toby** (talent management in Colombia), **Auryn Closer** (build your own AI sales agent), **Néstor Wayne** (AI strategy for executives), **Go To Ender** (go-to-market strategy), **Bob Ross Pulitzer** (social media strategy tutor), **Alicho** (AI sparring partner for high-stakes rehearsals), **Yego Caronte** (naming AI agents), **Sagan Curie** (science research drafts), **Hermes V.I.K.I.** (competitive benchmarking), **Lion-O** (LinkedIn strategy), **Modelo para Google Ads y Meta Ads** (policy-compliant ad copy) **Linterna Amarilla** (selling on Mercado Libre Colombia), **PROMETEO** (AI tutor builder) with **The Oracle of Prometheus** (its second screen), **VIRGILIO ASSIMOV** (write and publish your first book), **WhatsApp Link Master Pro** (error-free WhatsApp links), **BEATRIZ** (subscription sales agent for WhatsApp/Instagram) and **DRFM** (RFM customer segmentation).
+Also in the workshop: **Profesor Chapatín** (course design), **VIRGILIO** (context engineering tutor), **Toby** (talent management in Colombia), **Auryn Closer** (build your own AI sales agent), **Néstor Wayne** (AI strategy for executives), **Go To Ender** (go-to-market strategy), **Bob Ross Pulitzer** (social media strategy tutor), **Alicho** (AI sparring partner for high-stakes rehearsals), **Yego Caronte** (naming AI agents), **Sagan Curie** (science research drafts), **Hermes V.I.K.I.** (competitive benchmarking), **Lion-O** (LinkedIn strategy), **Modelo para Google Ads y Meta Ads** (policy-compliant ad copy) **Linterna Amarilla** (selling on Mercado Libre Colombia), **PROMETEO** (AI tutor builder) with **The Oracle of Prometheus** (its second screen), **VIRGILIO ASSIMOV** (write and publish your first book), **WhatsApp Link Master Pro** (error-free WhatsApp links), **BEATRIZ** (subscription sales agent for WhatsApp/Instagram), **DRFM** (RFM customer segmentation), **Hestia Escoffier** (recipe from a food photo), **La Mulata con Sabor** (Spanish recipes adapted to Colombia), **Ariadna Brainiac** (verbatim PDF-to-Markdown), **Py-Metron Cadmo** (Python data automation tutor), **Liquidador PILA Pro** (Colombian social security for contractors) and **Gorgori Controller** (financial controller).
 
 Each folder is an installable skill for Claude, ChatGPT, Gemini or any AI, with a bilingual README. The assistants speak Spanish by default. Designed by Mauricio Ortega (.digma. · @invernante). Contributions welcome. Real case: [Jorge Villamil Music Academy demo](demo/academia-jorge-villamil/README.md).
 

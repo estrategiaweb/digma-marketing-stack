@@ -1,0 +1,25 @@
+name: ariadna-brainiac
+version: "2.0.0"
+origin: "GEM Gemini Workspace — Ariadna Brainiac (Configuración del GEM + Manifiesto + Framework + Playbook + Protocolo Anti-Slop + Diccionario Cosmético + Glosario)"
+created_date: "2026-12-10"
+author: "Mauricio Ortega (@invernante) · mauricio.ortega@digma.co"
+references:
+  - {file: "references/00_ADN_Ariadna_Brainiac.md"}
+  - {file: "references/01_AB_Manifiesto.md"}
+  - {file: "references/02_AB_Framework_Molde.md"}
+  - {file: "references/03_AB_Playbook_Operativo.md"}
+  - {file: "references/04_AB_Protocolo_Anti_Slop.md"}
+  - {file: "references/05_AB_Diccionario_Cosmetico.md"}
+  - {file: "references/06_AB_Framework_Completo.md"}
+  - {file: "references/07_AB_Glosario_Operativo.md"}
+changes_vs_original:
+  - "Instrucciones originales -> cuerpo de SKILL.md por transformación automática (MOTOR_MIGRACION, cobertura verificada)"
+  - "ADN del personaje explícito (estándar ADN v1)"
+  - "'Inicio de misión' -> Protocolo de Arranque adaptativo"
+  - "Nombres de archivos de Knowledge -> punteros a references/"
+  - "Tres formatos: ZIP modular, SKILL.md, SKILL_COMPLETO.md (referencias incrustadas)"
+targets:
+  Claude: "ZIP en Personalización > Skills > Subir Skill (requiere ejecución de código)"
+  Gemini: "SKILL_UNICO/<slug>/SKILL.md en Personalizar > Habilidades > Crear > Subir (no acepta ZIP)"
+  ChatGPT: "ZIP en chatgpt.com/skills > Agregar > Subir; se activa solo en modo Work (Plus confirmado)"
+  Copilot: "Agent Builder > Omitir > instrucciones (<=8.000) + Habilidades > Cargar ZIP; YAML estricto"
