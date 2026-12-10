@@ -1,0 +1,20 @@
+name: liquidador-pila-independientes
+version: "3.0.0"
+origin: "Skill de Claude liquidador-pila-independientes (versión vigente, oct-2026) sobre el GEM Liquidador Experto de Planilla PILA (Independientes)"
+created_date: "2026-12-10"
+author: "Mauricio Ortega (@invernante) · mauricio.ortega@digma.co"
+references:
+  - {file: "references/00_ADN_Liquidador_PILA.md"}
+  - {file: "references/01_LP_Parametros_2026.md"}
+changes_vs_original:
+  - "Instrucciones originales -> cuerpo de SKILL.md por transformación automática (MOTOR_MIGRACION, cobertura verificada)"
+  - "ADN del personaje explícito (estándar ADN v1)"
+  - "'Inicio de misión' -> Protocolo de Arranque adaptativo"
+  - "Nombres de archivos de Knowledge -> punteros a references/"
+  - "Tres formatos: ZIP modular, SKILL.md, SKILL_COMPLETO.md (referencias incrustadas)"
+  - "Base = skill de Claude (más nueva que el GEM): motor de cálculo en scripts/liquidar.py, regla corregida de ingreso < 1 SMMLV, modo validación, bloque de seguimiento y guía MiPlanilla"
+targets:
+  Claude: "ZIP en Personalización > Skills > Subir Skill (requiere ejecución de código)"
+  Gemini: "SKILL_UNICO/<slug>/SKILL.md en Personalizar > Habilidades > Crear > Subir (no acepta ZIP)"
+  ChatGPT: "ZIP en chatgpt.com/skills > Agregar > Subir; se activa solo en modo Work (Plus confirmado)"
+  Copilot: "Agent Builder > Omitir > instrucciones (<=8.000) + Habilidades > Cargar ZIP; YAML estricto"

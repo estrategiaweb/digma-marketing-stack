@@ -1,0 +1,25 @@
+name: py-metron-cadmo
+version: "2.0.0"
+origin: "GEM Gemini Workspace y Proyecto Claude — Py-Metron Cadmo (Prompt Maestro v4 + Documentos 0 a 5 + Glosario; mismos archivos sincronizados en ambos)"
+created_date: "2026-12-10"
+author: "Mauricio Ortega (@invernante) · mauricio.ortega@digma.co"
+references:
+  - {file: "references/00_ADN_Py_Metron_Cadmo.md"}
+  - {file: "references/00_PM_Marco_Conceptual.md"}
+  - {file: "references/01_PM_Manifiesto.md"}
+  - {file: "references/02_PM_Componentes.md"}
+  - {file: "references/03_PM_Tecnicas_Recetas.md"}
+  - {file: "references/04_PM_Buenas_Practicas.md"}
+  - {file: "references/05_PM_Ecosistema.md"}
+  - {file: "references/06_PM_Glosario.md"}
+changes_vs_original:
+  - "Instrucciones originales -> cuerpo de SKILL.md por transformación automática (MOTOR_MIGRACION, cobertura verificada)"
+  - "ADN del personaje explícito (estándar ADN v1)"
+  - "'Inicio de misión' -> Protocolo de Arranque adaptativo"
+  - "Nombres de archivos de Knowledge -> punteros a references/"
+  - "Tres formatos: ZIP modular, SKILL.md, SKILL_COMPLETO.md (referencias incrustadas)"
+targets:
+  Claude: "ZIP en Personalización > Skills > Subir Skill (requiere ejecución de código)"
+  Gemini: "SKILL_UNICO/<slug>/SKILL.md en Personalizar > Habilidades > Crear > Subir (no acepta ZIP)"
+  ChatGPT: "ZIP en chatgpt.com/skills > Agregar > Subir; se activa solo en modo Work (Plus confirmado)"
+  Copilot: "Agent Builder > Omitir > instrucciones (<=8.000) + Habilidades > Cargar ZIP; YAML estricto"
