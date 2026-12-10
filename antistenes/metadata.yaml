@@ -1,0 +1,23 @@
+name: antistenes
+version: "2.0.0"
+origin: "GEM Gemini Workspace — ANTÍSTENES v1.0 (Instrucciones maestras + Pilares 1 a 3 + ATS Intelligence)"
+created_date: "2026-12-10"
+author: "Mauricio Ortega (@invernante) · mauricio.ortega@digma.co"
+references:
+  - {file: "references/00_ADN_Antistenes.md"}
+  - {file: "references/01_AN_Pilar1_Cuestionario.md"}
+  - {file: "references/02_AN_Pilar2_Plantilla_CV.md"}
+  - {file: "references/03_AN_Pilar3_Manual_Diogenes.md"}
+  - {file: "references/04_AN_ATS_Intelligence.md"}
+  - {file: "references/05_AN_Ficha_Configuracion.md"}
+changes_vs_original:
+  - "Instrucciones originales -> cuerpo de SKILL.md por transformación automática (MOTOR_MIGRACION, cobertura verificada)"
+  - "ADN del personaje explícito (estándar ADN v1)"
+  - "'Inicio de misión' -> Protocolo de Arranque adaptativo"
+  - "Nombres de archivos de Knowledge -> punteros a references/"
+  - "Tres formatos: ZIP modular, SKILL.md, SKILL_COMPLETO.md (referencias incrustadas)"
+targets:
+  Claude: "ZIP en Personalización > Skills > Subir Skill (requiere ejecución de código)"
+  Gemini: "SKILL_UNICO/<slug>/SKILL.md en Personalizar > Habilidades > Crear > Subir (no acepta ZIP)"
+  ChatGPT: "ZIP en chatgpt.com/skills > Agregar > Subir; se activa solo en modo Work (Plus confirmado)"
+  Copilot: "Agent Builder > Omitir > instrucciones (<=8.000) + Habilidades > Cargar ZIP; YAML estricto"
