@@ -1,6 +1,13 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-MFRRT48K');</script>
+<!-- End Google Tag Manager -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ejército de Captain Or-Ko</title>
@@ -176,6 +183,9 @@ footer small{display:block;margin-top:22px;color:#c9d4ff;font-size:14px}
 </style>
 </head>
 <body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MFRRT48K" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
 <nav class="nav" aria-label="Navegación">
   <div class="row">
     <a class="brand" href="#inicio">🐉 Ejército .digma.</a>
@@ -363,6 +373,10 @@ const ALWAYS=["signal-v3","argos-no-slop-baley","diagnostico-integridad","jarvis
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const by=Object.fromEntries(T.map(t=>[t[0],t]));
 const $=id=>document.getElementById(id);
+/* Los enlaces que salen de la página (GitHub, WhatsApp, LinkedIn...) se abren en otra pestaña */
+const extLink=a=>{if(a&&a.href&&/^https?:/.test(a.href)&&a.host!==location.host){a.target="_blank";a.rel="noopener"}};
+document.querySelectorAll("a[href]").forEach(extLink);
+document.addEventListener("click",e=>extLink(e.target.closest&&e.target.closest("a[href]")),true);
 const track=(ev,p)=>{try{(window.dataLayer=window.dataLayer||[]).push({event:ev,...p});if(window.gtag)gtag("event",ev,p)}catch(e){}};
 $("n0").textContent=T.length;
 const waMe=`https://wa.me/${MYWA}?text=`+encodeURIComponent("Hola Mauricio 👋 Vengo de la página del Ejército de Captain Or-Ko ("+HOME+") y quiero saber más.");
