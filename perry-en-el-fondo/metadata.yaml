@@ -1,0 +1,33 @@
+name: perry-en-el-fondo
+version: "2.0.0"
+origin: "GEM Gemini Workspace — 🦆 Perry en el Fondo (conocimiento: Prompt Maestro de Jeison Dalí + Framework SIGNAL V3.0)"
+created_date: "2026-12-16"
+author: "Mauricio Ortega (@invernante) · mauricio.ortega@digma.co"
+original_folder: "🦆 Perry en el fondo (Drive)"
+migrated_from:
+  - "GEM Perry en el Fondo (instrucciones + descripción)"
+  - "Doc JEISON DALÍ - PROMPT MAESTRO (ya publicado como skill jeison-dali)"
+  - "Doc FRAMEWORK SIGNAL V3.0 (ya publicado como skill signal-v3)"
+references:
+  - {file: "references/00_ADN_Perry_en_el_Fondo.md"}
+  - {file: "references/01_PF_Instrucciones_Originales_GEM.md"}
+  - {file: "references/02_PF_Esquema_JSON.md"}
+  - {file: "references/03_PF_Reglas_de_Camara_Real.md"}
+  - {file: "references/04_PF_Prompts_por_Motor.md"}
+  - {file: "references/05_PF_Modo_Formulario.md"}
+changes_vs_original:
+  - "Instrucciones del GEM (pegadas dos veces) -> una sola copia íntegra en references/01 y cuerpo de SKILL.md escrito a mano sin perder contenido"
+  - "ADN del personaje explícito (estándar ADN v1), con regla de homenaje: sin imágenes, frases ni marcas del personaje de la serie"
+  - "Esquema JSON v2: une las versiones de 35 mm y 85 mm, agrega formato de salida, ajuste a la persona, negativos y supuestos"
+  - "Nuevo: paso 6 'tu cámara real' (luz, ropa, plataforma, motor) y reglas de cámara real para Zoom, Meet y Teams"
+  - "Nuevo: modo rápido de formulario de 12 campos (contrato de la página digma.co/herramientas/creador-de-fondos-para-reuniones)"
+  - "Nuevo: prompt maestro con ajustes para ChatGPT y Nano Banana, control de calidad y ajustes después de la primera imagen"
+  - "Prohibido usar personajes, logos o marcas de terceros y rostros reales; propone un ícono original"
+  - "Tres formatos: ZIP modular, SKILL.md, SKILL_COMPLETO.md (referencias incrustadas)"
+changelog:
+  - {version: "2.0.0", date: "2026-12-16", note: "Migración del GEM a skill con mejoras de uso real"}
+targets:
+  Claude: "ZIP en Personalización > Skills > Subir Skill (requiere ejecución de código)"
+  Gemini: "SKILL_UNICO/<slug>/SKILL.md en Personalizar > Habilidades > Crear > Subir (no acepta ZIP)"
+  ChatGPT: "ZIP en chatgpt.com/skills > Agregar > Subir; se activa solo en modo Work (Plus confirmado)"
+  Copilot: "Agent Builder > Omitir > instrucciones (<=8.000) + Habilidades > Cargar ZIP; YAML estricto"
