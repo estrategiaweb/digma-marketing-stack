@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-MFRRT48K');</script>
+<!-- End Google Tag Manager -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Creador de fondos para reuniones</title>
+<meta name="claude:search" content="Herramienta en español para diseñar un fondo virtual de videollamada (Zoom, Meet, Teams). La persona responde preguntas sobre su estudio imaginario y un plano azul tipo cianotipo se dibuja en vivo, con el centro libre para ella. Al final arma el prompt y el JSON para generar la imagen en su propio ChatGPT o Gemini, y permite revisar localmente si el centro quedó limpio.">
+<meta name="description" content="Diseña el fondo de tus reuniones con el centro libre para ti. Respondes, el plano se dibuja y tu propio ChatGPT o Gemini genera la imagen. Gratis, sin registro, tus respuestas no salen de tu navegador.">
+<link rel="canonical" href="https://digma.co/herramientas/creador-de-fondos-para-reuniones">
+<meta property="og:title" content="Creador de fondos para reuniones">
+<meta property="og:description" content="Diseña el fondo de tus reuniones con el centro libre para ti. Tu propio ChatGPT o Gemini genera la imagen.">
+<meta property="og:url" content="https://digma.co/herramientas/creador-de-fondos-para-reuniones">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&family=IBM+Plex+Mono:wght@400;500&family=Nunito+Sans:opsz,wght@6..12,400;6..12,700;6..12,800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bp:#10257f;--bp2:#0b1b63;--line:#dfe7ff;--fire:#ff7a1a;--fire2:#ffb27a;
+--bg:light-dark(#ffffff,#0a1030);--ink:light-dark(#0f1733,#eef1fb);--soft:light-dark(#4a5470,#b3bbd6);
+--card:light-dark(#f2f5fd,#131b45);--rule:light-dark(#d9e0f2,#283266);--blue:light-dark(#1f4fe0,#8fb0ff);--fireink:light-dark(#b34700,#ffa25c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--blue)}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:560;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,5vw,52px);letter-spacing:-.01em}
+h2{font-size:clamp(28px,3.6vw,40px)}
+h3{font-size:22px}
+p{margin:0 0 .8em;max-width:68ch}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--fire);outline-offset:2px}
+
+/* plató azul */
+.set{background:var(--bp);color:#fff}
+.set a{color:#fff}
+header.band{padding-top:18px;padding-bottom:0}.top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:22px;text-decoration:none}
+.logo span{color:var(--fire)}
+.top nav{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
+.top nav a{text-decoration:none;opacity:.85}.top nav a:hover{opacity:1;text-decoration:underline}
+.intro{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:12px 48px;align-items:end;margin-bottom:28px}
+.intro p{color:#d5ddff;font-size:17.5px;margin:0}
+.intro .who{font-size:15px;color:#b9c6ff;margin-top:10px}
+.tool{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.35fr);gap:clamp(20px,3vw,44px);align-items:start}
+.stage{position:sticky;top:16px;order:2}
+.frame{background:var(--bp2);border:1px solid #3a52b8;border-radius:10px;padding:10px;box-shadow:0 18px 40px #050c3a}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:10px;color:#b9c6ff;font-size:14px;padding:2px 4px 10px}
+.dots{display:flex;gap:6px}.dots i{width:10px;height:10px;border-radius:50%;background:#33489e}
+.dots i:first-child{background:var(--fire)}
+svg.bp{display:block;width:100%;height:auto;border-radius:6px;background:#132c8f}
+.bp text{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:30px;fill:#eaf0ff}
+.bp .t-small{font-size:24px;fill:#b9c6ff}
+.bp .faint{opacity:.28}
+.bp .el{transition:opacity .5s}
+.legendline{display:flex;flex-wrap:wrap;gap:6px 18px;color:#b9c6ff;font-size:14px;margin-top:10px}
+.legendline b{color:#fff;font-weight:700}
+
+/* formulario */
+form{order:1}
+.steps{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:18px}
+.steps button{border:1px solid #4a62c6;background:transparent;color:#d5ddff;border-radius:999px;padding:8px 14px;min-height:44px;cursor:pointer;font-size:15px}
+.steps button[aria-current=step]{background:#fff;color:var(--bp);border-color:#fff;font-weight:800}
+.steps button.done:not([aria-current=step]){border-color:#8fa3ef;color:#fff}
+fieldset{border:0;margin:0;padding:0}
+fieldset[hidden]{display:none}
+legend{font-family:Fraunces,Georgia,serif;font-size:26px;line-height:1.1;margin-bottom:6px;padding:0}
+.hint{color:#c3cdfa;font-size:15.5px;margin-bottom:14px}
+label{display:block;font-weight:700;margin:16px 0 6px}
+label small{font-weight:400;color:#b9c6ff}
+input[type=text],select,textarea{width:100%;background:#0b1b63;border:1px solid #4a62c6;border-radius:8px;padding:11px 12px;font-size:16px;color:#fff;min-height:46px}
+input::placeholder{color:#8a9ad8}
+input[type=text]:focus,select:focus{border-color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chips button{border:0;background:#1d3596;color:#e3e9ff;border-radius:6px;padding:7px 11px;min-height:38px;cursor:pointer;font-size:14.5px}
+.chips button:hover{background:#2a45b0}
+.chips button[aria-pressed=true]{background:var(--fire);color:#1a0d00;font-weight:700}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg label{margin:0;font-weight:400}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg span{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border:1px solid #4a62c6;border-radius:8px;cursor:pointer}
+.seg input:checked+span{background:#fff;color:var(--bp);font-weight:800;border-color:#fff}
+.seg input:focus-visible+span{outline:3px solid var(--fire);outline-offset:2px}
+.colors{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.colors input[type=color]{width:56px;height:44px;border:1px solid #4a62c6;border-radius:8px;background:#0b1b63;padding:3px;cursor:pointer}
+.colors .chk{display:flex;gap:8px;align-items:center;font-weight:400;margin:0}
+.chk input{width:20px;height:20px}
+.warn{background:#3a1a00;border-left:4px solid var(--fire);color:#ffe2cc;padding:10px 12px;border-radius:4px;font-size:15px;margin-top:10px}
+.warn[hidden]{display:none}
+.nav{display:flex;justify-content:space-between;gap:10px;margin-top:22px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 20px;border-radius:8px;border:2px solid transparent;font-weight:800;cursor:pointer;text-decoration:none;font-size:16px}
+.btn.pri{background:var(--fire);color:#1a0d00}
+.btn.pri:hover{background:#ff8f3d}
+.btn.ghost{background:transparent;border-color:#8fa3ef;color:#fff}
+.btn.line{background:transparent;border-color:var(--rule);color:var(--ink)}
+.sample{font-size:14px;color:#b9c6ff;margin-top:14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.sample button{background:none;border:0;color:#fff;text-decoration:underline;cursor:pointer;padding:6px 0;min-height:44px;font-size:14px}
+
+/* resultado */
+.res{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(20px,3vw,48px)}
+.res h2{margin-bottom:10px}
+.lead{color:var(--soft);font-size:17px}
+.go{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 8px}
+.go .btn.alt{background:var(--blue);color:#fff}
+:root .go .btn.alt{background:light-dark(#1f4fe0,#2d5cf0)}
+.note{font-size:14.5px;color:var(--soft)}
+.codehead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:22px}
+.codehead b{font-size:15px}
+.copy{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:8px 14px;min-height:40px;cursor:pointer;font-weight:700;font-size:14.5px}
+textarea.out,pre.json{width:100%;background:var(--card);color:var(--ink);border:1px solid var(--rule);border-radius:8px;padding:14px;font:14px/1.6 "IBM Plex Mono",ui-monospace,monospace;margin:8px 0 0}
+textarea.out{min-height:260px;resize:vertical}
+pre.json{max-height:360px;white-space:pre}
+details{margin-top:18px;border-top:1px solid var(--rule);padding-top:12px}
+summary{cursor:pointer;font-weight:800;min-height:44px;display:flex;align-items:center}
+.score{border-left:1px solid var(--rule);padding-left:clamp(0px,2vw,28px)}
+.big{font-family:Fraunces,Georgia,serif;font-size:64px;line-height:1;color:var(--fireink)}
+.score ul{padding-left:18px;margin:8px 0 0}
+.score li{margin-bottom:6px}
+.missing{background:light-dark(#fff1e6,#3a1a00);border-left:4px solid var(--fire);padding:12px 14px;border-radius:4px;margin-top:14px}
+.missing[hidden]{display:none}
+
+/* prueba */
+.test{background:var(--bp2);color:#fff}
+.testgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(20px,3vw,48px);align-items:start}
+.test p{color:#d5ddff}
+.drop{display:block;border:2px dashed #5d74d4;border-radius:10px;padding:22px;text-align:center;cursor:pointer;margin-top:14px;font-weight:700}
+.drop:hover,.drop.over{border-color:var(--fire);background:#14278a}
+.drop input{display:block;margin:10px auto 0;font-weight:400;max-width:100%}
+canvas#cv{display:block;width:100%;height:auto;background:#132c8f;border-radius:8px;aspect-ratio:16/9}
+.verdict{margin-top:14px;display:grid;gap:8px}
+.verdict div{padding:10px 12px;border-radius:6px;background:#14278a;font-size:15.5px}
+.verdict .ok{border-left:4px solid #9fe3b5}
+.verdict .no{border-left:4px solid var(--fire)}
+.verdict code{background:#0b1b63;padding:2px 6px;border-radius:4px;font-size:14px}
+
+/* cómo ponerlo */
+.how{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(20px,3vw,48px)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0}
+.tabs button{border:1px solid var(--rule);background:var(--bg);border-radius:8px;padding:8px 16px;min-height:44px;cursor:pointer;font-weight:700}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+ol.stepsl{padding-left:22px;margin:0}
+ol.stepsl li{margin-bottom:8px}
+.rules{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 28px;margin-top:8px}
+.rules div{border-top:2px solid var(--ink);padding-top:10px}
+.rules b{display:block;font-size:17px;margin-bottom:4px}
+.rules p{color:var(--soft);font-size:15.5px;margin:0}
+
+footer.set{font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer p{color:#c3cdfa;margin:0}
+
+@media(max-width:980px){
+.tool{grid-template-columns:minmax(0,1fr)}
+.stage{position:static;order:0}
+.intro,.res,.testgrid,.how{grid-template-columns:minmax(0,1fr)}
+.score{border-left:0;padding-left:0;border-top:1px solid var(--rule);padding-top:16px}
+}
+@media(max-width:560px){
+.three{grid-template-columns:minmax(0,1fr)}
+.rules{grid-template-columns:minmax(0,1fr)}
+.bp text{font-size:58px}.bp .t-small{font-size:48px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MFRRT48K" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<div class="set">
+  <header class="band"><div class="wrap top">
+    <a class="logo" href="https://digma.co/">.digma<span>.</span></a>
+    <nav aria-label="Enlaces">
+      <a href="https://digma.co/Or-Ko-Digital-Troops" target="_blank" rel="noopener">El ejército de Captain Or-Ko</a>
+      <a href="https://github.com/estrategiaweb/digma-marketing-stack/tree/main/perry-en-el-fondo" target="_blank" rel="noopener">La skill en GitHub</a>
+    </nav>
+  </div></header>
+
+  <main id="main">
+  <section class="band" aria-labelledby="t1">
+    <div class="wrap">
+      <div class="intro">
+        <div>
+          <h1 id="t1">Diseña el fondo de tus reuniones con el centro libre para ti</h1>
+        </div>
+        <div>
+          <p>Responde qué hay en tu estudio imaginario y el plano se dibuja mientras escribes. Al final, tu propio ChatGPT o Gemini lo convierte en imagen, con lo que tu plan permita.</p>
+          <p class="who">Perry en el Fondo · un asistente de .digma. · gratis, sin registro. Tus respuestas no salen de este navegador hasta que tú abres tu IA.</p>
+        </div>
+      </div>
+
+      <div class="tool">
+        <div class="stage" aria-label="Plano de tu fondo">
+          <div class="frame">
+            <div class="bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span id="barTitle">Plano 16:9 · 1920 × 1080</span></div>
+            <svg class="bp" id="bp" viewBox="0 0 1600 900" role="img" aria-labelledby="bpDesc">
+              <desc id="bpDesc">Plano de un estudio en esquina: paredes, piso, techo con claraboya, pantalla a la izquierda, estante a la derecha y una silueta en la zona libre del centro.</desc>
+            </svg>
+            <div class="legendline" id="legend"></div>
+          </div>
+        </div>
+
+        <form id="f" novalidate>
+          <div class="steps" role="list" id="stepsNav">
+            <button type="button" role="listitem" data-go="0" id="s0">Universo</button>
+            <button type="button" role="listitem" data-go="1" id="s1">Materiales</button>
+            <button type="button" role="listitem" data-go="2" id="s2">Estante</button>
+            <button type="button" role="listitem" data-go="3" id="s3">Pantalla</button>
+            <button type="button" role="listitem" data-go="4" id="s4">Tu cámara</button>
+          </div>
+
+          <fieldset data-step="0">
+            <legend>¿Qué universo proyectamos?</legend>
+            <p class="hint">Un lugar que diga quién eres sin decirlo. Una frase basta.</p>
+            <label for="universo">Tu universo</label>
+            <input type="text" id="universo" maxlength="120" autocomplete="off" placeholder="Por ejemplo: estudio de un alquimista en Macondo">
+            <div class="chips" data-for="universo">
+              <button type="button">Estudio de un alquimista en Macondo</button>
+              <button type="button">Base científica en la selva</button>
+              <button type="button">Oficina de capital de riesgo en Marte</button>
+              <button type="button">Taller de luthier en una casa colonial</button>
+              <button type="button">Cabina de un velero en el Pacífico</button>
+            </div>
+          </fieldset>
+
+          <fieldset data-step="1" hidden>
+            <legend>La piel, los cimientos y el techo</legend>
+            <p class="hint">Toca una muestra o escribe la tuya. Mejor si dices el acabado: mate, pulido, gastado.</p>
+            <label for="paredes">Paredes</label>
+            <input type="text" id="paredes" maxlength="90" autocomplete="off">
+            <div class="chips" data-for="paredes"></div>
+            <label for="piso">Piso</label>
+            <input type="text" id="piso" maxlength="90" autocomplete="off">
+            <div class="chips" data-for="piso"></div>
+            <label for="techo">Techo o claraboya <small>· qué se ve arriba</small></label>
+            <input type="text" id="techo" maxlength="90" autocomplete="off">
+            <div class="chips" data-for="techo"></div>
+          </fieldset>
+
+          <fieldset data-step="2" hidden>
+            <legend>El estante de la derecha</legend>
+            <p class="hint">Aquí vive tu historia: un ícono que te acompaña y tres objetos que alguien vería y te preguntaría por ellos.</p>
+            <label for="icono">Tu ícono</label>
+            <input type="text" id="icono" maxlength="80" autocomplete="off" placeholder="Por ejemplo: un ornitorrinco de bronce con sombrero de explorador">
+            <div class="warn" id="tmWarn" role="status" hidden></div>
+            <label for="obj1">Tres objetos con historia <small>· mínimo uno</small></label>
+            <div class="three">
+              <input type="text" id="obj1" maxlength="60" autocomplete="off" aria-label="Objeto 1" placeholder="Objeto 1">
+              <input type="text" id="obj2" maxlength="60" autocomplete="off" aria-label="Objeto 2" placeholder="Objeto 2">
+              <input type="text" id="obj3" maxlength="60" autocomplete="off" aria-label="Objeto 3" placeholder="Objeto 3">
+            </div>
+          </fieldset>
+
+          <fieldset data-step="3" hidden>
+            <legend>La pantalla de la izquierda</legend>
+            <p class="hint">Es tu ventana de datos o de contexto: lo que haces, lo que miras, de dónde vienes.</p>
+            <label for="pantalla">Qué muestra la pantalla</label>
+            <input type="text" id="pantalla" maxlength="90" autocomplete="off" placeholder="Por ejemplo: mapa antiguo de rutas comerciales">
+            <div class="chips" data-for="pantalla">
+              <button type="button">Mapa antiguo de rutas comerciales</button>
+              <button type="button">Gráfica de datos en tiempo real</button>
+              <button type="button">Vista satelital de la cordillera</button>
+              <button type="button">Partitura iluminada</button>
+            </div>
+            <label for="pared">Pieza en la pared, sobre la pantalla <small>· opcional</small></label>
+            <input type="text" id="pared" maxlength="80" autocomplete="off" placeholder="Por ejemplo: mural de cobre envejecido">
+          </fieldset>
+
+          <fieldset data-step="4" hidden>
+            <legend>Tu cámara real</legend>
+            <p class="hint">Esto hace que no parezcas recortado: la luz del fondo tiene que venir del mismo lado que tu luz de verdad.</p>
+            <label id="luzL">Sentado frente a tu pantalla, ¿de dónde te llega la luz? <small>· ventana o lámpara</small></label>
+            <div class="seg" role="radiogroup" aria-labelledby="luzL">
+              <label><input type="radio" name="luz" id="luz-izq" value="izquierda"><span>A mi izquierda</span></label>
+              <label><input type="radio" name="luz" id="luz-der" value="derecha"><span>A mi derecha</span></label>
+              <label><input type="radio" name="luz" id="luz-fre" value="frente"><span>De frente</span></label>
+              <label><input type="radio" name="luz" id="luz-ns" value="nose"><span>No sé</span></label>
+            </div>
+            <label id="ropaL">Colores que sueles vestir <small>· hasta dos</small></label>
+            <div class="colors" aria-labelledby="ropaL">
+              <input type="color" id="ropa1" aria-label="Color de ropa 1" value="#1f2a44">
+              <input type="color" id="ropa2" aria-label="Color de ropa 2" value="#ffffff">
+              <label class="chk"><input type="checkbox" id="ropaOn" checked> Tenerlos en cuenta</label>
+            </div>
+            <label for="plataforma">Dónde te reúnes</label>
+            <select id="plataforma">
+              <option value="zoom">Zoom</option><option value="meet">Google Meet</option><option value="teams">Microsoft Teams</option><option value="otra">Otra</option>
+            </select>
+            <label id="motorL">¿Con qué IA vas a generar la imagen?</label>
+            <div class="seg" role="radiogroup" aria-labelledby="motorL">
+              <label><input type="radio" name="motor" id="m-chatgpt" value="chatgpt"><span>ChatGPT</span></label>
+              <label><input type="radio" name="motor" id="m-gemini" value="gemini"><span>Gemini</span></label>
+            </div>
+          </fieldset>
+
+          <div class="nav">
+            <button type="button" class="btn ghost" id="prev">Atrás</button>
+            <button type="button" class="btn pri" id="next">Siguiente</button>
+          </div>
+          <div class="sample" id="sampleLine"><span>Viene lleno con un ejemplo para que veas cómo funciona.</span><button type="button" id="clear">Empezar en blanco</button></div>
+        </form>
+      </div>
+    </div>
+  </section>
+  </main>
+</div>
+
+<section class="band" id="resultado" aria-labelledby="t2">
+  <div class="wrap res">
+    <div>
+      <h2 id="t2">Tu prompt está listo para tu IA</h2>
+      <p class="lead">Ábrelo en tu cuenta. Funciona con planes gratis y de pago. Los gratis tienen límites diarios que cambian seguido.</p>
+      <div class="missing" id="missing" role="status" hidden></div>
+      <div class="go" id="goBtns">
+        <a class="btn pri" id="openGpt" href="https://chatgpt.com/" target="_blank" rel="noopener">Abrir en ChatGPT</a>
+        <a class="btn alt" id="openGem" href="https://gemini.google.com/app" target="_blank" rel="noopener">Copiar y abrir Gemini</a>
+      </div>
+      <p class="note" id="goNote">ChatGPT recibe el prompt ya escrito; si no se envía solo, presiona Enter. En Gemini, el prompt queda copiado: pégalo con Ctrl + V (o mantén presionado en el celular).</p>
+      <div class="codehead"><b id="promptLbl">Prompt para ChatGPT</b><button type="button" class="copy" id="copyPrompt">Copiar prompt</button></div>
+      <textarea class="out" id="prompt" readonly aria-labelledby="promptLbl"></textarea>
+      <details>
+        <summary>Ficha técnica en JSON (para quien la quiera)</summary>
+        <div class="codehead"><b>Esquema SIGNAL V3.0 de Perry</b><button type="button" class="copy" id="copyJson">Copiar JSON</button></div>
+        <pre class="json" id="json"></pre>
+      </details>
+    </div>
+    <aside class="score" aria-labelledby="t3">
+      <h3 id="t3">Qué tan definido está</h3>
+      <div class="big" id="conf">90 %</div>
+      <p class="note">Cada cosa que no definiste la propone Perry y baja la seguridad. Puedes dejarla así.</p>
+      <b>Lo que Perry propuso por ti</b>
+      <ul id="assume"></ul>
+      <b>Lo que este diseño cuida</b>
+      <ul>
+        <li>El tercio central queda vacío, de arriba abajo, para tu cabeza y tus hombros.</li>
+        <li>Nada de texto pequeño ni rayas finas: la videollamada los vuelve ruido.</li>
+        <li>Sin logos ni personajes de otros: el fondo es tuyo.</li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<section class="band test" id="prueba" aria-labelledby="t4">
+  <div class="wrap testgrid">
+    <div>
+      <h2 id="t4">Pruébalo antes de usarlo</h2>
+      <p>Cuando tu IA te entregue la imagen, súbela aquí. La página pone encima tu silueta y la zona libre, y revisa tres cosas: si el centro quedó limpio, si la luz viene del lado correcto y si hay zonas muy claras u oscuras detrás de tu cabeza.</p>
+      <p>La imagen se queda en tu navegador: no se sube a ninguna parte.</p>
+      <label class="drop" id="drop">Arrastra tu fondo aquí o elígelo
+        <input type="file" id="file" accept="image/png,image/jpeg,image/webp">
+      </label>
+      <div class="verdict" id="verdict" aria-live="polite"></div>
+    </div>
+    <canvas id="cv" width="1600" height="900" aria-label="Tu fondo con la silueta y la zona libre encima"></canvas>
+  </div>
+</section>
+
+<section class="band" id="ponerlo" aria-labelledby="t5">
+  <div class="wrap how">
+    <div>
+      <h2 id="t5">Cómo ponerlo en tu reunión</h2>
+      <div class="tabs" role="tablist" id="tabs">
+        <button type="button" role="tab" id="tab-zoom" data-p="zoom" aria-selected="true">Zoom</button>
+        <button type="button" role="tab" id="tab-meet" data-p="meet" aria-selected="false">Meet</button>
+        <button type="button" role="tab" id="tab-teams" data-p="teams" aria-selected="false">Teams</button>
+      </div>
+      <ol class="stepsl" id="howSteps" role="tabpanel"></ol>
+      <p class="note">Los menús cambian con las versiones: si no encuentras la opción, busca "fondo virtual" en la ayuda oficial de tu plataforma.</p>
+    </div>
+    <div class="rules">
+      <div><b>Tu vista sale al revés</b><p>Zoom y Teams suelen mostrarte como en un espejo. Los demás te ven al derecho: si ves un texto invertido, es normal.</p></div>
+      <div><b>Siéntate como en una reunión real</b><p>Mira si algo "sale" de tu cabeza y si la luz del fondo coincide con la tuya.</p></div>
+      <div><b>Si pesa mucho</b><p>Guárdalo como JPG de calidad media. Se ve detrás de tu video, no en pantalla completa.</p></div>
+      <div><b>Si algo falla</b><p>No empieces de cero: pega en el mismo chat de tu IA la corrección que te da la prueba de arriba.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer class="set band">
+  <div class="wrap">
+    <p>Perry en el Fondo es parte del <a href="https://digma.co/Or-Ko-Digital-Troops" target="_blank" rel="noopener">ejército de Captain Or-Ko</a>. Skill abierta en <a href="https://github.com/estrategiaweb/digma-marketing-stack/tree/main/perry-en-el-fondo" target="_blank" rel="noopener">GitHub</a>, licencia CC BY 4.0.</p>
+    <p>Mauricio Ortega · .digma. · Método SIGNAL V3.0, anti-slop</p>
+  </div>
+</footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const KEY='perry-fondos-v1';
+
+/* muestras: texto que ve la persona → frase técnica para la IA, color para el plano */
+const LIB={
+ paredes:[["Concreto expuesto","board-formed exposed concrete, matte, faint water stains","#8b919c"],["Roble quemado","charred oak panels (shou sugi ban), matte, raised grain","#3d2c24"],["Ladrillo antiguo","reclaimed hand-made brick, uneven lime mortar, soft patina","#9a4c33"],["Piedra volcánica","honed volcanic basalt blocks, porous, cool grey","#4b5059"],["Bahareque encalado","lime-washed bahareque wall, hand-troweled, warm off-white with fine cracks","#e6dcc8"]],
+ piso:[["Roble natural","wide-plank natural oak floor, oiled, light wear","#a8753f"],["Obsidiana pulida","polished obsidian floor, deep black, soft reflections","#17181d"],["Concreto pulido","polished concrete floor, satin finish, subtle aggregate","#9ea3aa"],["Baldosa de barro","handmade terracotta tiles, matte, worn edges","#b45a35"],["Tapete de lana","thick undyed wool rug over dark wood","#d9d0bf"]],
+ techo:[["Vía Láctea","a glass skylight framing the Milky Way on a deep blue night","stars"],["Helechos gigantes","a skylight under a canopy of giant tree ferns, dappled daylight","leaves"],["Skyline de ciudad","a skylight with a distant city skyline at dusk, out of focus","city"],["Lluvia sobre el vidrio","a skylight with soft rain on the glass, overcast diffuse light","rain"],["Vigas de madera","no skylight: exposed dark timber beams with warm downlights","beams"]]
+};
+const SAMPLE={universo:"Estudio de un alquimista en Macondo",paredes:"Bahareque encalado",piso:"Baldosa de barro",techo:"Helechos gigantes",icono:"Un ornitorrinco de bronce con sombrero de explorador",obj1:"Astrolabio de latón",obj2:"Frasco de vidrio con mariposas amarillas",obj3:"Libro de cuero gastado",pantalla:"Mapa antiguo de rutas comerciales",pared:"Mural de cobre envejecido",luz:"izquierda",ropa1:"#1f2a44",ropa2:"#ffffff",ropaOn:true,plataforma:"meet",motor:"chatgpt"};
+const EMPTY={universo:"",paredes:"",piso:"",techo:"",icono:"",obj1:"",obj2:"",obj3:"",pantalla:"",pared:"",luz:"",ropa1:"#1f2a44",ropa2:"#ffffff",ropaOn:false,plataforma:"zoom",motor:""};
+const TM=/\b(?:disney|mickey|minnie|marvel|avengers|spider.?man|iron.?man|batman|superman|star.?wars|darth|yoda|pok[eé]mon|pikachu|harry.?potter|hogwarts|simpson|perry el ornitorrinco|agente p\b|phineas|nintendo|mario bros|hello.?kitty|coca.?cola|nike|apple|google|barbie|lego|minion|shrek|pixar|dc comics|naruto|dragon ?ball|goku)\b/i;
+const HOW={
+ zoom:["Abre Zoom y entra a Configuración.","Elige Fondos y efectos, luego Fondos virtuales.","Toca el + y sube tu imagen."],
+ meet:["Antes de entrar a la llamada (o ya dentro), toca Efectos o Aplicar efectos visuales.","Ve a Fondos.","Toca Subir un fondo y elige tu imagen."],
+ teams:["Antes de unirte, abre Efectos de fondo.","Toca Agregar nuevo.","Elige tu imagen y aplícala."]
+};
+
+let S={...SAMPLE},step=0,touched=false;
+try{const o=JSON.parse(localStorage.getItem(KEY)||'null');if(o&&typeof o==='object'){S={...EMPTY,...o.s};step=o.step|0;touched=!!o.t}}catch(e){}
+const hd=window.claude?.hot?.data;if(hd&&hd.s){S={...EMPTY,...hd.s};step=hd.step|0;touched=!!hd.t}
+window.claude?.hot?.snapshot?.(()=>({s:S,step,t:touched}));
+
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const clip=(t,n)=>t.length>n?t.slice(0,n-1).trimEnd()+'…':t;
+const lib=(k,v)=>LIB[k]?.find(x=>x[0].toLowerCase()===String(v).trim().toLowerCase());
+const en=(k,v)=>{const m=lib(k,v);return m?m[1]:`${v.trim()} (as described by the user)`};
+const fields=['universo','paredes','piso','techo','icono','obj1','obj2','obj3','pantalla','pared'];
+
+/* chips de materiales */
+for(const k of ['paredes','piso','techo'])document.querySelector(`.chips[data-for=${k}]`).innerHTML=LIB[k].map(x=>`<button type="button">${esc(x[0])}</button>`).join('');
+
+function save(){try{localStorage.setItem(KEY,JSON.stringify({s:S,step,t:touched}))}catch(e){}}
+function fill(){
+ for(const k of fields)$(k).value=S[k]||'';
+ for(const r of document.querySelectorAll('input[name=luz]'))r.checked=r.value===S.luz;
+ for(const r of document.querySelectorAll('input[name=motor]'))r.checked=r.value===S.motor;
+ $('ropa1').value=S.ropa1;$('ropa2').value=S.ropa2;$('ropaOn').checked=!!S.ropaOn;$('plataforma').value=S.plataforma||'zoom';
+ $('sampleLine').hidden=touched;
+}
+function read(){
+ for(const k of fields)S[k]=$(k).value;
+ S.luz=document.querySelector('input[name=luz]:checked')?.value||'';
+ S.motor=document.querySelector('input[name=motor]:checked')?.value||'';
+ S.ropa1=$('ropa1').value;S.ropa2=$('ropa2').value;S.ropaOn=$('ropaOn').checked;S.plataforma=$('plataforma').value;
+}
+
+/* nombre aproximado de un color, en inglés, para el prompt */
+function cname(h){const r=parseInt(h.slice(1,3),16)/255,g=parseInt(h.slice(3,5),16)/255,b=parseInt(h.slice(5,7),16)/255;const mx=Math.max(r,g,b),mn=Math.min(r,g,b),l=(mx+mn)/2,d=mx-mn;const s=d===0?0:d/(1-Math.abs(2*l-1));let hu=0;if(d){if(mx===r)hu=60*(((g-b)/d)%6);else if(mx===g)hu=60*((b-r)/d+2);else hu=60*((r-g)/d+4)}if(hu<0)hu+=360;
+ if(l<.12)return'black';if(l>.9)return'white';if(s<.14)return l<.4?'charcoal grey':l<.7?'grey':'light grey';
+ const n=hu<15?'red':hu<40?'orange':hu<65?'yellow':hu<160?'green':hu<200?'teal':hu<255?'blue':hu<290?'purple':hu<335?'pink':'red';
+ const base=n==='blue'&&l<.35?'navy blue':n==='orange'&&l<.4?'brown':n==='red'&&l<.3?'burgundy':n==='green'&&l<.3?'dark green':n;
+ return(l>.72&&!/navy|brown|burgundy|dark/.test(base)?'pale ':'')+base}
+
+/* temperatura de color según el universo */
+function kelvin(){const t=(S.universo+' '+S.paredes+' '+S.piso+' '+S.techo+' '+S.pantalla).toLowerCase();
+ if(/marte|laborator|base|datos|nave|tecnolog|futur|cient|satel|ciudad|skyline|obsidiana/.test(t))return 5600;
+ if(/madera|roble|barro|bahareque|alquim|biblio|luthier|taller|hogar|lana|cuero|vela|colonial|vigas/.test(t))return 3500;return 4500}
+
+/* lado de la luz en el encuadre: la luz a tu izquierda aparece a la derecha de la imagen */
+const side=()=>S.luz==='izquierda'?'right':S.luz==='derecha'?'left':'front';
+
+function model(){
+ const objs=[S.obj1,S.obj2,S.obj3].map(x=>x.trim()).filter(Boolean);
+ const req=[['universo','tu universo'],['paredes','las paredes'],['piso','el piso'],['techo','el techo'],['icono','tu ícono'],['pantalla','la pantalla'],['motor','la IA que vas a usar']].filter(([k])=>!String(S[k]).trim()).map(x=>x[1]);
+ if(!objs.length)req.splice(5,0,'al menos un objeto del estante');
+ const as=[];
+ if(!S.luz||S.luz==='nose')as.push('Luz de frente: no dijiste de dónde te llega la luz.');
+ if(!S.pared.trim())as.push('Pared izquierda limpia, sin pieza decorativa.');
+ if(!S.ropaOn)as.push('Contraste general con la ropa: no marcaste tus colores.');
+ if(objs.length&&objs.length<3)as.push(`Estante con ${objs.length} ${objs.length===1?'objeto':'objetos'}: Perry completa el espacio con libros y piezas lisas.`);
+ const K=kelvin();as.push(`Luz de ${K} K (${K<4000?'cálida':K>5000?'fría':'neutra'}), según tu universo.`);
+ const conf=Math.max(.5,Math.round((.9-.1*(as.length-1))*100)/100);
+ const sky=lib('techo',S.techo);
+ const cols=S.ropaOn?[...new Set([cname(S.ropa1),cname(S.ropa2)])]:[];
+ const sd=side();
+ const kl=sd==='front'?'from the front, soft and even':`from frame ${sd} (the subject's ${sd==='right'?'left':'right'})`;
+ const parts=[
+  `Wide-angle cinematic photography of a sophisticated corner viewing studio conceived as ${S.universo.trim()}.`,
+  `The middle third of the frame, full height, is a clean, low-detail back wall with soft depth and no objects, no text and no lines behind head height, reserved for a person on a video call; the head sits about 40% from the top.`,
+  `Walls: ${en('paredes',S.paredes)}. Floor: ${en('piso',S.piso)}. Ceiling: ${en('techo',S.techo)}.`,
+  `Right side, the authority wall: a lit built-in shelf presenting ${S.icono.trim()} as its centerpiece${objs.length?`, with ${objs.join(', ')}, each on its own shelf level, material and wear clearly visible`:''}.`,
+  `Left side, the context wall: a large matte display panel showing ${S.pantalla.trim()}${S.pared.trim()?`, with ${S.pared.trim()} mounted above it`:''}.`,
+  `Lighting: three-point studio light with motivated practicals; key light ${kl}, ${K}K${sky&&sky[2]==='beams'?', warm downlights from the beams':', natural light spill from the skylight'}.`,
+  `Camera: Hasselblad X1D, 35mm lens, f/2.2, seated eye level, sharp side modules with gentle falloff toward the back wall.`,
+  `Material quality: raw texture, anisotropic highlights on metal, subsurface scattering on leaves and wax, natural micro-imperfections. Mid-tone background, never blown-out white or pure black behind the head${cols.length?`; avoid ${cols.join(' and ')} behind the body so a person wearing ${cols.length>1?'those colors':'that color'} stands out`:''}.`,
+  `Format: 16:9 horizontal, 1920x1080.`,
+  `No plastic textures, no AI-look gloss, no neon glow, no purple-blue haze, no logos, no readable small text, no fine stripes or moiré patterns, no people, nothing in the center third.`
+ ];
+ const json={
+  signal_id:"VIRTUAL_COCKPIT_SIGNAL_V3",schema_version:"2.0",
+  metadata:{target_engines:[S.motor==='gemini'?"Nano Banana (Gemini)":"ChatGPT image generation"],style:"Cinematic Forensics",anti_slop_mode:"enabled",language_of_prompt:"en"},
+  output_spec:{aspect_ratio:"16:9",resolution:"1920x1080",platform:S.plataforma==='otra'?'other':S.plataforma,file_type:"jpg"},
+  environment_lock:{concept:S.universo.trim(),materiality:{walls:en('paredes',S.paredes),floor:en('piso',S.piso),ceiling:en('techo',S.techo)},color_palette:[lib('paredes',S.paredes)?.[2]||'',lib('piso',S.piso)?.[2]||'',K<4000?'#d9a066':K>5000?'#9fb7d9':'#c9c2b6'].filter(Boolean),era_or_mood:K<4000?'warm, handcrafted':K>5000?'cool, technical':'neutral, calm'},
+  composition:{center_exclusion:{zone:"middle third, full height",content:"clean, low-detail wall or soft depth; no objects, no text, no strong lines crossing behind the head",head_line:"upper third, roughly 35-45% from the top"},
+   layout:"visualization corner, bento-grid side modules, balanced visual weight",
+   camera:{body:"Hasselblad X1D",lens_mm:35,aperture:"f/2.2",focus:"sharp side modules, gentle falloff toward the back wall",height:"seated eye level"},
+   lighting:{scheme:"3-point studio or motivated practical light",key_light_side:sd,color_temperature_k:K,ceiling_spill:sky&&sky[2]==='beams'?"warm downlights from beams":"natural light spill from skylight"}},
+  modules:{right_panel:{role:"authority / story",subject:S.icono.trim(),shelving_artifacts:objs},left_panel:{role:"technology / context",display_content:S.pantalla.trim(),wall_interface:S.pared.trim()}},
+  person_fit:{usual_clothing_colors:S.ropaOn?[S.ropa1,S.ropa2]:[],contrast_rule:"background mid-tones must separate from clothing and skin; avoid same hue behind the head",real_light_direction:S.luz==='nose'||!S.luz?'unknown':S.luz==='izquierda'?'left':S.luz==='derecha'?'right':'front'},
+  negative:["plastic textures","AI-look gloss","oversaturated neon","purple-blue gradient haze","objects or people in the center third","fine stripes or moire patterns","small readable text","third-party logos or characters","identifiable real faces","floating objects","warped perspective"],
+  assumptions:as,confidence:conf
+ };
+ return{req,as,conf,parts,json,objs,K,sd}
+}
+
+function promptText(m){
+ if(S.motor==='gemini')return'Generate a 16:9 landscape image.\n\n'+m.parts.join(' ')+'\n\nTechnical spec (JSON):\n'+JSON.stringify(m.json,null,2);
+ return'Create a horizontal 16:9 image. Do not add any text, captions or watermarks. '+m.parts.join(' ');
+}
+
+/* ---------- plano ---------- */
+const NS='http://www.w3.org/2000/svg';
+const lw=(x,f)=>{const t=150*x/470,b=900-210*x/470;return[x,t+(b-t)*f]};
+const rw=(x,f)=>{const p=lw(1600-x,f);return[x,p[1]]};
+const pts=a=>a.map(p=>p.join(',')).join(' ');
+const on=v=>String(v||'').trim()!=='';
+function tint(k){const m=lib(k,S[k]);return m&&m[2][0]==='#'?m[2]:null}
+function draw(){
+ const svg=$('bp'),narrow=svg.clientWidth<520,n=narrow?11:22,c=t=>esc(clip(String(t).trim(),n));
+ const W=tint('paredes'),F=tint('piso'),sky=lib('techo',S.techo),m=model();
+ const st=(ok)=>`class="el${ok?'':' faint'}"`;
+ const dash=ok=>ok?'':'stroke-dasharray="10 10"';
+ let g='';
+ // techo y claraboya
+ g+=`<g ${st(on(S.techo))}><polygon points="0,0 1600,0 1130,150 470,150" fill="#0f2478" stroke="#dfe7ff" stroke-width="2" ${dash(on(S.techo))}/>`;
+ if(sky&&sky[2]==='beams'){for(let i=1;i<6;i++){const x=i*1600/6;g+=`<line x1="${x}" y1="0" x2="${470+(x/1600)*660}" y2="150" stroke="#dfe7ff" stroke-width="6" opacity=".55"/>`}}
+ else{g+=`<polygon points="540,24 1060,24 1028,124 572,124" fill="#08164f" stroke="#dfe7ff" stroke-width="2"/>`;
+  const kind=sky?sky[2]:'';
+  if(kind==='stars'||/estrell|galax|cosmos|noche|espacio/i.test(S.techo))for(let i=0;i<46;i++){const x=560+((i*137)%470),y=34+((i*71)%84);g+=`<circle cx="${x}" cy="${y}" r="${i%7?1.8:3.4}" fill="#fff"/>`}
+  else if(kind==='leaves'||/helech|selva|bosque|hoja|jard/i.test(S.techo))for(let i=0;i<9;i++){const x=575+i*56;g+=`<path d="M${x} 124 C ${x+8} 80, ${x+40} 50, ${x+52} 30" stroke="#9fe3b5" stroke-width="3" fill="none"/><path d="M${x+20} 92 l-16 -10 M${x+30} 72 l-16 -12 M${x+40} 54 l-14 -12 M${x+24} 86 l14 -16 M${x+34} 66 l14 -16" stroke="#9fe3b5" stroke-width="2.4"/>`}
+  else if(kind==='city'||/ciudad|skyline|edific/i.test(S.techo)){let x=580;[40,70,52,90,60,78,44,66,84,50].forEach((h,i)=>{g+=`<rect x="${x}" y="${124-h}" width="38" height="${h}" fill="#1d3596" stroke="#dfe7ff" stroke-width="1.5"/>`;x+=44})}
+  else if(kind==='rain'||/lluvia|nube/i.test(S.techo))for(let i=0;i<26;i++){const x=575+i*18,y=36+((i*29)%60);g+=`<line x1="${x}" y1="${y}" x2="${x-6}" y2="${y+22}" stroke="#dfe7ff" stroke-width="2" opacity=".8"/>`}
+ }
+ g+=`<text x="800" y="${narrow?190:182}" text-anchor="middle" class="t-small">${on(S.techo)?c(S.techo):'techo'}</text></g>`;
+ // paredes
+ const wf=W||'#173097';
+ g+=`<g ${st(on(S.paredes))}>`;
+ g+=`<polygon points="0,0 470,150 470,690 0,900" fill="${wf}" fill-opacity="${W?.42:1}" stroke="#dfe7ff" stroke-width="2" ${dash(on(S.paredes))}/>`;
+ g+=`<polygon points="1600,0 1130,150 1130,690 1600,900" fill="${wf}" fill-opacity="${W?.42:1}" stroke="#dfe7ff" stroke-width="2" ${dash(on(S.paredes))}/>`;
+ g+=`<rect x="470" y="150" width="660" height="540" fill="${wf}" fill-opacity="${W?.3:.6}" stroke="#dfe7ff" stroke-width="2" ${dash(on(S.paredes))}/></g>`;
+ // piso
+ g+=`<g ${st(on(S.piso))}><polygon points="0,900 470,690 1130,690 1600,900" fill="${F||'#0f2478'}" fill-opacity="${F?.5:1}" stroke="#dfe7ff" stroke-width="2" ${dash(on(S.piso))}/>`;
+ for(let i=1;i<5;i++){const y=690+i*42;const xl=470-(y-690)*470/210;g+=`<line x1="${xl}" y1="${y}" x2="${1600-xl}" y2="${y}" stroke="#dfe7ff" stroke-width="1" opacity=".25"/>`}
+ g+=`</g>`;
+ // pantalla izquierda
+ const sc=[lw(95,.36),lw(395,.36),lw(395,.66),lw(95,.66)];
+ g+=`<g ${st(on(S.pantalla))}><polygon points="${pts(sc)}" fill="#0a1a5c" stroke="#fff" stroke-width="3" ${dash(on(S.pantalla))}/>`;
+ const gl=[lw(130,.6),lw(190,.52),lw(250,.56),lw(310,.44),lw(370,.47)];
+ g+=`<polyline points="${pts(gl)}" fill="none" stroke="#ffb27a" stroke-width="3"/>`;
+ const tp=lw(100,.71);g+=`<text x="${tp[0]}" y="${tp[1]+30}" >${on(S.pantalla)?c(S.pantalla):'pantalla'}</text></g>`;
+ // pieza de pared izquierda
+ const wp=[lw(150,.12),lw(360,.12),lw(360,.29),lw(150,.29)];
+ g+=`<g ${st(on(S.pared))}><polygon points="${pts(wp)}" fill="none" stroke="#dfe7ff" stroke-width="2" ${dash(on(S.pared))}/>`;
+ const tw=lw(150,.08);g+=`<text x="${tw[0]}" y="${tw[1]}" class="t-small">${on(S.pared)?c(S.pared):'pared (opcional)'}</text></g>`;
+ // estante derecho
+ const okShelf=on(S.icono)||m.objs.length;
+ const sh=[rw(1215,.22),rw(1525,.22),rw(1525,.8),rw(1215,.8)];
+ g+=`<g ${st(okShelf)}><polygon points="${pts(sh)}" fill="#0f2478" fill-opacity=".7" stroke="#fff" stroke-width="3" ${dash(okShelf)}/>`;
+ for(const f of [.42,.61]){const a=rw(1215,f),b=rw(1525,f);g+=`<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="#fff" stroke-width="3"/>`}
+ // ícono en el nivel alto
+ const ic=rw(1370,.42);
+ g+=`<g ${st(on(S.icono))}><ellipse cx="${ic[0]}" cy="${ic[1]-8}" rx="46" ry="10" fill="#ff7a1a" opacity=".5"/><path d="M${ic[0]-34} ${ic[1]-10} C ${ic[0]-30} ${ic[1]-70}, ${ic[0]+30} ${ic[1]-70}, ${ic[0]+34} ${ic[1]-10} Z" fill="#ffb27a" stroke="#fff" stroke-width="2"/><circle cx="${ic[0]}" cy="${ic[1]-78}" r="16" fill="#ffb27a" stroke="#fff" stroke-width="2"/></g>`;
+ const ti=rw(1215,.18);g+=`<text x="${ti[0]+300}" y="${ti[1]-6}" text-anchor="end">${on(S.icono)?c(S.icono):'tu ícono'}</text>`;
+ // objetos
+ const op=[[1270,.61],[1420,.61],[1345,.8]];
+ [S.obj1,S.obj2,S.obj3].forEach((o,i)=>{const p=rw(op[i][0],op[i][1]),ok=on(o);g+=`<g ${st(ok)}><rect x="${p[0]-26}" y="${p[1]-52}" width="52" height="48" rx="${i===1?24:4}" fill="#dfe7ff" fill-opacity=".85" stroke="#fff" stroke-width="2" ${dash(ok)}/></g>`});
+ const tl=rw(1215,.84);g+=`<text x="${tl[0]+310}" y="${tl[1]+34}" text-anchor="end" class="t-small">${m.objs.length?c(m.objs.join(' · ')):'3 objetos'}</text></g>`;
+ // zona libre
+ g+=`<rect x="533" y="4" width="534" height="892" fill="#ff7a1a" fill-opacity=".07" stroke="#ff7a1a" stroke-width="4" stroke-dasharray="18 12"/>`;
+ g+=`<text x="800" y="250" text-anchor="middle" style="fill:#ffb27a">zona libre</text>`;
+ // silueta
+ const c1=S.ropaOn?S.ropa1:'#2a3f9e';
+ g+=`<path d="M592 900 C 598 650, 690 575, 800 572 C 910 575, 1002 650, 1008 900 Z" fill="${c1}" stroke="#fff" stroke-width="3"/>`;
+ if(S.ropaOn)g+=`<path d="M760 575 L 800 650 L 840 575 Z" fill="${S.ropa2}" stroke="#fff" stroke-width="2"/>`;
+ g+=`<ellipse cx="800" cy="440" rx="72" ry="88" fill="#22389c" stroke="#fff" stroke-width="3"/>`;
+ g+=`<line x1="520" y1="360" x2="1080" y2="360" stroke="#ff7a1a" stroke-width="2" stroke-dasharray="6 8" opacity=".8"/>`;
+ // luz
+ const sd=m.sd;
+ if(sd!=='front'){const x=sd==='right'?1560:40,dx=sd==='right'?-1:1;g+=`<g><circle cx="${x}" cy="120" r="26" fill="#ffd9b8"/><path d="M${x+dx*40} 140 L ${x+dx*300} 330" stroke="#ffd9b8" stroke-width="4"/><path d="M${x+dx*300} 330 l ${-dx*30} -6 l ${dx*10} -26 Z" fill="#ffd9b8"/></g>`}
+ else g+=`<g><circle cx="800" cy="855" r="18" fill="#ffd9b8"/><text x="840" y="866" class="t-small">luz de frente</text></g>`;
+ svg.innerHTML=svg.querySelector('desc').outerHTML+g;
+ const done=[on(S.universo),on(S.paredes)&&on(S.piso)&&on(S.techo),okShelf,on(S.pantalla),!!S.motor];
+ $('legend').innerHTML=`<span><b>${done.filter(Boolean).length} de 5</b> partes definidas</span><span>Universo: <b>${on(S.universo)?esc(clip(S.universo.trim(),40)):'por definir'}</b></span><span>Luz: <b>${S.luz==='izquierda'?'a tu izquierda':S.luz==='derecha'?'a tu derecha':S.luz==='frente'?'de frente':'por definir'}</b></span>`;
+ document.querySelectorAll('#stepsNav button').forEach((b,i)=>b.classList.toggle('done',done[i]));
+}
+
+function result(){
+ const m=model(),p=promptText(m);
+ $('prompt').value=p;$('json').textContent=JSON.stringify(m.json,null,2);
+ $('conf').textContent=Math.round(m.conf*100)+' %';
+ $('assume').innerHTML=m.as.map(a=>`<li>${esc(a)}</li>`).join('');
+ const miss=$('missing');
+ if(m.req.length){miss.hidden=false;miss.textContent='Para que el prompt quede completo falta: '+m.req.join(', ')+'.'}else miss.hidden=true;
+ const gpt=$('openGpt'),gem=$('openGem');
+ gpt.href='https://chatgpt.com/?q='+encodeURIComponent('Create a horizontal 16:9 image. Do not add any text, captions or watermarks. '+m.parts.join(' '));
+ const isGem=S.motor==='gemini';
+ $('promptLbl').textContent=isGem?'Prompt para Gemini (con la ficha JSON al final)':'Prompt para ChatGPT';
+ gpt.className='btn '+(isGem?'alt':'pri');gem.className='btn '+(isGem?'pri':'alt');
+ const box=$('goBtns');if(isGem)box.prepend(gem);else box.prepend(gpt);
+ if(!touchedPlat){setTab(S.plataforma==='otra'?'zoom':S.plataforma)}
+ $('tmWarn').hidden=!TM.test(S.icono+' '+S.obj1+' '+S.obj2+' '+S.obj3);
+ $('tmWarn').textContent='Eso parece un personaje o una marca de otra empresa, y no se puede usar en tu fondo. Prueba con algo original con el mismo espíritu: por ejemplo, un ornitorrinco de bronce con sombrero de explorador.';
+}
+let touchedPlat=false;
+function setTab(p){document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.p===p));$('howSteps').setAttribute('aria-labelledby','tab-'+p);$('howSteps').innerHTML=HOW[p].map(s=>`<li>${esc(s)}</li>`).join('')}
+
+function show(i){
+ step=Math.max(0,Math.min(4,i));
+ document.querySelectorAll('fieldset').forEach(f=>f.hidden=+f.dataset.step!==step);
+ document.querySelectorAll('#stepsNav button').forEach((b,j)=>{if(j===step)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current')});
+ $('prev').style.visibility=step?'visible':'hidden';
+ $('next').textContent=step===4?'Ver mi prompt':'Siguiente';
+ markChips();save();
+}
+function markChips(){document.querySelectorAll('.chips').forEach(ch=>{const v=($(ch.dataset.for).value||'').trim().toLowerCase();ch.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.textContent.trim().toLowerCase()===v))})}
+function update(){read();touched=true;$('sampleLine').hidden=true;markChips();draw();result();save()}
+
+/* eventos */
+$('f').addEventListener('input',update);$('f').addEventListener('change',update);
+$('f').addEventListener('submit',e=>e.preventDefault());
+document.querySelectorAll('.chips').forEach(ch=>ch.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$(ch.dataset.for).value=b.textContent.trim();update()}));
+$('stepsNav').addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.dataset.go)});
+$('prev').addEventListener('click',()=>show(step-1));
+$('next').addEventListener('click',()=>{if(step<4){show(step+1);document.querySelector(`fieldset[data-step="${step}"] input,fieldset[data-step="${step}"] select`)?.focus({preventScroll:true})}else $('resultado').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});
+$('clear').addEventListener('click',()=>{S={...EMPTY};touched=true;fill();show(0);draw();result();save();$('universo').focus()});
+async function copy(t,btn){try{await navigator.clipboard.writeText(t);const o=btn.textContent;btn.textContent='Copiado';setTimeout(()=>btn.textContent=o,1600);return true}catch(e){btn.textContent='Selecciónalo y cópialo a mano';return false}}
+$('copyPrompt').addEventListener('click',e=>copy($('prompt').value,e.currentTarget));
+$('copyJson').addEventListener('click',e=>copy($('json').textContent,e.currentTarget));
+$('openGem').addEventListener('click',()=>{const m=model();const t=S.motor==='gemini'?$('prompt').value:'Generate a 16:9 landscape image.\n\n'+m.parts.join(' ')+'\n\nTechnical spec (JSON):\n'+JSON.stringify(m.json,null,2);const fail=()=>{const a=$('prompt');a.focus();a.select();$('goNote').textContent='Tu navegador no dejó copiar solo. El prompt quedó seleccionado abajo: cópialo con Ctrl + C y pégalo en Gemini.'};navigator.clipboard?navigator.clipboard.writeText(t).catch(fail):fail()});
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){touchedPlat=true;setTab(b.dataset.p)}});
+$('tabs').addEventListener('keydown',e=>{if(!/Arrow(Left|Right)/.test(e.key))return;const bs=[...document.querySelectorAll('#tabs button')],i=bs.findIndex(b=>b.getAttribute('aria-selected')==='true'),j=(i+(e.key==='ArrowRight'?1:bs.length-1))%bs.length;bs[j].focus();touchedPlat=true;setTab(bs[j].dataset.p)});
+
+/* ---------- prueba local de la imagen ---------- */
+const cv=$('cv'),cx=cv.getContext('2d');
+function overlay(){
+ cx.save();cx.fillStyle='rgba(255,122,26,.08)';cx.fillRect(533,0,534,900);
+ cx.setLineDash([18,12]);cx.lineWidth=4;cx.strokeStyle='#ff7a1a';cx.strokeRect(533,4,534,892);cx.setLineDash([]);
+ cx.fillStyle='rgba(16,37,127,.55)';cx.strokeStyle='#fff';cx.lineWidth=3;
+ cx.beginPath();cx.moveTo(592,900);cx.bezierCurveTo(598,650,690,575,800,572);cx.bezierCurveTo(910,575,1002,650,1008,900);cx.closePath();cx.fill();cx.stroke();
+ cx.beginPath();cx.ellipse(800,440,72,88,0,0,Math.PI*2);cx.fill();cx.stroke();cx.restore();
+}
+function blank(){cx.fillStyle='#132c8f';cx.fillRect(0,0,1600,900);cx.fillStyle='#b9c6ff';cx.font='500 34px "IBM Plex Mono", monospace';cx.textAlign='center';cx.fillText('Aquí aparece tu fondo',800,170);overlay()}
+function analyze(){
+ const w=160,h=90,t=document.createElement('canvas');t.width=w;t.height=h;const tx=t.getContext('2d');tx.drawImage(cv,0,0,w,h);
+ const d=tx.getImageData(0,0,w,h).data,L=new Float32Array(w*h);
+ for(let i=0;i<w*h;i++)L[i]=(.2126*d[i*4]+.7152*d[i*4+1]+.0722*d[i*4+2])/255;
+ let ec=0,nc=0,es=0,ns=0,bl=0,br=0,head=0,nh=0;
+ for(let y=1;y<h-1;y++)for(let x=1;x<w-1;x++){const i=y*w+x,gx=L[i+1]-L[i-1],gy=L[i+w]-L[i-w],e=Math.sqrt(gx*gx+gy*gy);
+  if(x>=54&&x<106){if(y>=8){ec+=e;nc++}}else{es+=e;ns++}
+  if(x<80)bl+=L[i];else br+=L[i];
+  if(x>=66&&x<94&&y>=24&&y<58){head+=L[i];nh++}}
+ const rc=(ec/nc)/((es/ns)||1e-6),hb=head/nh,dl=(bl-br)/((bl+br)||1);
+ const out=[];
+ const fixC=S.motor==='gemini'?'Edit this image: remove anything in the center third, keep lighting and materials.':'Keep everything, but empty the middle third completely.';
+ if(rc<.6)out.push(['ok','El centro está limpio: tiene mucho menos detalle que los lados.']);
+ else if(rc<.9)out.push(['no',`Hay algo de detalle en el centro. Mira detrás de tu cabeza; si sobra algo, pega esto en el mismo chat de tu IA: <code>${esc(fixC)}</code>`]);
+ else out.push(['no',`El centro tiene tanto detalle como los lados, y eso compite contigo. Pega esto en el mismo chat de tu IA: <code>${esc(fixC)}</code>`]);
+ const want=side(),got=Math.abs(dl)<.04?'front':dl>0?'left':'right';
+ if(want==='front')out.push(['ok',`La luz del fondo se ve ${got==='front'?'pareja':'más fuerte a la '+(got==='left'?'izquierda':'derecha')+' de la imagen'}. Como tu luz viene de frente, cualquiera de las dos funciona.`]);
+ else if(got===want)out.push(['ok','La luz del fondo viene del mismo lado que tu luz real. No vas a parecer recortado.']);
+ else{const fx=S.motor==='gemini'?`Edit this image: move the key light to frame ${want}, keep everything else.`:`Keep everything, but move the main light so it comes from frame ${want}.`;out.push(['no',`La luz del fondo parece venir del otro lado de tu luz real. Prueba con: <code>${esc(fx)}</code>`])}
+ if(hb>.86)out.push(['no','Detrás de tu cabeza hay una zona muy clara: puede confundirse con tu piel. Pide un tono medio en el centro.']);
+ else if(hb<.1)out.push(['no','Detrás de tu cabeza hay una zona casi negra: puede comerse el pelo oscuro. Pide un tono medio en el centro.']);
+ else out.push(['ok','El tono detrás de tu cabeza es medio: ni muy claro ni muy oscuro.']);
+ $('verdict').innerHTML=out.map(([k,t])=>`<div class="${k}">${t}</div>`).join('')+'<div class="note" style="background:none;padding:0;color:#b9c6ff">Es una revisión automática aproximada. Tu ojo, sentado como en una reunión real, tiene la última palabra.</div>';
+}
+function load(file){
+ if(!file||!/^image\/(png|jpeg|webp)$/.test(file.type)){$('verdict').innerHTML='<div class="no">Ese archivo no es una imagen JPG, PNG o WebP.</div>';return}
+ const url=URL.createObjectURL(file),im=new Image();
+ im.onload=()=>{const r=Math.max(1600/im.width,900/im.height),w=im.width*r,h=im.height*r;cx.fillStyle='#000';cx.fillRect(0,0,1600,900);cx.drawImage(im,(1600-w)/2,(900-h)/2,w,h);URL.revokeObjectURL(url);
+  const ratio=im.width/im.height;analyze();overlay();
+  if(Math.abs(ratio-16/9)>.04)$('verdict').insertAdjacentHTML('afterbegin',`<div class="no">Tu imagen mide ${im.width} × ${im.height}, no es 16:9. La plataforma la va a recortar: pide "16:9 horizontal, 1920x1080".</div>`)};
+ im.onerror=()=>{$('verdict').innerHTML='<div class="no">No pude abrir esa imagen.</div>'};
+ im.src=url;
+}
+$('file').addEventListener('change',e=>load(e.target.files[0]));
+const dr=$('drop');
+dr.addEventListener('dragover',e=>{e.preventDefault();dr.classList.add('over')});
+dr.addEventListener('dragleave',()=>dr.classList.remove('over'));
+dr.addEventListener('drop',e=>{e.preventDefault();dr.classList.remove('over');load(e.dataTransfer.files[0])});
+
+/* arranque */
+fill();show(step);draw();result();blank();
+const ro=new ResizeObserver(()=>draw());ro.observe($('bp'));
+}
+</script>
+</body>
+</html>

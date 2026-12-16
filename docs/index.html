@@ -321,6 +321,8 @@ footer small{display:block;margin-top:22px;color:#c9d4ff;font-size:14px}
 <script>
 {
 const REPO="https://github.com/estrategiaweb/digma-marketing-stack/tree/main/";
+const TOOLS={"perry-en-el-fondo":"https://digma.co/herramientas/creador-de-fondos-para-reuniones"};
+const tool=t=>TOOLS[t[0]]?`<a class="btn fire" href="${TOOLS[t[0]]}" data-ev="herramienta" data-s="${t[0]}">Úsalo en la web</a>`:"";
 const HOME="https://digma.co/Or-Ko-Digital-Troops";
 const MYWA="573152608556";
 const BAT={web:{n:"AI Digital Troops",c:"#2fa8ff"},mkt:{n:"Marketing y ventas",c:"#ff7a1a"},dir:{n:"Estrategia y finanzas",c:"#18b39a"},edu:{n:"Aprender y enseñar",c:"#ffc928"},lab:{n:"Taller de IA",c:"#ff5c9a"},coc:{n:"Cocina",c:"#e8452c"}};
@@ -412,7 +414,7 @@ $("always").innerHTML=ALWAYS.map(s=>`<button type="button" data-s="${s}">${by[s]
 const dlg=$("dlg");let cur=null;
 function card(t){return `<div class="fi-top" style="--c:${BAT[t[3]].c}"><div class="em">${t[1]}</div><div><h3 id="fiName">${esc(t[2])}</h3><div style="font-weight:700">${esc(t[4])}</div><div style="font-size:14px">Batallón ${BAT[t[3]].n}</div></div><button class="x" type="button" data-close aria-label="Cerrar">✕</button></div>
 <div class="fi-body"><p style="margin:0">${esc(t[5])}</p><div class="for"><b>Te sirve si</b> ${esc(t[6])}</div><div class="where">Funciona en Claude, ChatGPT, Gemini${t[7]?", Copilot":""} y cualquier IA. Instálalo con los pasos de "Cómo usarlos".</div>
-<div class="acts"><a class="btn gh" href="${REPO}${t[0]}" data-ev="github" data-s="${t[0]}">Ver en GitHub</a><a class="btn wa" href="${share(t)}" data-ev="share_whatsapp" data-s="${t[0]}">Compartir por WhatsApp</a></div></div>
+<div class="acts">${tool(t)}<a class="btn gh" href="${REPO}${t[0]}" data-ev="github" data-s="${t[0]}">Ver en GitHub</a><a class="btn wa" href="${share(t)}" data-ev="share_whatsapp" data-s="${t[0]}">Compartir por WhatsApp</a></div></div>
 <div class="fi-nav"><button type="button" data-step="-1">‹ Anterior</button><button type="button" data-step="1">Siguiente ›</button></div>`}
 function openFi(s){const t=by[s];if(!t)return;cur=s;$("fi").innerHTML=card(t);if(!dlg.open){try{dlg.showModal()}catch(e){dlg.setAttribute("open","")}}track("ver_ficha",{asistente:s});say(`${t[1]} <b>${esc(t[2])}</b> se reporta. ${esc(t[4])}.`,"jump")}
 document.addEventListener("click",e=>{const b=e.target.closest("[data-s]");if(b&&!b.closest("a")&&b.tagName==="BUTTON"){openFi(b.dataset.s);return}const a=e.target.closest("a[data-ev]");if(a)track(a.dataset.ev,{asistente:a.dataset.s||""});});
@@ -429,7 +431,7 @@ function render(){
   $("grid").innerHTML=list.length?list.map(t=>`<article class="card" style="--c:${BAT[t[3]].c}">
   <button class="hd" type="button" data-s="${t[0]}" aria-label="Ver ficha de ${esc(t[2])}"><div class="em" aria-hidden="true">${t[1]}</div><div><h3>${esc(t[2])}</h3><div class="bat">${esc(t[4])}</div></div></button>
   <p>${esc(t[5])}</p><div class="for"><b>Te sirve si</b> ${esc(t[6])}</div>
-  <div class="acts"><a class="btn gh" href="${REPO}${t[0]}" data-ev="github" data-s="${t[0]}">Ver en GitHub</a><a class="btn wa" href="${share(t)}" data-ev="share_whatsapp" data-s="${t[0]}">Compartir</a></div></article>`).join(""):`<div class="empty">Ningún asistente coincide. Prueba otra palabra o elige "Todos".</div>`;
+  <div class="acts">${tool(t)}<a class="btn gh" href="${REPO}${t[0]}" data-ev="github" data-s="${t[0]}">Ver en GitHub</a><a class="btn wa" href="${share(t)}" data-ev="share_whatsapp" data-s="${t[0]}">Compartir</a></div></article>`).join(""):`<div class="empty">Ningún asistente coincide. Prueba otra palabra o elige "Todos".</div>`;
 }
 $("chips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;cat=b.dataset.k;for(const c of $("chips").children)c.setAttribute("aria-pressed",c===b);render();track("filtro",{batallon:cat})});
 $("q").addEventListener("input",render);
