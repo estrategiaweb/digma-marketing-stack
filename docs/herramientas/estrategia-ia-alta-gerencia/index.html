@@ -320,7 +320,7 @@ footer p{margin:0}
   <div class="wrap acidgrid">
     <div>
       <h2 id="t3">Prueba ácida antes de la junta</h2>
-      <p>Pegue aquí lo que le respondió la IA. La página lo revisa con las reglas anti-slop de Argos y Néstor: cifras sin etiqueta, promesas de retorno, frases de relleno y respuestas que servirían para cualquier empresa. Nada sale de su navegador.</p>
+      <p>Pegue aquí lo que le respondió la IA (idealmente solo el documento). La página lo revisa con las reglas anti-slop de Argos y Néstor: cifras sin etiqueta, promesas de retorno, frases de relleno y respuestas que servirían para cualquier empresa. Nada sale de su navegador.</p>
       <label for="ans" class="t" style="display:block;font-weight:700;margin:10px 0 6px">Respuesta de la IA</label>
       <textarea id="ans" placeholder="Pegue aquí la respuesta completa…"></textarea>
       <div class="nav" style="justify-content:flex-start">
@@ -1847,9 +1847,9 @@ const CLICHE=["excelente pregunta","gran pregunta","en el dinámico mundo","en e
 const ROI=/garantiz|asegurad[oa] (un |el )?(retorno|roi)|retorno asegurado|roi (de|del) \d|aumentar[áa] (sus|tus|las) (ventas|ingresos) en \d|duplicar[áa]|triplicar[áa]|retorno inmediato/i;
 const LBL=/\b(DATO|INFERENCIA|HIP[ÓO]TESIS)\b/;
 const NUM=/(\d+(?:[.,]\d+)?\s?%|USD\s?\d|US\$\s?\d|\$\s?\d|\b\d{1,3}(?:[.,]\d{3})+\b|\b\d+(?:[.,]\d+)?\s?(?:millones|mil millones|veces|x)\b)/i;
-const SRC=/\(([^)]*\b(19|20)\d{2}\b[^)]*)\)|fuente|seg[úu]n |de acuerdo con|reporte|informe|estudio|encuesta/i;
+const SRC=/\(([^)]*\b(19|20)\d{2}\b[^)]*)\)|fuente|seg[úu]n |de acuerdo con|reporte|informe|estudio|encuesta/i, SRC2=/\b[A-Z]{2,}\b[^.]*\b(19|20)\d{2}\b|\b(19|20)\d{2}\b[^.]*\b[A-Z]{2,}\b/;
 const OWN=/responsable|due[ñn]o|a cargo|lidera|sponsor/i, TIME=/\b\d+\s?(d[íi]as|semanas|meses)\b|90\s?\/\s?180|trimestre|Q[1-4]/i;
-function sentences(t){return t.replace(/\s+/g,' ').split(/(?<=[.!?;:])\s+|\s+(?=[-•*]\s)/).map(s=>s.trim()).filter(s=>s.length>3)}
+function sentences(t){return t.replace(/[ \t]+/g,' ').split(/\n+|(?<=[.!?;])\s+|\s+(?=[-•*]\s)/).map(s=>s.trim()).filter(s=>s.length>3)}
 function acid(){
  const t=$('ans').value.trim();const L=$('vList'),B=$('vBig');
  if(t.length<40){B.className='big wait';B.textContent=t?'Pegue una respuesta más larga':'Esperando una respuesta';L.innerHTML='';$('vBars').innerHTML='';$('fixBox').hidden=true;return}
@@ -1858,7 +1858,7 @@ function acid(){
  $('vBars').innerHTML=[["Dato",nD,'#7ee2a0'],["Inferencia",nI,'#ffc65c'],["Hipótesis",nH,'#ff8a7a']].map(([k,n,c])=>`<div class="bar"><b style="font-weight:600">${k}</b><span><i style="width:${Math.round(n/tot*100)}%;background:${c}"></i></span><b>${n}</b></div>`).join('');
  if(nD+nI+nH===0){sev+=2;out.push(['no','No marca qué es dato, inferencia o hipótesis.','']);fix.push('Etiqueta cada afirmación como DATO (con fuente y muestra), INFERENCIA o HIPÓTESIS.')}
  else out.push(['ok',`Usa etiquetas: ${nD} datos, ${nI} inferencias, ${nH} hipótesis.`,'']);
- const bare=ss.filter(s=>NUM.test(s)&&!LBL.test(s)&&!SRC.test(s));
+ const bare=ss.filter(s=>NUM.test(s)&&!LBL.test(s)&&!SRC.test(s)&&!SRC2.test(s));
  if(bare.length){sev+=bare.length>2?2:1;out.push(['no',`${bare.length} ${bare.length>1?'frases con cifras':'frase con una cifra'} sin etiqueta ni fuente.`,bare[0]]);fix.push('Estas cifras no tienen fuente ni etiqueta. Dame la fuente con fecha y muestra, o márcalas como HIPÓTESIS: '+bare.slice(0,4).map(s=>'"'+s.slice(0,140)+'"').join(' · '))}
  else if(NUM.test(t))out.push(['ok','Las cifras van con etiqueta o fuente.','']);
  const roi=ss.find(s=>ROI.test(s));
@@ -1872,7 +1872,7 @@ function acid(){
  if(ctx.length&&hits.length<2){sev+=2;out.push(['no','Serviría para cualquier empresa: casi no menciona su sector ni sus problemas.','']);fix.push('Tu respuesta serviría para cualquier empresa. Reescríbela anclada en mi calibración: '+[S.industria,S.madurez,S.rol,S.pais].filter(Boolean).join(', ')+', y en mis problemas concretos.')}
  else if(ctx.length)out.push(['ok',`Aterriza en su caso (menciona: ${hits.slice(0,4).join(', ')}).`,'']);
  if(/e2|e0/.test(fase().id)||/roadmap|hoja de ruta/i.test(t)){const own=OWN.test(t),tm=TIME.test(t);if(!own||!tm){sev+=1;out.push(['mid',`A la hoja de ruta le falta ${!own?'un responsable con nombre de cargo':''}${!own&&!tm?' y ':''}${!tm?'plazos':''}.`,'']);fix.push('Cada paso necesita un responsable (cargo), un plazo y una cifra de éxito.')}else out.push(['ok','Tiene responsables y plazos.',''])}
- if(/😀|🚀|✨|🦇|💡|🔥/u.test(t)){sev+=1;out.push(['mid','Tiene emojis: el entregable de junta va limpio.','']);fix.push('Quita los emojis y el personaje del entregable.')}
+ if(/😀|🚀|✨|🦇|💡|🔥/u.test(t)){sev+=1;out.push(['mid','Tiene emojis. Si están dentro del documento para la junta, quítelos: el entregable va limpio.','']);fix.push('Quita los emojis y el personaje del entregable.')}
  const v=sev===0?['ok','Apto para firma']:sev<=2?['mid','Apto con correcciones']:['no','No apto: devolver'];
  B.className='big '+v[0];B.textContent=v[1];
  L.innerHTML=out.map(([c,m,q])=>`<li class="${c}"><i>${c==='ok'?'✓':c==='mid'?'!':'✗'}</i><div>${esc(m)}${q?`<q>${esc(q.slice(0,180))}</q>`:''}</div></li>`).join('');
