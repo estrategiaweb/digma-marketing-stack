@@ -6,6 +6,9 @@ JANO es un asistente de IA que te ayuda a crear **Buyer Personas**, **Customer J
 
 Diseñado por **Mauricio Ortega** (.digma. · [@invernante](https://bit.ly/invernante)) con la metodología Modelo de Charla V2.1 y el framework SIGNAL V3.0.
 
+
+**Úsalo en la web, sin instalar nada:** https://digma.co/herramientas/buyer-persona-customer-journey-service-blueprint
+
 ## Qué hay en esta carpeta
 
 | Archivo | Para qué sirve |

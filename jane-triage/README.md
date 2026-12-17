@@ -6,6 +6,9 @@ Clasifica comentarios y reseñas de redes sociales (Facebook, Instagram, TikTok,
 
 Diseñado por **Mauricio Ortega** (.digma. · [@invernante](https://bit.ly/invernante)).
 
+
+**Úsalo en la web, sin instalar nada:** https://digma.co/herramientas/clasificar-comentarios-redes-sociales
+
 ## Qué hay en esta carpeta
 
 - `SKILL.md`: las instrucciones del asistente. Es el corazón de la skill.

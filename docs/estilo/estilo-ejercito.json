@@ -1,0 +1,156 @@
+{
+  "version": "1.0.0",
+  "fecha": "2026-12-17",
+  "autor": "Mauricio Ortega (@invernante) · .digma.",
+  "proposito": "Que cada asistente del ejército sea distinto pero se reconozca como parte de la misma familia, en la imagen y en su página.",
+  "referencia": "docs/img/nestor-wayne-retrato.jpg",
+  "render": {
+    "estilo": "figura de colección 3D estilizada, acabado de película animada, proporciones cercanas a las reales (cabeza un poco grande), texturas de tela y cuero creíbles",
+    "encuadre": "cuerpo entero, de pie, centrado, ocupando 80% de la altura",
+    "formato": "vertical 2:3 (por ejemplo 1024x1536)",
+    "pedestal": "base redonda de piedra gastada, gris cálido, de poca altura",
+    "fondo": "degradado simple sin paisaje ni objetos, en los colores del mood de cada personaje",
+    "luz": "luz principal cálida que sale del objeto firma; contraluz suave del color del mood; sombras suaves",
+    "paleta": {
+      "fondo": "#14123d",
+      "fondo2": "#1d2a5c",
+      "acento": "#ff7a1a",
+      "acento_frio": "#5fc4f2",
+      "neutro": "#ecebff"
+    },
+    "acento_digma": "un solo detalle naranja #ff7a1a en la ropa o el objeto (pin, costura, cinta), nunca un logo",
+    "lo_fijo": "Lo que se repite en todos: figura de colección 3D, cuerpo entero, pedestal de piedra redondo, formato 2:3, objeto firma que emite la luz, un detalle naranja #ff7a1a, sin texto.",
+    "lo_variable": "Lo que cambia por personaje: el mood (colores del fondo, hora y temperatura de la luz), la silueta y la herramienta de IA que lo dibuja (Gemini o ChatGPT)."
+  },
+  "reglas": [
+    "Un objeto firma por personaje, que cuenta su oficio y emite la luz principal.",
+    "La silueta debe reconocerse en negro: cada personaje tiene una forma propia.",
+    "Expresión serena y segura; ni caricatura exagerada ni seriedad fría.",
+    "Rasgos y ropa con aire latinoamericano contemporáneo cuando el personaje es humano.",
+    "Sin texto, letras, números, logos ni marcas de agua en la imagen.",
+    "Sin parecido con personas reales ni con personajes de películas, cómics o videojuegos.",
+    "El emoji del asistente inspira, pero no se dibuja literal ni se pega en la imagen."
+  ],
+  "evitar": [
+    "texto en la imagen",
+    "logos",
+    "fondos con paisaje o ciudad",
+    "armas",
+    "pose de superhéroe",
+    "ojos sin vida",
+    "manos deformes",
+    "estilo anime",
+    "estilo foto real"
+  ],
+  "pagina": {
+    "tipografias": {
+      "titulos": "Nanami (fallback Nunito, system-ui)",
+      "texto": "DM Sans",
+      "mano": "Caveat"
+    },
+    "colores": {
+      "fondo_oscuro": "#14123d",
+      "naranja": "#ff7a1a",
+      "cielo": "#5fc4f2",
+      "indigo": "#7b86ff"
+    },
+    "estructura": [
+      "Héroe con retrato y promesa en una línea",
+      "Encargo en 3 pasos que arma el mensaje para la IA del visitante",
+      "Resultado con botones Copiar y abrir ChatGPT, Claude, Gemini y Copilot",
+      "Por qué se llama así",
+      "Instalarlo en su IA (Claude, ChatGPT, Gemini, Copilot)",
+      "Lo que no hace",
+      "Contacto por WhatsApp"
+    ],
+    "costo": "La página no llama a ninguna IA: copia el encargo y abre la IA del visitante, que usa su propia cuenta."
+  },
+  "plantilla_prompt": "{render.estilo}. Personaje: {personaje.descripcion}. Ropa: {personaje.ropa}. Sostiene {personaje.objeto_firma}; ese objeto emite la luz principal cálida. Detalle naranja: {personaje.acento}. Pose: {personaje.pose}. Expresión: {personaje.expresion}. {render.encuadre}, sobre {render.pedestal}. Mood: {personaje.mood.nombre}. Fondo: {personaje.mood.fondo}, sin paisaje. {render.luz}. Formato {render.formato}. Sin texto, sin logos, sin parecido con personas reales ni personajes conocidos.",
+  "personajes": [
+    {
+      "slug": "nestor-wayne",
+      "nombre": "Néstor Wayne",
+      "emoji": "🦇",
+      "estado": "hecho",
+      "descripcion": "consejero latinoamericano de unos 60 años, canas peinadas hacia atrás, barba corta gris",
+      "ropa": "abrigo largo de lana gris oscuro sobre traje de tres piezas",
+      "objeto_firma": "un farol de aceite de bronce encendido y un libro de cuero bajo el brazo",
+      "acento": "pin dorado en la solapa",
+      "pose": "de pie, farol en alto",
+      "expresion": "sabia y tranquila",
+      "mood": {
+        "nombre": "noche estrellada de biblioteca",
+        "fondo": "azul marino profundo con estrellas tenues"
+      },
+      "herramienta": "gemini"
+    },
+    {
+      "slug": "remor-ia",
+      "nombre": "REMOR-IA",
+      "emoji": "🦈",
+      "estado": "nuevo",
+      "descripcion": "estratega joven de marketing guerrillero, de unos 30 años, ágil, con una rémora pequeña y amistosa de cerámica azul pegada al hombro como mascota",
+      "ropa": "chaqueta táctica ligera azul petróleo con muchos bolsillos llenos de notas adhesivas, pantalón cargo y tenis",
+      "objeto_firma": "una lupa de latón cuya lente brilla con una barra de búsqueda luminosa",
+      "acento": "costuras naranjas en los bolsillos",
+      "pose": "medio paso adelante, lupa a la altura del pecho, como quien detecta una oportunidad",
+      "expresion": "astuta y enfocada, media sonrisa",
+      "mood": {
+        "nombre": "cacería nocturna en mar abierto",
+        "fondo": "azul océano oscuro a petróleo, pocas estrellas"
+      },
+      "herramienta": "gemini"
+    },
+    {
+      "slug": "jarvis-leonardo-cerbero",
+      "nombre": "Jarvis Leonardo Cerbero",
+      "emoji": "🐕‍🦺",
+      "estado": "nuevo",
+      "descripcion": "perro guardián amable de tres cabezas, raza Australian Cattle Dog (Blue Heeler) como Milca, la perra de Mauricio: pelaje gris azulado moteado, máscara negra en los ojos con puntos color fuego en las cejas, franja blanca en la frente, orejas grandes y erguidas; la cabeza izquierda lleva gafas de laboratorio, la del centro una gorra de inventor renacentista, la derecha un micrófono de diadema",
+      "ropa": "delantal de taller de cuero con herramientas de dibujo y circuitos bordados",
+      "objeto_firma": "con una pata delantera, un pergamino de planos que brilla con líneas de prototipo",
+      "acento": "collar con una placa naranja sin letras",
+      "pose": "sentado erguido, las tres cabezas mirando en direcciones distintas",
+      "expresion": "las tres cabezas atentas y simpáticas",
+      "mood": {
+        "nombre": "taller de inventor al atardecer",
+        "fondo": "ámbar y cobre cálido a marrón oscuro, polvo de luz flotando"
+      },
+      "herramienta": "chatgpt"
+    },
+    {
+      "slug": "jano",
+      "nombre": "JANO",
+      "emoji": "🎅",
+      "estado": "nuevo",
+      "descripcion": "arquitecto de servicio latinoamericano de unos 50 años, barba recortada, de pie bajo un arco de piedra pequeño que sirve de umbral",
+      "ropa": "abrigo sastre color vino sobre suéter gris, bufanda roja de lana",
+      "objeto_firma": "una llave antigua de bronce que brilla y un rollo de planos con un recorrido dibujado",
+      "acento": "cinta naranja que ata el rollo de planos",
+      "pose": "un pie a cada lado del umbral, mirando de frente, la llave en alto",
+      "expresion": "cálida y analítica",
+      "mood": {
+        "nombre": "umbral del amanecer",
+        "fondo": "mitad izquierda azul noche, mitad derecha naranja y rosa del amanecer, unidas en degradado"
+      },
+      "herramienta": "chatgpt"
+    },
+    {
+      "slug": "jane-triage",
+      "nombre": "Jane Triage",
+      "emoji": "❤️‍🩹",
+      "estado": "nuevo",
+      "descripcion": "coordinadora de triage latinoamericana de unos 35 años, cabello recogido, diadema con auricular",
+      "ropa": "chaqueta de trabajo azul marino estilo uniforme de turno, con mangas recogidas",
+      "objeto_firma": "una tableta que brilla con tarjetas de colores verde, amarillo y rojo ordenadas",
+      "acento": "broche de corazón con una curita, en naranja",
+      "pose": "de pie, tableta en una mano, la otra señalando una tarjeta",
+      "expresion": "calmada y resolutiva",
+      "mood": {
+        "nombre": "turno sereno de madrugada",
+        "fondo": "verde azulado sereno a azul petróleo, luz limpia"
+      },
+      "herramienta": "gemini"
+    }
+  ]
+}

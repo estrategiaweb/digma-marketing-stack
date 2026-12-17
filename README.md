@@ -38,6 +38,8 @@ flowchart LR
 
 Cada asistente funciona solo, pero juntos son el Frankenstein: la salida de uno es la entrada del siguiente.
 
+**Úsalos en la web, sin instalar nada:** [🦇 Néstor Wayne](https://digma.co/herramientas/estrategia-ia-alta-gerencia) · [🦈 REMOR-IA](https://digma.co/herramientas/posicionamiento-guerrillero-seo-geo-aeo) · [🐕‍🦺 Cerbero](https://digma.co/herramientas/validador-prototipador-pitcher) · [🎅 JANO](https://digma.co/herramientas/buyer-persona-customer-journey-service-blueprint) · [❤️‍🩹 Jane Triage](https://digma.co/herramientas/clasificar-comentarios-redes-sociales). La página arma el encargo y tú lo pegas en tu propia IA: no se gasta ningún plan de .digma.
+
 ## Más del ejército
 
 Asistentes que no son parte del recorrido web, pero salen del mismo taller:

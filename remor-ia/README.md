@@ -6,6 +6,9 @@ Posicionamiento guerrillero para que una marca aparezca en Google y en las respu
 
 Diseñado por **Mauricio Ortega** (.digma. · [@invernante](https://bit.ly/invernante)).
 
+
+**Úsalo en la web, sin instalar nada:** https://digma.co/herramientas/posicionamiento-guerrillero-seo-geo-aeo
+
 ## Qué hay en esta carpeta
 
 - `SKILL.md`: las instrucciones del asistente. Es el corazón de la skill.

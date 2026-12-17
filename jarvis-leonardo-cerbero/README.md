@@ -6,6 +6,9 @@ Tres cabezas en una skill: el Validador lleva tu idea de negocio de hipótesis a
 
 Diseñado por **Mauricio Ortega** (.digma. · [@invernante](https://bit.ly/invernante)).
 
+
+**Úsalo en la web, sin instalar nada:** https://digma.co/herramientas/validador-prototipador-pitcher
+
 ## Qué hay en esta carpeta
 
 - `SKILL.md`: las instrucciones del asistente. Es el corazón de la skill.
