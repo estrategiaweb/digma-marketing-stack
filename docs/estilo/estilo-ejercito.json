@@ -155,6 +155,24 @@
       },
       "herramienta": "gemini",
       "elegido": "mezcla: opción 5 con cara, pelo y abrigo de la 4 y bandejas de la 1 (17 dic 2026)"
+    },
+    {
+      "nombre": "Eco Ogilvy",
+      "slug": "eco-ogilvy",
+      "emoji": "📣",
+      "herramienta": "chatgpt",
+      "estado": "hecho",
+      "descripcion": "estratega publicitaria latina de unos 38 años, pelo castaño oscuro corto y rizado, aretes de aro dorados, sonrisa de quien ya sabe qué escribir",
+      "ropa": "camisa crema remangada, chaleco de tweed espiga gris, pantalón de lana café con dobladillo, zapatos oxford café, pluma en el bolsillo del chaleco y reloj de cuero",
+      "pose": "de pie, una mano en el bolsillo y la otra sostiene una caracola junto a la oreja",
+      "objeto_firma": "caracola luminosa de la que salen tres estelas de luz que terminan en tres tarjetas en blanco (los copys por escribir)",
+      "acento": "pin naranja redondo en el chaleco",
+      "expresion": "segura y cómplice",
+      "mood": {
+        "nombre": "montaña al anochecer",
+        "fondo": "degradado violeta a lila con anillos de onda sonora"
+      },
+      "elegido": "opción 1 de ChatGPT, rehecha en vertical (18 dic 2026)"
     }
   ]
 }

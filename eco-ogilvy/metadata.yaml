@@ -1,0 +1,25 @@
+name: eco-ogilvy
+version: "1.0.0"
+origin: "Skill nueva del Ejército .digma. (no viene de un GEM ni de un GPT)"
+created_date: "2026-12-18"
+author: "Mauricio Ortega (@invernante) · mauricio.ortega@digma.co"
+named_by: "Yego Caronte (ver references/06_Acta_de_Bautizo.md)"
+sources_checked: "Políticas publicitarias de OpenAI v1.8 y guías oficiales de ChatGPT Ads, leídas el 2026-12-18 (fuentes y fechas en references/01 y 02)"
+references:
+  - {file: "references/00_ADN_Eco_Ogilvy.md"}
+  - {file: "references/01_Plataforma_ChatGPT_Ads.md"}
+  - {file: "references/02_Politicas_ChatGPT_Ads.md"}
+  - {file: "references/03_Playbook_Copys.md"}
+  - {file: "references/04_SIGNAL_Anuncios.md"}
+  - {file: "references/05_Framework_SIGNAL_V3.md"}
+  - {file: "references/06_Acta_de_Bautizo.md"}
+changes_vs_original:
+  - "v1.0.0: primera versión. Flujo de 5 fases (intake y semáforo, estrategia, copys, imágenes SIGNAL, prevuelo de políticas)"
+  - "Checklist de Prevuelo de 14 puntos basado en la política v1.8"
+  - "Playbook de copys por intención conversacional y prompts SIGNAL V3.0 para 1:1, 16:9 y carrusel"
+review_due: "Revisar references/01 y 02 cada mes: la plataforma y la política cambian rápido"
+targets:
+  Claude: "ZIP en Personalización > Skills > Subir Skill (requiere ejecución de código)"
+  Gemini: "SKILL.md más references/ en un chat nuevo, o en Personalizar > Habilidades > Crear > Subir (no acepta ZIP)"
+  ChatGPT: "ZIP en chatgpt.com/skills > Agregar > Subir; se activa en modo Work"
+  Copilot: "Agent Builder > instrucciones (COPILOT_instrucciones_agente.md, <=8.000) + Habilidades > Cargar ZIP"
