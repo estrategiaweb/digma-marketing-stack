@@ -35,7 +35,7 @@ Evitar: texto en la imagen, logos, fondos con paisaje o ciudad, armas, pose de s
 | 🎅 JANO | umbral del amanecer | chatgpt |
 | ❤️‍🩹 Jane Triage | turno sereno de madrugada | gemini |
 | 📣 Eco Ogilvy | montaña al anochecer | chatgpt |
-| 🎖️ Xavier Seldon | amanecer del plan | chatgpt |
+| 🎖️ Cheldon Javier | amanecer del plan | chatgpt |
 
 ## Prompts listos (pegar en Gemini o ChatGPT)
 
@@ -75,7 +75,7 @@ figura de colección 3D estilizada, acabado de película animada, proporciones c
 figura de colección 3D estilizada, acabado de película animada, proporciones cercanas a las reales (cabeza un poco grande), texturas de tela y cuero creíbles. Personaje: estratega publicitaria latinoamericana de unos 38 años, pelo castaño oscuro corto y rizado, aretes de aro dorados. Ropa: camisa crema remangada, chaleco de tweed espiga gris, pantalón de lana café con dobladillo, zapatos oxford café, pluma en el bolsillo del chaleco. Sostiene junto a la oreja una caracola luminosa de la que salen tres estelas de luz que terminan en tres tarjetas en blanco; ese objeto emite la luz principal cálida. Detalle naranja: pin naranja redondo en el chaleco. Pose: de pie, una mano en el bolsillo, la otra con la caracola. Expresión: segura y cómplice. cuerpo entero, de pie, centrado, ocupando 80% de la altura, sobre base redonda de piedra gastada, gris cálido, de poca altura. Mood: montaña al anochecer. Fondo: degradado violeta a lila con anillos de onda sonora, sin paisaje. luz principal cálida que sale del objeto firma; contraluz suave del color del mood; sombras suaves. Formato vertical 2:3 (por ejemplo 1024x1536). Sin texto, sin logos, sin parecido con personas reales ni personajes conocidos.
 ```
 
-### 🎖️ Xavier Seldon
+### 🎖️ Cheldon Javier
 
 ```
 figura de colección 3D estilizada, acabado de película animada, proporciones cercanas a las reales (cabeza un poco grande), texturas de tela y cuero creíbles. Personaje: estratega latinoamericano de unos 55 años, cabello entrecano con volumen, barba de candado entrecana, gafas redondas de montura delgada. Ropa: abrigo largo índigo de cuello alto sobre suéter tejido oscuro, pantalón oscuro y botas de cuero. Sostiene una esfera de cristal en la palma derecha de la que sale una ruta de luces en espiral (el plan por fases) que señala con el índice izquierdo; ese objeto emite la luz principal cálida. Detalle naranja: pin naranja con forma de brújula en la solapa. Pose: de pie, esfera a la altura del pecho, índice sobre el primer punto de la ruta. Expresión: serena y segura, media sonrisa. cuerpo entero, de pie, centrado, ocupando 80% de la altura, sobre base redonda de piedra gastada, gris cálido, de poca altura. Mood: amanecer del plan. Fondo: azul pizarra arriba a dorado suave abajo, sin paisaje. luz principal cálida que sale del objeto firma; contraluz suave del color del mood; sombras suaves. Formato vertical 2:3 (por ejemplo 1024x1536). Sin texto, sin logos, sin parecido con personas reales ni personajes conocidos.

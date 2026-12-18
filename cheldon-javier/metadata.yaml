@@ -1,10 +1,10 @@
-name: xavier-seldon
+name: cheldon-javier
 version: "1.0.0"
 origin: "Creada desde cero el 2026-12-18 como pieza 44 del ejército .digma. (Cuartel General)"
 created_date: "2026-12-18"
 author: "Mauricio Ortega (@invernante) · mauricio.ortega@digma.co"
 references:
-  - {file: "references/00_ADN_Xavier_Seldon.md"}
+  - {file: "references/00_ADN_Cheldon_Javier.md"}
   - {file: "references/01_catalogo_ejercito.md"}
   - {file: "references/02_recetas_de_campana.md"}
   - {file: "references/03_plantillas.md"}

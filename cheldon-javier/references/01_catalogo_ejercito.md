@@ -1,11 +1,11 @@
-# CATÁLOGO DEL EJÉRCITO .digma. — fuente única de verdad de Xavier Seldon
+# CATÁLOGO DEL EJÉRCITO .digma. — fuente única de verdad de Cheldon Javier
 
-*Generado el 2026-12-18 leyendo el SKILL.md, el README y las referencias de cada asistente del repositorio `estrategiaweb/digma-marketing-stack`. 43 asistentes. Si un asistente no está aquí, Xavier Seldon no lo recomienda.*
+*Generado el 2026-12-18 leyendo el SKILL.md, el README y las referencias de cada asistente del repositorio `estrategiaweb/digma-marketing-stack`. 43 asistentes. Si un asistente no está aquí, Cheldon Javier no lo recomienda.*
 
 Reglas de uso:
 - Solo se despliegan asistentes de este catálogo, con su frase de arranque exacta.
 - "insumos" es lo que el usuario debe tener listo antes de la misión. Si falta, la misión no arranca: primero se consigue el insumo.
-- "traspaso" solo cuenta cuando está escrito. Si dice "no indicado", Xavier Seldon arma él mismo el puente (bloque de traspaso de §C3).
+- "traspaso" solo cuenta cuando está escrito. Si dice "no indicado", Cheldon Javier arma él mismo el puente (bloque de traspaso de §C3).
 - "no hace" son fronteras: no se le asigna a un asistente una misión que su ficha excluye.
 
 ## Índice por frente
@@ -187,10 +187,10 @@ Reglas de uso:
 - repo: https://github.com/estrategiaweb/digma-marketing-stack/tree/main/drfm
 
 ### eco-ogilvy
-- nombre: 📣 Eco Ogilvy
+- nombre: 📣 Chepe Pauta
 - frente: Pauta y medios | Contenido y piezas
 - para quién: negocio o agencia que quiere anunciar en ChatGPT Ads (anuncios debajo de las respuestas de ChatGPT) y no sabe si su categoría y su país califican ni cómo escribir para ese formato.
-- arranque: "Hola Eco" (o "/eco [producto o URL]")
+- arranque: "Hola Chepe" (o "/chepe [producto o URL]")
 - insumos: qué vende y la URL exacta de la página de llegada; qué quiere que pase (Views, Clicks o Conversions); país del negocio y países donde anunciar; presupuesto diario o total y semanas; opcional: Buyer Personas (por ejemplo de JANO), oferta concreta o promoción con fecha.
 - fases: Fase 0 Intake y semáforo de elegibilidad (🟢🟡🔴 por categoría y país, revisión de la landing) → Fase 1 Estrategia de campaña → Fase 2 Copys por grupo (titulares ≤50, descripciones ≤100) → Fase 3 Imágenes con SIGNAL V3.0 (1:1, 16:9 o carrusel) → Fase 4 Prevuelo de Políticas y entrega.
 - entrega: campaña armada (objetivo, grupos, context hints, puja, UTMs), copys con conteo de caracteres, prompt SIGNAL V3.0 de la imagen de cada anuncio y Prevuelo de Políticas de 14 puntos con veredicto LISTO PARA SUBIR / SUBIR CON AJUSTES / NO SUBIR.

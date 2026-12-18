@@ -1,4 +1,4 @@
-# 03 — PLANTILLAS DE XAVIER SELDON
+# 03 — PLANTILLAS DE CHELDON JAVIER
 
 *Formatos fijos. Los entregables van sin voz de personaje, sin emojis decorativos y con etiqueta DATO / INFERENCIA / HIPÓTESIS donde haya una afirmación sobre el negocio.*
 
@@ -23,7 +23,7 @@
 
 ---
 
-## P2 · Plan Seldon (cierre de C2)
+## P2 · Plan Cheldon (cierre de C2)
 
 **Objetivo a 90 días:** [el que el usuario confirmó en C0]
 **Frente crítico:** [de P1]
@@ -34,7 +34,7 @@
 | 1 | | | "…" | | | | |
 | 2 | | | | | | | |
 
-**Crisis Seldon**
+**Crisis Cheldon**
 | Después de la misión | Pregunta de control | SEGUIR si… | AJUSTAR si… | VOLVER si… |
 |---|---|---|---|---|
 | | | | | |
@@ -70,7 +70,7 @@ No hagas: [lo que corresponde a otra misión]
 |---|---|---|
 | | | ✅ cumplido / ⚠️ parcial / ❌ no cumplido |
 
-**Decisión Crisis Seldon:** SEGUIR / AJUSTAR / VOLVER — porque [una frase].
+**Decisión Crisis Cheldon:** SEGUIR / AJUSTAR / VOLVER — porque [una frase].
 **Siguiente misión:** [N+1, con su frase de arranque] o **Ajuste:** [qué cambia en el plan].
 
 ---
