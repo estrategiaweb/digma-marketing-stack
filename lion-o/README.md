@@ -11,6 +11,7 @@ Diseñado por **Mauricio Ortega** (.digma. · [@invernante](https://bit.ly/inver
 | Archivo | Para qué sirve |
 | --- | --- |
 | `SKILL.md` | Las instrucciones del asistente. Es su corazón. |
+| `CHANGELOG.md` | Historial de versiones del asistente. |
 | `references/` | El ADN, el Framework AUGURIO (7 pilares y rúbrica de diagnóstico) y el Playbook Espada del Augurio (métricas, planes B y cómo pasar de un contrato a un contenido). |
 | `COPILOT_instrucciones_agente.md` | Versión corta para Microsoft Copilot (Agent Builder). |
 | `evals/pruebas.md` | Pruebas para comprobar que funciona bien. |
@@ -18,11 +19,15 @@ Diseñado por **Mauricio Ortega** (.digma. · [@invernante](https://bit.ly/inver
 
 ## Cómo instalarlo
 
-**Claude:** descarga esta carpeta, comprímela en un .zip y súbela en *Personalizar → Skills → Subir skill* (requiere ejecución de código activada).
-**ChatGPT:** sube el mismo .zip en chatgpt.com/skills y úsalo en modo Work.
-**Gemini:** sube `SKILL.md` en *Personalizar → Habilidades → Crear → Subir*.
-**Microsoft Copilot:** usa `COPILOT_instrucciones_agente.md` como instrucciones del agente y carga el .zip en Habilidades.
-**Cualquier otra IA:** abre un chat, adjunta `SKILL.md` y los archivos de `references/`, y escribe: *"Sigue las instrucciones de este archivo. Empieza."*
+Descarga el paquete de tu plataforma desde la [última versión publicada](https://github.com/estrategiaweb/digma-marketing-stack/releases/latest):
+
+- **Claude:** [`lion-o_claude.zip`](https://github.com/estrategiaweb/digma-marketing-stack/releases/latest/download/lion-o_claude.zip) → *Plugins → Agregar → Subir*.
+- **Gemini:** [`lion-o_raiz.zip`](https://github.com/estrategiaweb/digma-marketing-stack/releases/latest/download/lion-o_raiz.zip) → *Personalizar → Habilidades → Crear → Subir*.
+- **ChatGPT** (planes con Skills): [`lion-o_claude.zip`](https://github.com/estrategiaweb/digma-marketing-stack/releases/latest/download/lion-o_claude.zip) → chatgpt.com/skills → *Agregar → Subir*.
+- **Microsoft Copilot:** [`lion-o_raiz.zip`](https://github.com/estrategiaweb/digma-marketing-stack/releases/latest/download/lion-o_raiz.zip) en Copilot Chat (licencia Premium) o como habilidad de un agente en Agent Builder, con `COPILOT_instrucciones_agente.md` como instrucciones.
+- **Cualquier otra IA:** adjunta [`lion-o_SKILL_COMPLETO.md`](https://github.com/estrategiaweb/digma-marketing-stack/releases/latest/download/lion-o_SKILL_COMPLETO.md) en un chat nuevo y escribe: *"Sigue las instrucciones de este archivo. Empieza."*
+
+También puedes comprimir esta carpeta tú mismo: con la carpeta `lion-o/` dentro del .zip para Claude y ChatGPT, o con `SKILL.md` en la raíz del .zip para Gemini y Copilot.
 
 Para empezar, escribe: **Hola LION-O**.
 
@@ -43,4 +48,4 @@ Designed by **Mauricio Ortega** (.digma. · @invernante).
 
 > The name is a homage to a 1980s cartoon character (a trademark of its owners). This project is not affiliated with them and uses none of their material.
 
-**Install:** zip this folder and upload it to Claude (*Customize → Skills → Upload skill*) or ChatGPT (chatgpt.com/skills, Work mode). For Gemini, upload `SKILL.md`. For Copilot, use `COPILOT_instrucciones_agente.md` as the agent instructions. For any other AI, attach `SKILL.md` plus the `references/` files and say *"Follow the instructions in this file. Start."* Then type **Hola LION-O**.
+**Install:** download your platform's package from the [latest release](https://github.com/estrategiaweb/digma-marketing-stack/releases/latest): Claude `lion-o_claude.zip` (*Plugins → Add → Upload*); Gemini `lion-o_raiz.zip` (*Customize → Skills → Create → Upload*); ChatGPT, on plans with Skills, `lion-o_claude.zip` (chatgpt.com/skills); Microsoft Copilot `lion-o_raiz.zip` (Copilot Chat with a Premium license, or as a skill of an Agent Builder agent with `COPILOT_instrucciones_agente.md` as instructions). For any other AI, attach `lion-o_SKILL_COMPLETO.md` and say *"Follow the instructions in this file. Start."* Then type **Hola LION-O**.

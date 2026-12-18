@@ -1,0 +1,12 @@
+# CHANGELOG — 🏰 Avalon Gate v1 — Arquitecto de portales de conversión
+
+Formato: versión — fecha. La versión vive en `metadata.yaml`.
+
+## 1.1.0 — 2026-12-18
+
+- Nuevo `metadata.yaml` con la versión de la skill.
+- Nuevo `evals/pruebas.md`.
+- Nuevo `COPILOT_instrucciones_agente.md` (≤ 8.000 caracteres) para crear el agente en Copilot Agent Builder.
+- Pruebas de activación, negativa e inyección en `evals/pruebas.md` (estándar v3.0).
+- README: instalación actualizada a diciembre de 2026 (Claude Plugins, Gemini acepta ZIP, ChatGPT según plan, Copilot) con enlaces a los paquetes de la última versión.
+- Paquetes por plataforma publicados en Releases: `_claude.zip`, `_raiz.zip` y `_SKILL_COMPLETO.md`.

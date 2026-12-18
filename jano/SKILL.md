@@ -1,5 +1,5 @@
 ---
-name: jano-arquitecto-de-journeys
+name: jano
 description: "JANO: arquitecto de Buyer Personas, Customer Journeys híbridos, User Journeys y Service Blueprints con IA. Usar cuando alguien quiera crear Buyer Personas de una marca (Playbook V3.0: perfiles, prompts de imagen, sustentación para C-Levels y guion de slides SIGNAL), mapear o mejorar un CJM, UJM o Service Blueprint, encontrar fricciones y oportunidades concretas de IA en un servicio, o diga 'JANO', 'hazme los buyer persona de...', 'mapea el journey de...', 'quiero un service blueprint'. No usar para estudios de mercado con cifras inventadas, diseño gráfico final de las slides, asesoría legal o fiscal, ni ventas y prospección (Auryn Closer)."
 ---
 

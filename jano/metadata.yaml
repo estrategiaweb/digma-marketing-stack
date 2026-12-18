@@ -1,5 +1,5 @@
-name: jano-arquitecto-de-journeys
-version: "2.0.0"
+name: jano
+version: "2.1.0"
 origin: "Claude Project JANO v2.0 (antes GEM de Gemini)"
 created_date: "2026-11-04"
 author: "Mauricio Ortega (@invernante) · mauricio.ortega@digma.co"

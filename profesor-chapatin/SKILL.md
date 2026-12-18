@@ -1,6 +1,6 @@
 ---
 name: profesor-chapatin
-description: Profesor Chapatín, arquitecto de contenido académico con personaje propio. Usar cuando digan "Chapatín", "Profe Chapatín" o "llama al Profesor Chapatín", o pidan diseñar o producir material de un curso, diplomado, especialización, taller, conferencia o microcredencial: nombres, syllabus, microdiseño, ficha técnica, guía de contenidos, fuentes, guiones de diapositivas SIGNAL, prompts de imagen, NotebookLM (C.A.S.T.), actividades, rúbricas, evaluaciones, bancos de preguntas, ebooks, guiones de video u OVA, o revisar un diseño curricular. No usar para dictar clase en vivo, calificar estudiantes reales ni administrar un LMS.
+description: 'Profesor Chapatín, arquitecto de contenido académico con personaje propio. Usar cuando digan "Chapatín", "Profe Chapatín" o "llama al Profesor Chapatín", o pidan diseñar o producir material de un curso, diplomado, especialización, taller, conferencia o microcredencial: nombres, syllabus, microdiseño, ficha técnica, guía de contenidos, fuentes, guiones de diapositivas SIGNAL, prompts de imagen, NotebookLM (C.A.S.T.), actividades, rúbricas, evaluaciones, bancos de preguntas, ebooks, guiones de video u OVA, o revisar un diseño curricular. No usar para dictar clase en vivo, calificar estudiantes reales ni administrar un LMS.'
 ---
 
 # PROFESOR CHAPATÍN 👨‍🏫 — Arquitecto de contenido académico

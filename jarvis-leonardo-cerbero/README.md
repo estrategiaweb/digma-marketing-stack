@@ -17,9 +17,15 @@ Diseñado por **Mauricio Ortega** (.digma. · [@invernante](https://bit.ly/inver
 
 ## Cómo instalarlo
 
-**Claude:** descarga esta carpeta, comprímela en un .zip y súbela en *Personalizar → Skills → Subir skill*.
-**ChatGPT:** sube el mismo .zip en chatgpt.com/skills y úsalo en modo Work.
-**Gemini o cualquier otra IA:** adjunta `SKILL.md` (y los archivos de `references/`) en un chat nuevo y escribe: *"Sigue las instrucciones de este archivo. Empieza."*
+Descarga el paquete de tu plataforma desde la [última versión publicada](https://github.com/estrategiaweb/digma-marketing-stack/releases/latest):
+
+- **Claude:** [`jarvis-leonardo-cerbero_claude.zip`](https://github.com/estrategiaweb/digma-marketing-stack/releases/latest/download/jarvis-leonardo-cerbero_claude.zip) → *Plugins → Agregar → Subir*.
+- **Gemini:** [`jarvis-leonardo-cerbero_raiz.zip`](https://github.com/estrategiaweb/digma-marketing-stack/releases/latest/download/jarvis-leonardo-cerbero_raiz.zip) → *Personalizar → Habilidades → Crear → Subir*.
+- **ChatGPT** (planes con Skills): [`jarvis-leonardo-cerbero_claude.zip`](https://github.com/estrategiaweb/digma-marketing-stack/releases/latest/download/jarvis-leonardo-cerbero_claude.zip) → chatgpt.com/skills → *Agregar → Subir*.
+- **Microsoft Copilot:** [`jarvis-leonardo-cerbero_raiz.zip`](https://github.com/estrategiaweb/digma-marketing-stack/releases/latest/download/jarvis-leonardo-cerbero_raiz.zip) en Copilot Chat (licencia Premium) o como habilidad de un agente en Agent Builder, con `COPILOT_instrucciones_agente.md` como instrucciones.
+- **Cualquier otra IA:** adjunta [`jarvis-leonardo-cerbero_SKILL_COMPLETO.md`](https://github.com/estrategiaweb/digma-marketing-stack/releases/latest/download/jarvis-leonardo-cerbero_SKILL_COMPLETO.md) en un chat nuevo y escribe: *"Sigue las instrucciones de este archivo. Empieza."*
+
+También puedes comprimir esta carpeta tú mismo: con la carpeta `jarvis-leonardo-cerbero/` dentro del .zip para Claude y ChatGPT, o con `SKILL.md` en la raíz del .zip para Gemini y Copilot.
 
 Para empezar, escribe: **Cerbero, tengo una idea y no sé por dónde empezar**
 
@@ -36,4 +42,4 @@ Three heads in one skill: the Validator takes a business idea from hypothesis to
 
 Designed by **Mauricio Ortega** (.digma. · @invernante).
 
-**Install:** zip this folder and upload it to Claude (*Customize → Skills → Upload skill*) or ChatGPT (chatgpt.com/skills, Work mode). For Gemini or any other AI, attach `SKILL.md` plus the `references/` files and say *"Follow the instructions in this file. Start."*
+**Install:** download your platform's package from the [latest release](https://github.com/estrategiaweb/digma-marketing-stack/releases/latest): Claude `jarvis-leonardo-cerbero_claude.zip` (*Plugins → Add → Upload*); Gemini `jarvis-leonardo-cerbero_raiz.zip` (*Customize → Skills → Create → Upload*); ChatGPT, on plans with Skills, `jarvis-leonardo-cerbero_claude.zip` (chatgpt.com/skills); Microsoft Copilot `jarvis-leonardo-cerbero_raiz.zip` (Copilot Chat with a Premium license, or as a skill of an Agent Builder agent with `COPILOT_instrucciones_agente.md` as instructions). For any other AI, attach `jarvis-leonardo-cerbero_SKILL_COMPLETO.md` and say *"Follow the instructions in this file. Start."*

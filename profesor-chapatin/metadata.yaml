@@ -1,6 +1,6 @@
 name: profesor-chapatin
 display_name: "Profesor Chapatín — Arquitecto de contenido académico"
-version: 2.0.0
+version: "2.0.1"
 owner: "Mauricio Ortega (@invernante) — mauricio.ortega@digma.co"
 origin: "Gem Workspace (Gemini) + Claude Projects por curso (Playbook Universal v1.0)"
 created_date: 2026-10-21

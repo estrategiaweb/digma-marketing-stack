@@ -13,6 +13,7 @@ Diseñado por **Mauricio Ortega** (.digma. · [@invernante](https://bit.ly/inver
 | Archivo | Para qué sirve |
 | --- | --- |
 | `SKILL.md` | Las instrucciones del asistente. Funciona solo (menos de 40 KB): trae dentro el ADN, el catálogo de los 43 en una línea cada uno, las 12 recetas y las plantillas. |
+| `CHANGELOG.md` | Historial de versiones del asistente. |
 | `references/00_ADN_Cheldon_Javier.md` | El ADN del personaje (voz, trato, repertorio, prohibiciones). |
 | `references/01_catalogo_ejercito.md` | La ficha completa de los 43 asistentes: frente, arranque, insumos, fases, entrega, traspaso y lo que no hacen. Si la skill se instala con su carpeta, la usa para verificar cada misión. |
 | `references/02_recetas_de_campana.md` | 12 campañas tipo (idea sin validar, web que no vende, aparecer en IAs, reputación, directivos, equipo, costos, Mercado Libre, LinkedIn B2B, pauta…). |
@@ -24,13 +25,15 @@ Diseñado por **Mauricio Ortega** (.digma. · [@invernante](https://bit.ly/inver
 
 ## Cómo instalarlo
 
-**Claude:** descarga esta carpeta, comprímela en un .zip y súbela en *Personalizar → Skills → Subir skill* (requiere ejecución de código activada).
-**ChatGPT:** sube el mismo .zip en chatgpt.com/skills y úsalo en modo Work.
-**Gemini:** sube `SKILL.md` en *Personalizar → Habilidades → Crear → Subir*.
-**Microsoft Copilot:** usa `COPILOT_instrucciones_agente.md` como instrucciones del agente y carga el .zip en Habilidades.
-**Cualquier otra IA:** abre un chat, adjunta `SKILL.md` y los archivos de `references/`, y escribe: *"Sigue las instrucciones de este archivo. Empieza."*
+Descarga el paquete de tu plataforma desde la [última versión publicada](https://github.com/estrategiaweb/digma-marketing-stack/releases/latest):
 
-**Sin instalar nada:** responde las 6 preguntas en https://digma.co/herramientas/plan-de-asistentes-ia-para-empresas y la página te arma el encargo para tu propia IA.
+- **Claude:** [`cheldon-javier_claude.zip`](https://github.com/estrategiaweb/digma-marketing-stack/releases/latest/download/cheldon-javier_claude.zip) → *Plugins → Agregar → Subir*.
+- **Gemini:** [`cheldon-javier_raiz.zip`](https://github.com/estrategiaweb/digma-marketing-stack/releases/latest/download/cheldon-javier_raiz.zip) → *Personalizar → Habilidades → Crear → Subir*.
+- **ChatGPT** (planes con Skills): [`cheldon-javier_claude.zip`](https://github.com/estrategiaweb/digma-marketing-stack/releases/latest/download/cheldon-javier_claude.zip) → chatgpt.com/skills → *Agregar → Subir*.
+- **Microsoft Copilot:** [`cheldon-javier_raiz.zip`](https://github.com/estrategiaweb/digma-marketing-stack/releases/latest/download/cheldon-javier_raiz.zip) en Copilot Chat (licencia Premium) o como habilidad de un agente en Agent Builder, con `COPILOT_instrucciones_agente.md` como instrucciones.
+- **Cualquier otra IA:** adjunta [`cheldon-javier_SKILL_COMPLETO.md`](https://github.com/estrategiaweb/digma-marketing-stack/releases/latest/download/cheldon-javier_SKILL_COMPLETO.md) en un chat nuevo y escribe: *"Sigue las instrucciones de este archivo. Empieza."*
+
+También puedes comprimir esta carpeta tú mismo: con la carpeta `cheldon-javier/` dentro del .zip para Claude y ChatGPT, o con `SKILL.md` en la raíz del .zip para Gemini y Copilot.
 
 Para empezar, escribe: **Hola Cheldon**.
 
@@ -47,4 +50,4 @@ Cheldon Javier is the headquarters of the .digma. army. There are 43 assistants 
 
 Designed by **Mauricio Ortega** (.digma. · @invernante).
 
-**Install:** zip this folder and upload it to Claude (*Customize → Skills → Upload skill*) or ChatGPT (chatgpt.com/skills, Work mode). For Gemini, upload `SKILL.md`. For Copilot, use `COPILOT_instrucciones_agente.md` as the agent instructions. For any other AI, attach `SKILL.md` plus the `references/` files and say *"Follow the instructions in this file. Start."* Then type **Hola Cheldon**.
+**Install:** download your platform's package from the [latest release](https://github.com/estrategiaweb/digma-marketing-stack/releases/latest): Claude `cheldon-javier_claude.zip` (*Plugins → Add → Upload*); Gemini `cheldon-javier_raiz.zip` (*Customize → Skills → Create → Upload*); ChatGPT, on plans with Skills, `cheldon-javier_claude.zip` (chatgpt.com/skills); Microsoft Copilot `cheldon-javier_raiz.zip` (Copilot Chat with a Premium license, or as a skill of an Agent Builder agent with `COPILOT_instrucciones_agente.md` as instructions). For any other AI, attach `cheldon-javier_SKILL_COMPLETO.md` and say *"Follow the instructions in this file. Start."* Then type **Hola Cheldon**.

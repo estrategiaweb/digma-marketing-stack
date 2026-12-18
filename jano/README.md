@@ -14,6 +14,7 @@ Diseñado por **Mauricio Ortega** (.digma. · [@invernante](https://bit.ly/inver
 | Archivo | Para qué sirve |
 | --- | --- |
 | `SKILL.md` | Las instrucciones de JANO. Es el corazón del asistente. |
+| `CHANGELOG.md` | Historial de versiones del asistente. |
 | `references/` | Sus documentos de apoyo: manifiesto, framework de mapping, guía socrática, patrones de IA, Playbook de Buyer Personas V3.0 y SIGNAL V3.0. |
 | `COPILOT_instrucciones_agente.md` | Versión corta para Microsoft Copilot (Agent Builder). |
 | `evals/pruebas.md` | Pruebas para comprobar que funciona bien. |
@@ -21,10 +22,15 @@ Diseñado por **Mauricio Ortega** (.digma. · [@invernante](https://bit.ly/inver
 
 ## Cómo instalarlo
 
-**Claude:** descarga esta carpeta, comprímela en un .zip y súbela en *Personalizar → Skills → Subir skill* (requiere ejecución de código activada).
-**ChatGPT:** sube el mismo .zip en chatgpt.com/skills y úsalo en modo Work.
-**Gemini:** sube `SKILL.md` en *Personalizar → Habilidades → Crear → Subir*.
-**Cualquier otra IA:** abre un chat, adjunta `SKILL.md` y los archivos de `references/`, y escribe: *"Sigue las instrucciones de este archivo. Empieza."*
+Descarga el paquete de tu plataforma desde la [última versión publicada](https://github.com/estrategiaweb/digma-marketing-stack/releases/latest):
+
+- **Claude:** [`jano_claude.zip`](https://github.com/estrategiaweb/digma-marketing-stack/releases/latest/download/jano_claude.zip) → *Plugins → Agregar → Subir*.
+- **Gemini:** [`jano_raiz.zip`](https://github.com/estrategiaweb/digma-marketing-stack/releases/latest/download/jano_raiz.zip) → *Personalizar → Habilidades → Crear → Subir*.
+- **ChatGPT** (planes con Skills): [`jano_claude.zip`](https://github.com/estrategiaweb/digma-marketing-stack/releases/latest/download/jano_claude.zip) → chatgpt.com/skills → *Agregar → Subir*.
+- **Microsoft Copilot:** [`jano_raiz.zip`](https://github.com/estrategiaweb/digma-marketing-stack/releases/latest/download/jano_raiz.zip) en Copilot Chat (licencia Premium) o como habilidad de un agente en Agent Builder, con `COPILOT_instrucciones_agente.md` como instrucciones.
+- **Cualquier otra IA:** adjunta [`jano_SKILL_COMPLETO.md`](https://github.com/estrategiaweb/digma-marketing-stack/releases/latest/download/jano_SKILL_COMPLETO.md) en un chat nuevo y escribe: *"Sigue las instrucciones de este archivo. Empieza."*
+
+También puedes comprimir esta carpeta tú mismo: con la carpeta `jano/` dentro del .zip para Claude y ChatGPT, o con `SKILL.md` en la raíz del .zip para Gemini y Copilot.
 
 Para empezar, escribe: **Hola JANO**.
 
@@ -41,4 +47,4 @@ JANO is an AI assistant that helps you build **Buyer Personas**, **Customer Jour
 
 Designed by **Mauricio Ortega** (.digma. · @invernante), using the Modelo de Charla V2.1 method and the SIGNAL V3.0 framework.
 
-**Install:** zip this folder and upload it to Claude (*Customize → Skills → Upload skill*) or ChatGPT (chatgpt.com/skills, Work mode). For Gemini, upload `SKILL.md`. For any other AI, attach `SKILL.md` plus the `references/` files and say *"Follow the instructions in this file. Start."* Then type **Hola JANO**.
+**Install:** download your platform's package from the [latest release](https://github.com/estrategiaweb/digma-marketing-stack/releases/latest): Claude `jano_claude.zip` (*Plugins → Add → Upload*); Gemini `jano_raiz.zip` (*Customize → Skills → Create → Upload*); ChatGPT, on plans with Skills, `jano_claude.zip` (chatgpt.com/skills); Microsoft Copilot `jano_raiz.zip` (Copilot Chat with a Premium license, or as a skill of an Agent Builder agent with `COPILOT_instrucciones_agente.md` as instructions). For any other AI, attach `jano_SKILL_COMPLETO.md` and say *"Follow the instructions in this file. Start."* Then type **Hola JANO**.

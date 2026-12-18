@@ -2,7 +2,7 @@
 schema_version: "1.0"
 id: argos-no-slop-baley            # = nombre de la carpeta y campo name del SKILL.md
 display_name: 'ARGOS "No Slop" Baley — El General Anti-Slop'
-version: 2.0.0                     # 1.x = GEM (patrón bootloader GÉNESIS); 2.0 = skill
+version: "2.0.1"                     # 1.x = GEM (patrón bootloader GÉNESIS); 2.0 = skill
 owner: "Mauricio Ortega (@invernante) — mauricio.ortega@digma.co"
 origen:
   plataforma: Gemini GEM

@@ -1,0 +1,10 @@
+# metadata.yaml — ficha del asistente (control de versiones; ninguna plataforma lo exige)
+schema_version: "1.0"
+id: "avalon-gate"
+display_name: "🏰 Avalon Gate v1 — Arquitecto de portales de conversión"
+version: "1.1.0"
+owner: "Mauricio Ortega (@invernante)"
+license: "MIT"
+language: "es-CO"
+instructions_file: "SKILL.md"
+updated: "2026-12-18"
