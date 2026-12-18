@@ -12,12 +12,12 @@ Diseñado por **Mauricio Ortega** (.digma. · [@invernante](https://bit.ly/inver
 
 | Archivo | Para qué sirve |
 | --- | --- |
-| `SKILL.md` | Las instrucciones del asistente. Es su corazón. |
+| `SKILL.md` | Las instrucciones del asistente. Funciona solo (menos de 40 KB): trae dentro el ADN, el catálogo de los 43 en una línea cada uno, las 12 recetas y las plantillas. |
 | `references/00_ADN_Cheldon_Javier.md` | El ADN del personaje (voz, trato, repertorio, prohibiciones). |
-| `references/01_catalogo_ejercito.md` | La ficha real de los 43 asistentes: frente, arranque, insumos, fases, entrega, traspaso y lo que no hacen. Es su única fuente. |
+| `references/01_catalogo_ejercito.md` | La ficha completa de los 43 asistentes: frente, arranque, insumos, fases, entrega, traspaso y lo que no hacen. Si la skill se instala con su carpeta, la usa para verificar cada misión. |
 | `references/02_recetas_de_campana.md` | 12 campañas tipo (idea sin validar, web que no vende, aparecer en IAs, reputación, directivos, equipo, costos, Mercado Libre, LinkedIn B2B, pauta…). |
 | `references/03_plantillas.md` | Tablero de Inteligencia, Plan Cheldon, Bloque de Traspaso, Parte de Batalla y Acta de Cierre. |
-| `references/04_acta_de_bautizo.md` | Las 11 opciones de nombre y por qué ganó esta. |
+| `references/04_acta_de_bautizo.md` | Las 11 opciones de nombre, por qué ganó Xavier Seldon y el rebautizo a Cheldon Javier. |
 | `COPILOT_instrucciones_agente.md` | Versión corta para Microsoft Copilot (Agent Builder). |
 | `evals/pruebas.md` | Pruebas para comprobar que funciona bien. |
 | `metadata.yaml` | Versión, autor e historial de cambios. |

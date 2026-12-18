@@ -1,5 +1,5 @@
 name: cheldon-javier
-version: "1.0.0"
+version: "1.1.0"
 origin: "Creada desde cero el 2026-12-18 como pieza 44 del ejército .digma. (Cuartel General)"
 created_date: "2026-12-18"
 author: "Mauricio Ortega (@invernante) · mauricio.ortega@digma.co"
@@ -14,6 +14,7 @@ changes_vs_original:
   - "Catálogo de 43 asistentes extraído de los SKILL.md, README y referencias reales del repositorio"
   - "Nombre bautizado con el método de Yego Caronte (11 opciones con sustento)"
   - "ADN del personaje explícito (estándar ADN v1)"
+  - "1.1.0 (2026-12-18): rebautizado Cheldon Javier (antes Xavier Seldon); SKILL.md autosuficiente de menos de 40 KB con ADN, catálogo en una línea, recetas y plantillas como anexos; Eco Ogilvy pasa a Chepe Pauta"
 targets:
   Claude: "ZIP en Personalización > Skills > Subir Skill (requiere ejecución de código)"
   Gemini: "SKILL.md en Personalizar > Habilidades > Crear > Subir (no acepta ZIP)"
