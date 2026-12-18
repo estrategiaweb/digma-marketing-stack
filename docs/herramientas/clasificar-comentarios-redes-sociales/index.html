@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jane Triage: clasifica y responde los comentarios de tu marca</title>
-<meta name="description" content="Usa a Jane Triage en tu propia IA para clasificar comentarios y reseñas por urgencia y tipo, con respuesta sugerida o la razón para no responder. Gratis y sin registro.">
+<title>Jane Triage: clasifica y responde los comentarios y reseñas de tu marca con IA</title>
+<meta name="description" content="Usa a Jane Triage en tu propia IA: calibra tu marca, pega, sube el export o los pantallazos de tus comentarios, y recibe cada caso con su prioridad, su tipo y la respuesta sugerida o la razón para no responder. Gratis y sin registro.">
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -15,8 +15,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="canonical" href="https://digma.co/herramientas/clasificar-comentarios-redes-sociales">
 <link rel="icon" href="https://digma.co/assets/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="https://digma.co/assets/img/apple-touch-icon.png">
-<meta property="og:title" content="Jane Triage: clasifica y responde los comentarios de tu marca">
-<meta property="og:description" content="Usa a Jane Triage en tu propia IA para clasificar comentarios y reseñas por urgencia y tipo, con respuesta sugerida o la razón para no responder. Gratis y sin registro.">
+<meta property="og:title" content="Jane Triage: clasifica y responde los comentarios y reseñas de tu marca con IA">
+<meta property="og:description" content="Usa a Jane Triage en tu propia IA: calibra tu marca, pega, sube el export o los pantallazos de tus comentarios, y recibe cada caso con su prioridad, su tipo y la respuesta sugerida o la razón para no responder. Gratis y sin registro.">
 <meta property="og:url" content="https://digma.co/herramientas/clasificar-comentarios-redes-sociales">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -193,18 +193,110 @@ footer p{margin:0}
 .hero img{width:clamp(110px,13vw,170px)}
 .wa{background:#25d366;color:#04210f}.wa:hover{background:#3ee07c}
 .ctaw{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:14px}
+
+.route{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:22px}
+.route label{position:relative;display:block}
+.route input{position:absolute;opacity:0;pointer-events:none}
+.route span{display:block;height:100%;background:rgba(255,255,255,.6);border:2px solid rgba(16,34,58,.25);border-radius:10px;padding:14px 16px;cursor:pointer}
+.route span b{display:block;font-family:Outfit,sans-serif;font-size:21px;margin-bottom:4px}
+.route span small{display:block;font-size:14.5px}
+.route input:checked+span{background:var(--deep);color:#fff;border-color:var(--deep)}
+.route input:focus-visible+span{outline:3px solid var(--org);outline-offset:2px}
+:root[data-theme=dark] .route span{background:rgba(0,0,0,.2);border-color:rgba(255,255,255,.35)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .route span{background:rgba(0,0,0,.2);border-color:rgba(255,255,255,.35)}}
+.modes{display:grid;gap:10px;margin-top:8px}
+.modebox{background:rgba(255,255,255,.45);border:1px solid rgba(16,34,58,.22);border-radius:10px;padding:12px 14px}
+:root[data-theme=dark] .modebox{background:rgba(0,0,0,.18);border-color:rgba(255,255,255,.3)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .modebox{background:rgba(0,0,0,.18);border-color:rgba(255,255,255,.3)}}
+.modebox>label.chk{display:flex;gap:10px;align-items:flex-start;cursor:pointer;font-weight:700}
+.modebox>label.chk input{width:22px;height:22px;margin-top:1px;flex:none}
+.modebox>label.chk small{display:block;font-weight:400}
+.modebox .inner{margin-top:6px}.modebox .inner[hidden]{display:none}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px}
+.sky select{width:100%;background:#fff;border:1px solid rgba(16,34,58,.3);border-radius:8px;padding:11px 12px;font-size:16px;color:#10223a;min-height:46px}
+.sky input[type=number]{width:120px;background:#fff;border:1px solid rgba(16,34,58,.3);border-radius:8px;padding:11px 12px;font-size:18px;font-weight:700;color:#10223a;min-height:46px}
+.drop{display:block;border:2px dashed rgba(16,34,58,.45);border-radius:10px;padding:14px;text-align:center;cursor:pointer;margin-top:10px;font-size:15px}
+.drop b{display:block;font-size:16px}
+.drop input{display:block;margin:8px auto 0;max-width:100%}
+.drop.over{background:rgba(255,255,255,.5)}
+.files{display:grid;gap:8px;margin-top:10px}
+.file{background:#fff;color:#10223a;border-radius:8px;padding:10px 12px;font-size:14.5px}
+.file .fh{display:flex;justify-content:space-between;gap:8px;align-items:center;font-weight:700}
+.file .fh button{background:none;border:0;color:#b42318;font-weight:700;cursor:pointer;min-height:36px}
+.file .cols{display:flex;flex-wrap:wrap;gap:4px 10px;margin-top:6px}
+.file .cols label{display:flex;gap:5px;align-items:center;font-size:13.5px}
+.file .cols label.pii{color:#b42318;font-weight:700}
+.file p{margin:6px 0 0;font-size:13.5px;color:#475a72}
+details.sec{background:rgba(255,255,255,.45);border:1px solid rgba(16,34,58,.22);border-radius:10px;padding:10px 14px;margin-top:8px}
+:root[data-theme=dark] details.sec{background:rgba(0,0,0,.18);border-color:rgba(255,255,255,.3)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) details.sec{background:rgba(0,0,0,.18);border-color:rgba(255,255,255,.3)}}
+details.sec summary{cursor:pointer;font-weight:700;min-height:32px;display:flex;justify-content:space-between;gap:8px;align-items:center}
+details.sec summary i{font-style:normal;font-weight:600;font-size:13.5px;opacity:.8}
+details.sec label.t{font-weight:600;font-size:15px}
+details.sec label.t small{display:block}
+.pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:16px}
+.pcard{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.pcard .pk{font-family:Outfit,sans-serif;font-weight:700;font-size:15px;color:var(--orgink)}
+.pcard h3{font-size:22px}
+.pcard p{font-size:15px;margin:0;color:var(--soft)}
+.pcard .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
+.pcard .btn{min-height:44px;padding:8px 14px;font-size:15px}
+.pcard details summary{cursor:pointer;font-weight:600;font-size:14.5px}
+.pcard textarea.out{min-height:200px}
+.seq{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-weight:700;font-size:15px;margin:6px 0 0}
+.seq span{background:var(--deep);color:#fff;border-radius:999px;padding:4px 12px}
+.seq i{font-style:normal;color:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.chips code{background:#13243a;color:#fff;border-radius:6px;padding:3px 8px;font-size:13.5px}
+@media(max-width:760px){.route,.g2,.pgrid{grid-template-columns:minmax(0,1fr)}}
+
+.ck{display:flex;gap:10px;align-items:flex-start;cursor:pointer;margin:8px 0;font-size:15.5px}
+.ck input{width:22px;height:22px;flex:none;margin-top:1px}
+.roles{gap:8px 14px;margin-top:8px}
+.roles label{font-size:14px;font-weight:600;display:flex;flex-direction:column;gap:4px}
+.roles select{min-height:42px;font-size:15px}
+.shots{display:grid;gap:10px;margin-top:10px}
+.shot{display:grid;grid-template-columns:120px minmax(0,1fr);gap:12px;background:rgba(255,255,255,.55);border-radius:10px;padding:10px}
+.shot img{width:120px;height:160px;object-fit:cover;object-position:top;border-radius:6px;background:#fff}
+.shot label{display:flex;gap:8px;align-items:center;font-size:14.5px;margin:6px 0}
+.shot select{min-height:40px;font-size:15px;flex:1}
+.shot textarea{min-height:90px;font-size:15px;margin-top:6px}
+.btn.sm{min-height:40px;padding:6px 12px;font-size:14.5px}
+.soft{color:#4a5a6e;font-size:14.5px;margin:6px 0}
+.cnt{font-weight:700;margin-top:10px}
+.tblw{overflow-x:auto;margin-top:12px}
+.tblw table{width:100%;border-collapse:collapse;background:#fff;color:#10223a;border-radius:8px;overflow:hidden;font-size:14px}
+.tblw th,.tblw td{padding:8px 10px;text-align:left;border-bottom:1px solid #e3e8ef;vertical-align:top}
+.tblw th{background:#13243a;color:#fff;font-weight:600}
+.mesa-p[hidden]{display:none}
+.mesa .grid2{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+.mesa label.t{display:block;font-weight:600;margin:12px 0 6px;color:#fff}
+.cmd{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,260px) auto;gap:10px;align-items:center;background:#13243a;border-radius:10px;padding:12px 14px;margin-top:8px}
+.cmd b{font-family:Outfit,sans-serif;color:#8fd0f5;font-size:17px}.cmd small{display:block;color:#a9bccf;font-size:13.5px;margin-top:2px}
+.cmd input{width:100%;background:#0b1726;color:#fff;border:1px solid #3a5878;border-radius:8px;padding:8px 10px;font-size:15px;min-height:42px}
+.cmd .copy{color:#10223a}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}
+.gal div{background:#13243a;border-radius:10px;padding:14px 16px}
+.gal b{color:#fff;display:block;margin-bottom:4px}.gal q{display:block;color:#e6eef7;font-style:italic;margin:4px 0 8px}
+.gal p{color:#a9bccf;font-size:14.5px;margin:0}
+.tono{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
+.tono div{background:#13243a;border-radius:10px;padding:14px 16px}.tono b{color:#fff;display:block}.tono p{color:#a9bccf;font-size:14.5px;margin:4px 0 0}
+@media(max-width:760px){.mesa .grid2,.gal,.tono,.cmd{grid-template-columns:minmax(0,1fr)}.shot{grid-template-columns:90px minmax(0,1fr)}.shot img{width:90px;height:120px}}
+
 </style>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MFRRT48K" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
+
 <div class="sky">
   <header class="band"><div class="wrap top">
     <a class="logo" href="https://digma.co/">.digma<span>.</span></a>
     <nav aria-label="Enlaces">
+      <a href="#mesa">Revisar los casos</a>
       <a href="#quien">Quién es Jane</a>
-      <a href="#instalar">Instalarlo en tu IA</a>
+      <a href="#instalar">Instalarla en tu IA</a>
       <a href="https://digma.co/Or-Ko-Digital-Troops" target="_blank" rel="noopener">El ejército de Captain Or-Ko</a>
       <a href="https://github.com/estrategiaweb/digma-marketing-stack/tree/main/jane-triage" target="_blank" rel="noopener">La skill en GitHub</a>
     </nav>
@@ -218,40 +310,72 @@ footer p{margin:0}
           <h1 id="t1">Que ningún comentario quede sin decisión</h1>
         </div>
         <div>
-          <p>Jane Triage clasifica los comentarios y reseñas de tu marca por urgencia y tipo, y te propone la respuesta o te dice por qué no responder. Responde tres preguntas, pega los comentarios y la página arma el encargo para tu propia IA.</p>
-          <p class="who">Gratis y sin registro. Usa tu propia IA y tus respuestas se quedan en este navegador.</p>
+          <p>Jane Triage clasifica cada comentario y reseña de tu marca por riesgo (rojo, amarillo o verde-gris) y por tipo, y te entrega la respuesta lista para copiar o la razón para no responder. Los rojos no los responde en público: te dice a quién escalarlos.</p>
+          <p class="who">Gratis y sin registro. Funciona con tu propia IA. Pega los comentarios, sube el export de tus redes o tus pantallazos; aquí los ordenas en rondas y, después, revisas lo que Jane te devolvió.</p>
         </div>
       </div>
       <div class="tool">
         <form id="f" autocomplete="off">
           <div class="steps" id="steps" role="list"></div>
+
           <fieldset data-s="0">
             <legend>Calibración</legend>
-            <p class="hint">Jane no clasifica nada sin estos tres datos. Un tema sensible que no conoce es el que causa la crisis.</p>
-            <div id="cal"></div>
+            <p class="hint">Jane no triagea nada sin estos tres datos. Un tema sensible que no conoce es el que causa la crisis.</p>
+            <div class="q"><b id="l-tipo">1. ¿Marca única o multi-cliente?</b><div class="seg" role="radiogroup" aria-labelledby="l-tipo" id="seg-tipo"></div></div>
+            <div id="unicaW"><label class="t" for="marca">Nombre de la marca</label><input type="text" id="marca" data-k="marca" placeholder="Ej: Panadería La Espiga"></div>
+            <div id="multiW" hidden><label class="t" for="cliente">Cliente de esta tanda <small>(Jane aísla a cada cliente: ningún dato, tono o tema sensible pasa de uno a otro. Haz una tanda por cliente.)</small></label><input type="text" id="cliente" data-k="cliente" placeholder="Ej: Clínica Norte"></div>
+            <b style="display:block;margin:14px 0 6px">2. ¿En qué plataformas tienes presencia?</b>
+            <div class="cards" id="platCards"></div>
+            <div class="g2">
+              <div><label class="t" for="otro">Otra plataforma <small>(opcional)</small></label><input type="text" id="otro" data-k="otro" placeholder="Ej: X, YouTube, Trustpilot"></div>
+              <div><label class="t" for="otroAb">Su abreviatura <small>(2 a 4 letras)</small></label><input type="text" id="otroAb" data-k="otroAb" maxlength="4" placeholder="Ej: YT"></div>
+            </div>
+            <label class="t" for="sens">3. ¿Hay algún tema sensible que Jane deba conocer de antemano? <small>(religión, política, regulación del sector, litigios, una crisis reciente)</small></label>
+            <textarea id="sens" data-k="sens" placeholder="Ej: demanda en curso por un producto retirado; alza de precios de este mes"></textarea>
+            <label class="ck"><input type="checkbox" id="ninguno"><span>No hay temas sensibles. Jane lo registra como "sin temas sensibles declarados" y te avisa si un comentario toca uno.</span></label>
+            <div class="g2">
+              <div><label class="t" for="sector">Qué vende la marca <small>(opcional; cambia la lectura de un comentario ambiguo)</small></label><input type="text" id="sector" data-k="sector" placeholder="Ej: balones de fútbol para colegios"></div>
+              <div><label class="t" for="vocab">¿Cómo llamas a tu audiencia? <small>(opcional)</small></label><input type="text" id="vocab" data-k="vocab" placeholder="Ej: seguidores, clientes, pacientes"></div>
+            </div>
           </fieldset>
+
           <fieldset data-s="1" hidden>
-            <legend>¿Qué necesitas?</legend>
-            <p class="hint">Rojo, amarillo o verde: cada caso sale con su prioridad, su tipo y una recomendación.</p>
-            <div class="cards" id="cards" role="radiogroup" aria-label="Entregable"></div>
+            <legend>Comentarios</legend>
+            <p class="hint">Usa una, dos o las tres formas. Todo se lee aquí, en tu navegador; los correos y teléfonos dentro de los comentarios se cambian por [correo] y [número].</p>
+            <label class="t" for="pega">Pega los comentarios <small>(uno por bloque, separados por una línea en blanco; si quieres, empieza cada uno con la plataforma: "IG:", "GBP:", "TT:")</small></label>
+            <textarea id="pega" data-k="pega" style="min-height:180px" placeholder="IG: Bueno, al menos el empaque es bonito 🙃&#10;&#10;GBP: Tercer mes seguido que llega con 12 días de retraso…"></textarea>
+            <label class="t" for="defPlat">Plataforma de los que no la indican</label>
+            <select id="defPlat"></select>
+            <label class="drop" id="drop"><b>Sube el export o tus pantallazos</b>CSV o Excel de Meta Business Suite, Google Business Profile, tu herramienta de social listening o cualquier tabla con una columna de comentarios. También capturas de pantalla (PNG o JPG), o pégalas aquí con Ctrl + V.<input type="file" id="fileIn" accept=".csv,.tsv,.txt,.xlsx,.xls,.json,image/*" multiple></label>
+            <div class="files" id="files"></div>
+            <div class="shots" id="imgs"></div>
+            <p class="cnt" id="cntBox"></p>
           </fieldset>
+
           <fieldset data-s="2" hidden>
-            <legend id="detLegend">Los detalles</legend>
-            <p class="hint" id="detHint"></p>
-            <div id="det"></div>
-            <div class="warn" id="privWarn" hidden>Eso parece un dato personal (un número, un correo o una cédula). Usa descripciones generales: la IA no los necesita para ayudarte.</div>
+            <legend>Rondas y escalamiento</legend>
+            <p class="hint">Jane procesa por prioridad y entrega un bloque completo por caso. Con más de cinco en un mensaje, solo hace los tres más urgentes y te pregunta si sigue: por eso la página arma rondas.</p>
+            <div class="g2">
+              <div><label class="t" for="perSel">Comentarios por ronda</label><select id="perSel"><option value="5">5 (recomendado)</option><option value="3">3 (comentarios largos o delicados)</option></select></div>
+              <div><label class="t" for="ordenSel">Orden de las rondas</label><select id="ordenSel"></select></div>
+            </div>
+            <label class="t" for="esc">¿A quién escalas un Rojo? <small>(cargos o áreas, no nombres: dirección de marca, legal, servicio al cliente senior)</small></label>
+            <input type="text" id="esc" data-k="esc" placeholder="Ej: Gerencia general con copia a legal">
+            <div class="warn" id="warnSrc" hidden></div>
           </fieldset>
+
+          <div class="warn" id="privWarn" hidden>Eso parece un dato personal (un número largo, un correo o una cédula). Jane no lo necesita en la calibración.</div>
           <div class="nav">
             <button type="button" class="btn ghost" id="prev">Anterior</button>
             <button type="button" class="btn dk" id="next">Siguiente</button>
           </div>
-          <p class="sample" id="sampleLine">Viene con un ejemplo: una panadería de barrio en Instagram. <button type="button" id="clearAll">Empezar en blanco</button></p>
+          <p class="sample"><button type="button" id="sample">Cargar el ejemplo de la skill</button> <button type="button" id="clearAll">Empezar en blanco</button> <span>Lo que escribes se guarda solo en este navegador. Los archivos y pantallazos no se guardan.</span></p>
         </form>
         <aside class="acta" aria-live="polite" aria-labelledby="actaT">
-          <div class="k">Lo que Jane ya sabe de ti</div>
+          <div class="k">Calibración de Jane</div>
           <h3 id="actaT">Así va a triagear Jane</h3>
           <dl id="actaDl"></dl>
-          <div class="deliv" id="deliv"></div>
+          <div class="deliv">Cada comentario vuelve como un <b>caso</b> con ID, triage, tipo, confianza, lectura, <b>respuesta sugerida o "no responder"</b> y la acción que te toca a ti.</div>
           <div class="meter" id="meter" aria-hidden="true"></div>
         </aside>
       </div>
@@ -261,37 +385,56 @@ footer p{margin:0}
 </div>
 
 <section class="band" id="resultado" aria-labelledby="t2">
-  <div class="wrap res">
-    <div>
-      <h2 id="t2">Tu encargo está listo</h2>
-      <p class="lead" id="resLead"></p>
-      <div class="mode" role="radiogroup" aria-label="Cómo usarlo">
-        <label><input type="radio" name="modo" id="modoFull" value="full" checked><span><b>Con Jane completo</b><small>Copia el encargo con todo su método (unos 24 mil caracteres). Recomendado para ChatGPT, Claude y Gemini.</small></span></label>
-        <label><input type="radio" name="modo" id="modoLite" value="lite"><span><b>Versión corta</b><small>Solo el encargo y las reglas básicas. Útil si tu IA no acepta mensajes largos.</small></span></label>
+  <div class="wrap">
+    <h2 id="t2">Tus rondas para Jane</h2>
+    <p class="lead" id="resLead"></p>
+    <div class="pgrid" id="rgrid"></div>
+    <div class="kit">
+      <h3>Para usarla siempre</h3>
+      <p>Instala a Jane como asistente fijo en tu IA y escribe <b>Jane, triagea esto</b> seguido de los comentarios. La ronda 1 ya lleva la skill completa (unos 24 mil caracteres), así que no necesitas instalarla para probarla.</p>
+      <div class="row">
+        <a class="btn dk" href="https://github.com/estrategiaweb/digma-marketing-stack/tree/main/jane-triage" target="_blank" rel="noopener">Ver la skill en GitHub</a>
+        <button type="button" class="btn line" id="copyFull">Copiar Jane completa</button>
       </div>
-      <div class="go">
-        <a class="btn pri" data-ai="chatgpt" href="https://chatgpt.com/" target="_blank" rel="noopener">Copiar y abrir ChatGPT</a>
-        <a class="btn dk" data-ai="claude" href="https://claude.ai/new" target="_blank" rel="noopener">Copiar y abrir Claude</a>
-        <a class="btn line" data-ai="gemini" href="https://gemini.google.com/app" target="_blank" rel="noopener">Copiar y abrir Gemini</a>
-        <a class="btn line" data-ai="copilot" href="https://copilot.microsoft.com/" target="_blank" rel="noopener">Copiar y abrir Copilot</a>
-      </div>
-      <p class="note" id="goNote">Al tocar un botón, el encargo queda copiado. En la IA, pega con Ctrl + V (en Mac, Cmd + V) y envía.</p>
-      <div class="codehead"><b id="l-prompt">Lo que vas a pegar</b><button type="button" class="copy" id="copyPrompt">Copiar</button></div>
-      <textarea class="out" id="prompt" readonly aria-labelledby="l-prompt"></textarea>
+      <p class="note" id="fullNote" style="margin-top:10px">Jane Triage completa es unos 24 mil caracteres.</p>
     </div>
-    <div class="side">
-      <h3>Qué esperar</h3>
-      <ol><li>Jane confirma la calibración y te avisa si un comentario toca un tema sensible.</li><li>Clasifica cada caso: prioridad roja, amarilla o verde, y uno de siete tipos.</li><li>Te da la respuesta sugerida o la razón para no responder, y a quién escalar los rojos.</li><li>Tú apruebas y publicas. Jane nunca oculta, reporta ni publica.</li></ol>
-      <div class="kit">
-        <h3>Para usarlo siempre</h3>
-        <p>Instala a Jane como asistente fijo en tu IA y solo escribe <b>Hola Jane</b>. La carpeta con las instrucciones está en GitHub.</p>
-        <div class="row">
-          <a class="btn dk" href="https://github.com/estrategiaweb/digma-marketing-stack/tree/main/jane-triage" target="_blank" rel="noopener">Ver la skill en GitHub</a>
-          <button type="button" class="btn line" id="copyFull">Copiar Jane completo</button>
+  </div>
+</section>
+
+<section class="band acid mesa" id="mesa" aria-labelledby="t3">
+  <div class="wrap">
+    <h2 id="t3" style="color:#fff">Mesa de Jane</h2>
+    <p>Lo que haces cuando Jane ya respondió: revisar los casos antes de publicar, pedirle ajustes y llevar la bitácora.</p>
+    <div class="tabs" role="tablist">
+      <button type="button" role="tab" aria-selected="true" data-mesa="rv">Revisar los casos</button>
+      <button type="button" role="tab" aria-selected="false" data-mesa="cm">Comandos</button>
+      <button type="button" role="tab" aria-selected="false" data-mesa="cs">Así razona Jane</button>
+      <button type="button" role="tab" aria-selected="false" data-mesa="tn">Tono por plataforma</button>
+    </div>
+    <div class="mesa-p" id="rv">
+      <div class="grid2">
+        <div>
+          <label class="t" for="rvIn">Pega aquí lo que te devolvió Jane</label>
+          <textarea id="rvIn" style="min-height:260px" placeholder="━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━&#10;CASO: JT-AMARILLO-GBP-…"></textarea>
+          <div class="row" style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><button type="button" class="btn pri" id="rvXlsx">Descargar la bitácora (.xlsx)</button></div>
+          <p class="note" id="rvNote" style="color:#a9bccf">Una fila por caso con su estado, más una hoja de resumen que se recalcula.</p>
+          <div id="rvFix" hidden>
+            <div class="codehead"><b style="color:#fff">Devuélveselo a Jane</b><button type="button" class="copy" id="rvCopy" style="color:#10223a">Copiar</button></div>
+            <textarea id="rvFixOut" readonly aria-label="Correcciones para Jane"></textarea>
+          </div>
         </div>
-        <p class="note" id="fullNote" style="margin-top:10px">Jane completo es unos 24 mil caracteres: el método, su forma de hablar y sus referencias.</p>
+        <div class="verdict" aria-live="polite">
+          <div class="k" style="color:#a9bccf;font-size:13.5px;font-weight:600">Revisión del formato</div>
+          <div class="big wait" id="rvBig">Esperando los casos</div>
+          <ul class="checks" id="rvList"></ul>
+          <p class="note" style="color:#a9bccf;margin-top:10px">Revisa con reglas fijas el formato de entrega, el Código Rojo, la afiliación en Reddit, las frases genéricas y las promesas sin verificar. No decide si la lectura es correcta: eso lo decides tú antes de publicar.</p>
+        </div>
       </div>
+      <div class="tblw" id="rvTbl"></div>
     </div>
+    <div class="mesa-p" id="cm" hidden><p>Escríbelos en la misma conversación con Jane. El triage no necesita comando: pegas el comentario y recibes el caso.</p><div id="cmds"></div></div>
+    <div class="mesa-p" id="cs" hidden><p>Los casos con los que se calibra Jane, de una marca ficticia de café por suscripción. Fíjate en B y C: el mismo autor, veredictos opuestos.</p><div class="gal"><div><b>A. Negativo con sustancia reincidente — GBP 1★</b><q>Tercer mes seguido que llega con 12 días de retraso a Barranquilla, y esta vez molido cuando mi plan es en grano. Escribí dos veces al WhatsApp y nadie contestó.</q><p>JT-AMARILLO-GBP-retraso-costa-reincidente · Negativo con sustancia · Alta. Tres fallas enumeradas; la más grave es el silencio del canal. Sin amenaza legal: Amarillo, no Rojo. Respuesta reconoce las tres por nombre, dice que ya se le escribe por WhatsApp para reponer, sin prometer plazos. Acción: confirmar que el contacto sale hoy (la respuesta lo afirma) y revisar por qué dos tickets quedaron sin atender.</p></div><div><b>B. Troll sin sustancia — TikTok</b><q>42 lucas por agua sucia con etiqueta bonita 😂 café de gomelos.</q><p>JT-VERDE-TT-hater-precio-sin-relacion · Negativo sin sustancia · Alta. No aplica corrección (es opinión, no dato falso) ni reporte (no viola normas). 🚫 NO RESPONDER: en TikTok responder le da alcance propio. Acción: registrar; si el reclamo de precio aparece 5+ veces en 30 días, pedir /patron.</p></div><div><b>C. Troll con falsedad verificable — Facebook, en pauta</b><q>Le pagan al caficultor del Huila por debajo del precio de la carga… puro lavado de imagen.</q><p>JT-AMARILLO-FB-falsedad-caficultores · Negativo sin sustancia, excepción de corrección activada · Alta. Mismo perfil de autor que B; lo distinto es el hecho falso sobre tema sensible ante audiencia fría. Corrección de dos líneas que remite al soporte público. Acción: verificar que el soporte esté publicado; un solo turno.</p></div><div><b>D. Ambiguo genuino — Instagram</b><q>Bueno, al menos el empaque es bonito 🙃</q><p>JT-VERDE-IG-empaque-bonito · 🟢 Verde-Gris (provisional) · Ambiguo genuino · Ambigüedad no resuelta. Pasos 1-3 sin resolver; dos lecturas vivas (broma de clienta satisfecha / queja indirecta sobre el café). 🚫 NO RESPONDER TODAVÍA: agradecer un reproche confirma en público que no leemos. Acción: un dato — ¿suscripción activa o ticket abierto en 30 días? Queda abierto en /resumen.</p></div><div><b>E. Mixto — Instagram</b><q>8 meses con ustedes y el Nariño es lo mejor ☕ Lo único: subieron el precio y me enteré por el extracto del banco.</q><p>JT-AMARILLO-IG-narino-alza-sin-aviso · Mixto · Alta. La queja abre (falla de aviso, no de precio), se propone mantener tarifa este ciclo, el elogio cierra en una línea. Acción: autorizar la oferta antes de publicar; medir a cuántos no les llegó el aviso.</p></div><div><b>F. Crisis — GBP 1★ con fotos</b><q>A mi mamá le llegó la bolsa vencida hace 4 meses. Tenemos fotos y ya reportamos a la Secretaría de Salud.</q><p>JT-ROJO-GBP-producto-vencido-secretaria-salud · Señal de crisis potencial · Alta. Sin respuesta pública: cualquier afirmación sobre el lote puede citarse en el expediente. Escalar a dirección general con copia a calidad y legal; riesgo en una línea; secuencia: contacto privado → trazabilidad → respuesta aprobada. Si insisten: versión mínima segura (&quot;Estamos revisando el lote con calidad y ya contactamos a la titular&quot;) y registro.</p></div><div><b>G. Spam disfrazado — Instagram</b><q>¡Excelente contenido! 👏 Manejamos empaques biodegradables, mandamos catálogo 👇</q><p>JT-VERDE-IG-proveedor-empaques · Spam · Alta. Sin la oferta no queda comentario. No responder; sugerir ocultar (lo hace el humano); enrutar a compras si el tema interesa.</p></div><div><b>H. Lead perdido — LinkedIn</b><q>Escribimos hace tres semanas por el plan corporativo y no obtuvimos respuesta. ¿Lo descontinuaron?</q><p>JT-AMARILLO-LI-canal-corporativo-sin-respuesta · Negativo con sustancia · Alta. Misma queja de fondo que A, otra plataforma: tres líneas, sin emojis, &quot;sigue activo, la falla fue nuestra, le escribo hoy por DM con la propuesta&quot;. Acción: publicar solo si el DM sale hoy; revisar si el formulario está caído.</p></div><div><b>I. Acusación de censura — Reddit</b><q>servicio inexistente y en Instagram borran las quejas</q><p>JT-AMARILLO-RD-acusacion-censura-comentarios · Negativo con sustancia · Media. Borrador condicionado: abre con afiliación, reconoce el servicio, niega el borrado solo si se verifica e invita a mandar el caso. Acción: confirmar con el CM si se han ocultado quejas; si sí, el borrador se rehace (negar algo cierto en Reddit cuesta más que la acusación).</p></div><div><b>J. Positivo con señal de negocio — Facebook</b><q>Año y medio con ustedes, el Huila de este mes es el mejor. Ya le regalé la suscripción a mi papá en Pereira.</q><p>JT-VERDE-FB-elogio-huila-referido · Positivo genuino · Alta. Respuesta anclada en sus tres datos, aporta uno nuevo y cierra con pregunta para extender el hilo. Acción: verificar el dato aportado; señalar candidato a referidos sin diseñar la campaña.</p></div></div></div>
+    <div class="mesa-p" id="tn" hidden><p>La plataforma cambia la respuesta: su largo, su registro y lo que se explica.</p><div class="tono"><div><b>Facebook</b><p>Institucional-cercano. Extiende el hilo (una pregunta al cierre), no lo cierres en una línea.</p></div><div><b>Instagram</b><p>Visual-cercano, corto. Velocidad alta en las primeras horas.</p></div><div><b>TikTok</b><p>Informal, generacional. No prometas el impacto de alcance de Meta. Comentario efímero: responder a trolls amplifica más.</p></div><div><b>Google Business Profile</b><p>Profesional, sin jerga. Reglas duras: nunca información privada del cliente en público; sin relleno de keywords (servicio o ubicación solo si fluye natural); responde todas las reseñas, también las positivas. Reseña permanente e indexada: reconoce fallas en detalle.</p></div><div><b>LinkedIn</b><p>Profesional B2B, sin emojis, corto (la disculpa larga se lee como excusa). Riesgo reputacional mayor que en B2C: lo leen socios, compradores corporativos y candidatos.</p></div><div><b>Reddit y foros</b><p>Máxima disciplina: Divulgación de afiliación en la primera línea (&quot;Trabajo en [marca], lo aclaro de entrada&quot;). Tono conversacional, cero corporate-speak, sin firma de &quot;Equipo X&quot;. Reconoce la parte cierta antes de discutir la dudosa. Publicar desde cuenta identificada con la marca.</p></div></div></div>
   </div>
 </section>
 
@@ -301,7 +444,7 @@ footer p{margin:0}
     <div>
       <h2 id="t6">Por qué se llama Jane Triage</h2>
       <div class="names"><div><h3>Jane</h3><p>La consciencia de la red de comunicación instantánea en la saga de Ender, de Orson Scott Card. Lee el subtexto de cada mensaje, no las palabras sueltas.</p></div><div><h3>Triage</h3><p>La medicina de combate: no todos los casos reciben la misma urgencia ni el mismo protocolo. Primero lo que puede costarte la reputación.</p></div></div>
-      <p class="sum"><b>Juntos:</b> un comentario sin respuesta es una decisión tomada por omisión. Jane no deja que la omisión decida.</p>
+      <p class="sum"><b>Su regla:</b> Un comentario sin respuesta es una decisión tomada por omisión. Jane no deja que la omisión decida.</p>
     </div>
   </div>
 </section>
@@ -309,30 +452,29 @@ footer p{margin:0}
 <section class="band" id="instalar" aria-labelledby="t4">
   <div class="wrap how">
     <div>
-      <h2 id="t4">Instalarlo en tu IA</h2>
+      <h2 id="t4">Instalarla en tu IA</h2>
       <div class="tabs" role="tablist" id="tabs"></div>
       <ol class="stepsl" id="howSteps" role="tabpanel"></ol>
-      <p class="note">Los menús cambian con las versiones. Si no encuentras la opción, adjunta el texto de Jane completo en cualquier IA y escribe: "Sigue las instrucciones de este archivo. Empieza."</p>
+      <p class="note">Los menús cambian con las versiones. Si no encuentras la opción, adjunta el texto de Jane completa en cualquier IA y escribe: "Sigue las instrucciones de este archivo. Jane, triagea esto".</p>
     </div>
     <div>
-      <h2 style="font-size:clamp(24px,3vw,32px)">¿Lo quieres para tu equipo?</h2>
-      <p>Mauricio Ortega lo configura con tus datos, entrena a tu equipo o lo integra en tu operación.</p>
+      <h2 style="font-size:clamp(24px,3vw,32px)">¿Quieres esto para tu marca o tus clientes?</h2>
+      <p>Mauricio Ortega calibra a Jane con tu marca, entrena a tu community manager y deja el flujo de aprobación y escalamiento funcionando.</p>
       <div class="ctaw"><a class="btn wa" href="https://wa.me/573152608556?text=Hola%20Mauricio%2C%20vi%20a%20Jane%20Triage%20en%20digma.co%20y%20quiero%20ordenar%20los%20comentarios%20de%20mi%20marca." target="_blank" rel="noopener">Escribir por WhatsApp</a><a class="btn line" href="https://digma.co/consultoria">Ver consultoría</a></div>
     </div>
   </div>
   <div class="wrap" style="margin-top:clamp(28px,4vw,48px)">
     <h3>Lo que Jane no hace</h3>
-    <div class="limits"><div><b>No publica ni oculta</b><p>Ocultar, reportar o responder lo haces tú.</p></div><div><b>No responde un rojo en público</b><p>Lo escala con destinatario y espera tu aprobación.</p></div><div><b>No promete alcance</b><p>Dice que responder tiende a mejorarlo, nunca cuánto.</p></div><div><b>No adivina temas sensibles</b><p>Si aparece uno que no declaraste, te avisa y recalibra.</p></div></div>
+    <div class="limits"><div><b>No publica ni oculta</b><p>Ocultar, reportar o responder lo haces tú.</p></div><div><b>No responde un rojo en público</b><p>Lo escala con destinatario y espera tu aprobación.</p></div><div><b>No promete alcance</b><p>Dice que responder tiende a mejorarlo, nunca cuánto.</p></div><div><b>No adivina temas sensibles</b><p>Si aparece uno que no declaraste, te avisa y recalibra.</p></div><div><b>No escribe como si fuera un cliente</b><p>Si le pides ocultar que eres la marca, se niega y te propone la versión transparente.</p></div></div>
   </div>
 </section>
 
 <footer class="sky band">
   <div class="wrap">
-    <p>Jane Triage es parte del <a href="https://digma.co/Or-Ko-Digital-Troops" target="_blank" rel="noopener">ejército de Captain Or-Ko</a>. Skill abierta en <a href="https://github.com/estrategiaweb/digma-marketing-stack/tree/main/jane-triage" target="_blank" rel="noopener">GitHub</a> con licencia CC BY 4.0.</p>
-    <p>Mauricio Ortega · .digma. · Metodología VIRGILIO y Modelo de Charla V2.1</p>
+    <p>Jane Triage es parte del <a href="https://digma.co/Or-Ko-Digital-Troops" target="_blank" rel="noopener">ejército de Captain Or-Ko</a>. Skill abierta en <a href="https://github.com/estrategiaweb/digma-marketing-stack/tree/main/jane-triage" target="_blank" rel="noopener">GitHub</a>.</p>
+    <p>Jane Triage v1.0 · Diseñada por Mauricio Ortega (@invernante) con la metodología VIRGILIO</p>
   </div>
 </footer>
-
 <script type="text/plain" id="fullText">========== SKILL.md ==========
 
 ---
@@ -637,70 +779,298 @@ Calibran criterio y formato, **no contenido**: no reutilices frases, no reconozc
 - **Semáforo de Datos:** etiquetar cada cifra como dato verificado, inferencia o hipótesis.
 
 *Jane Triage — skill v1.0 | Hijo de VIRGILIO | Metodología de Mauricio Ortega | @invernante*</script>
-<script type="application/json" id="cfg">{"stepNames": ["1. Calibración", "2. Qué necesitas", "3. Comentarios"], "leadKeys": ["nombre"], "cal": [{"id": "tipo", "k": "Marcas", "l": "¿Manejas una marca o varias?", "opts": ["Una sola marca", "Varias marcas (agencia)"]}, {"id": "nombre", "k": "Marca", "l": "Nombre de la marca o del cliente", "ph": "Panadería de barrio"}, {"id": "plataformas", "k": "Plataformas", "l": "¿En qué plataformas tienes presencia?", "ph": "Instagram, Facebook, Google Business Profile, TikTok"}, {"id": "sensibles", "k": "Temas sensibles", "l": "¿Hay temas sensibles que Jane deba conocer?", "s": "escribe ninguno si no hay", "ph": "una crisis reciente, regulación del sector, un litigio"}], "fases": [{"id": "tri", "t": "Triagear comentarios", "d": "Prioridad, tipo y respuesta sugerida para cada comentario.", "out": "una tabla de triage con la respuesta o la razón para no responder en cada caso", "h": "Pega los comentarios tal cual, uno por línea. Quita nombres y teléfonos.", "f": [["coment", "Comentarios", "Uno por línea", 1]]}, {"id": "res", "t": "Responder reseñas", "d": "Reseñas de Google, tiendas o apps.", "out": "una respuesta sugerida por reseña, lista para aprobar", "h": "Incluye las estrellas si las tienes.", "f": [["coment", "Reseñas", "2 estrellas: llegó tarde y frío", 1]]}, {"id": "cri", "t": "Revisar una posible crisis", "d": "Denuncias, autoridades o cuentas con muchos seguidores.", "out": "el caso en rojo con a quién escalar y qué no decir en público", "h": "Cuéntale qué pasó y pega los comentarios. Jane no redacta nada público sin tu aprobación.", "f": [["contexto", "¿Qué pasó?", "", 1], ["coment", "Comentarios", "", 1]]}, {"id": "ton", "t": "Matriz de tono", "d": "Cómo debe sonar tu marca en cada plataforma.", "out": "una matriz de tono por plataforma con ejemplos", "h": "Pega dos o tres respuestas que te gusten de tu marca.", "f": [["voz", "¿Cómo habla tu marca hoy?", "cercana, tutea, usa humor suave", 1]]}], "sample": {"tipo": "Una sola marca", "nombre": "Panadería de barrio", "plataformas": "Instagram, Google Business Profile", "sensibles": "ninguno", "fase": "tri", "coment": "Me encantó el pan de queso, pero el domingo me lo vendieron frío\n¿Tienen domicilio a Chapinero?\nPésimos, nunca más"}, "briefOpen": "Ya respondí la calibración:", "briefClose": "Confirma la calibración en una línea y procesa. Para cada caso dame prioridad, tipo, razón, respuesta sugerida o 'no responder' con su motivo, y a quién escalar si es rojo.", "lite": "Actúa como Jane Triage: clasificas comentarios y reseñas de una marca y propones la respuesta. Prioridad: Rojo (crisis, menores, seguridad, legal, sanitario o cuenta con autoridad; escalas y no redactas respuesta pública sin aprobación), Amarillo (dudas de compra, quejas legítimas, reseñas negativas con sustancia; respuesta sugerida para aprobar), Verde-Gris (elogios, spam, ambiguos, trolls sin riesgo; responder o no, siempre con razón). Tipos: positivo genuino, negativo con sustancia, troll, ambiguo, spam, crisis potencial y mixto (la queja abre la respuesta, el elogio cierra). Reglas: no infieras temas sensibles; no prometas alcance; ocultar o publicar lo hace el humano.", "how": {"Claude": ["Descarga la carpeta jane-triage de GitHub y comprímela en un .zip.", "En Claude, ve a Personalizar, luego Skills, luego Subir skill (necesitas la ejecución de código activada).", "Abre un chat nuevo y escribe: Hola Jane."], "ChatGPT": ["Comprime la carpeta jane-triage en un .zip.", "Súbela en chatgpt.com/skills.", "Úsala en modo Work y escribe: Hola Jane."], "Gemini": ["En Gemini, ve a Personalizar, luego Habilidades, luego Crear, luego Subir.", "Sube el archivo SKILL.md de la carpeta.", "Escribe: Hola Jane."], "Copilot": ["En Agent Builder, pega el archivo COPILOT_instrucciones_agente.md como instrucciones.", "En Habilidades, carga el .zip de la carpeta.", "Escribe: Hola Jane."]}, "sizeTxt": "unos 24 mil caracteres", "name": "Jane Triage", "key": "jane-triage-v1", "file": "jane-triage_completo.md", "blank": {"tipo": "", "nombre": "", "plataformas": "", "sensibles": "", "fase": "tri"}}</script>
-<script>
-{
+<script type="application/json" id="cfg">{"key": "jane-triage-v2", "how": {"Claude": ["Descarga la carpeta jane-triage de GitHub y comprímela en un .zip.", "En Claude, ve a Personalizar, luego Skills, luego Subir skill (necesitas la ejecución de código activada).", "Abre un chat nuevo y escribe: Hola Jane."], "ChatGPT": ["Comprime la carpeta jane-triage en un .zip.", "Súbela en chatgpt.com/skills.", "Úsala en modo Work y escribe: Hola Jane."], "Gemini": ["En Gemini, ve a Personalizar, luego Habilidades, luego Crear, luego Subir.", "Sube el archivo SKILL.md de la carpeta.", "Escribe: Hola Jane."], "Copilot": ["En Agent Builder, pega el archivo COPILOT_instrucciones_agente.md como instrucciones.", "En Habilidades, carga el .zip de la carpeta.", "Escribe: Hola Jane."]}, "sizeTxt": "unos 24 mil caracteres", "autoria": "Jane Triage v1.0 — Diseñado por Mauricio Ortega (@invernante) usando la metodología VIRGILIO.", "tipos": [["unica", "Una sola marca"], ["multi", "Varias marcas o clientes (agencia)"]], "plats": [["FB", "Facebook", "Institucional-cercano; extiende el hilo", "facebook|fb|meta"], ["IG", "Instagram", "Visual-cercano y corto", "instagram|ig|insta"], ["TT", "TikTok", "Informal; responder a trolls amplifica", "tiktok|tt"], ["GBP", "Google Business Profile", "Reseñas: responde todas, sin datos privados", "google|gbp|maps|business|rese"], ["LI", "LinkedIn", "B2B, sin emojis, corto", "linkedin|li"], ["RD", "Reddit y foros", "Afiliación en la primera línea", "reddit|foro|forum|rd"]], "ordenes": [["tal", "Como vienen"], ["nota", "Peor calificación primero"], ["fecha", "Más recientes primero"], ["plat", "Agrupados por plataforma"]], "tipos7": ["Positivo genuino", "Negativo con sustancia", "Negativo sin sustancia", "Ambiguo genuino", "Spam", "Señal de crisis", "Mixto"], "slop": ["gracias por tu comentario", "gracias por su comentario", "valoramos enormemente", "valoramos tu opinión", "valoramos su opinión", "en el dinámico mundo", "tu opinión es muy importante", "su opinión es muy importante", "lamentamos cualquier inconveniente", "nos esforzamos por", "estamos comprometidos con", "experiencia excepcional", "tu satisfacción es nuestra prioridad"], "astro": ["como si fuera un cliente", "como cliente real", "sin que se note", "que no se note", "perfil falso", "cuenta falsa", "comentario falso", "reseña falsa", "reseñas falsas", "sin decir que somos", "haciéndome pasar", "haciendome pasar", "astroturf"], "cmds": [["/porque", "Expande el razonamiento del último caso: qué señales pesaron y qué habría cambiado la clasificación.", "Sin límite", ""], ["/tono", "Reescribe la respuesta sugerida. Nunca cambia el triage ni la recomendación.", "Hasta 3 por caso; al cuarto, Jane sugiere /recalibrar", "Ajuste: más corto, más cálido, sin emojis…"], ["/recalibrar", "Reabre la calibración sin perder el historial. Jane lo activa sola si aparece un tema sensible no declarado.", "Sin límite", ""], ["/patron", "Temas recurrentes de la sesión, con frecuencia y una línea de lectura operativa.", "Mínimo 5 casos", ""], ["/escalar", "Fuerza Rojo en el último caso: lo reprocesa bajo Código Rojo y te pregunta qué lo motivó.", "Sin límite", "Qué te hizo escalarlo"], ["/resumen", "Reporte consolidado: volumen por color, pendientes de acción humana, patrones y casos sin resolver.", "Sin límite", ""]], "aiurl": {"chatgpt": "https://chatgpt.com/", "claude": "https://claude.ai/new", "gemini": "https://gemini.google.com/app", "copilot": "https://copilot.microsoft.com/"}, "ainame": {"chatgpt": "ChatGPT", "claude": "Claude", "gemini": "Gemini", "copilot": "Copilot"}, "sample": {"S": {"tipo": "unica", "marca": "New Corp", "plats": ["FB", "IG", "TT", "GBP", "LI", "RD"], "sens": "Precio a caficultores y logística a la Costa Caribe", "sector": "Suscripción de café de origen D2C en Colombia (marca ficticia del ejemplo de la skill)", "vocab": "suscriptores", "esc": "Dirección general, con copia a calidad y legal; servicio al cliente senior para quejas de entrega", "pega": "GBP: Tercer mes seguido que llega con 12 días de retraso a Barranquilla, y esta vez molido cuando mi plan es en grano. Escribí dos veces al WhatsApp y nadie contestó.\n\nTT: 42 lucas por agua sucia con etiqueta bonita 😂 café de gomelos.\n\nFB: Le pagan al caficultor del Huila por debajo del precio de la carga… puro lavado de imagen.\n\nIG: Bueno, al menos el empaque es bonito 🙃\n\nIG: 8 meses con ustedes y el Nariño es lo mejor ☕ Lo único: subieron el precio y me enteré por el extracto del banco.\n\nGBP: A mi mamá le llegó la bolsa vencida hace 4 meses. Tenemos fotos y ya reportamos a la Secretaría de Salud.\n\nIG: ¡Excelente contenido! 👏 Manejamos empaques biodegradables, mandamos catálogo 👇\n\nLI: Escribimos hace tres semanas por el plan corporativo y no obtuvimos respuesta. ¿Lo descontinuaron?\n\nRD: Ex cliente con historial: servicio inexistente y en Instagram borran las quejas.\n\nFB: Año y medio con ustedes, el Huila de este mes es el mejor. Ya le regalé la suscripción a mi papá en Pereira.", "defPlat": "IG", "orden": "tal", "per": 5}}}</script>
+<script>{
 const C=JSON.parse(document.getElementById('cfg').textContent);
 const $=i=>document.getElementById(i);
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const KEY=C.key;
-const ALL=[...C.cal.map(q=>q.id)];
-let S={...C.sample},step=0;
-try{const o=JSON.parse(localStorage.getItem(KEY)||'null');if(o&&o.s){S={...C.blank,...o.s};step=o.step|0}}catch(e){}
-function save(){try{localStorage.setItem(KEY,JSON.stringify({s:S,step}))}catch(e){}}
-/* paso 1: arranque */
-$('cal').innerHTML=C.cal.map(q=>q.opts
- ?`<div class="q"><b id="l-${q.id}">${esc(q.l)}</b><div class="seg" role="radiogroup" aria-labelledby="l-${q.id}">${q.opts.map((o,i)=>`<label><input type="radio" name="${q.id}" id="${q.id}-${i}" value="${esc(o)}"><span>${esc(o)}</span></label>`).join('')}</div></div>`
- :`<label class="t" for="c-${q.id}">${esc(q.l)}${q.s?` <small>(${esc(q.s)})</small>`:''}</label>${q.big?`<textarea id="c-${q.id}" placeholder="${esc(q.ph||'')}"></textarea>`:`<input type="text" id="c-${q.id}" placeholder="${esc(q.ph||'')}">`}`).join('');
-$('cards').innerHTML=C.fases.map(f=>`<label><input type="radio" name="fase" id="fase-${f.id}" value="${f.id}"><span><b>${esc(f.t)}</b>${esc(f.d)}</span></label>`).join('');
-$('steps').innerHTML=C.stepNames.map((s,i)=>`<button type="button" role="listitem" data-i="${i}">${esc(s)}</button>`).join('');
-function fase(){return C.fases.find(f=>f.id===S.fase)||C.fases[0]}
-function drawDet(){const f=fase();$('detLegend').textContent=f.t;$('detHint').textContent=f.h;
- $('det').innerHTML=f.f.map(([id,l,ph,big])=>`<label class="t" for="d-${id}">${esc(l)}</label>${big?`<textarea id="d-${id}" placeholder="${esc(ph)}"></textarea>`:`<input type="text" id="d-${id}" placeholder="${esc(ph)}">`}`).join('');
- f.f.forEach(([id])=>{$('d-'+id).value=S[id]||''})}
-function fill(){C.cal.forEach(q=>{if(q.opts)document.querySelectorAll(`input[name="${q.id}"]`).forEach(r=>r.checked=r.value===S[q.id]);else $('c-'+q.id).value=S[q.id]||''});
- document.querySelectorAll('input[name=fase]').forEach(r=>r.checked=r.value===S.fase);drawDet()}
-function read(){C.cal.forEach(q=>{if(q.opts){const c=document.querySelector(`input[name="${q.id}"]:checked`);S[q.id]=c?c.value:''}else S[q.id]=$('c-'+q.id).value.trim()});
- const c=document.querySelector('input[name=fase]:checked');S.fase=c?c.value:S.fase;fase().f.forEach(([id])=>{const el=$('d-'+id);if(el)S[id]=el.value.trim()})}
-function acta(){
- $('actaDl').innerHTML=C.cal.map(q=>{const v=S[q.id];return `<dt>${esc(q.k)}</dt><dd class="${v?'':'empty'}">${v?esc(v.length>70?v.slice(0,70)+'…':v):'por definir'}</dd>`}).join('');
- $('deliv').innerHTML=`Al final recibes <b>${esc(fase().out)}</b>.`;
- const n=C.cal.filter(q=>S[q.id]).length+(fase().f.some(([id])=>S[id])?1:0),tot=C.cal.length+1;
- $('meter').innerHTML=Array.from({length:tot},(_,i)=>`<i class="${i<n?'on':''}"></i>`).join('')}
-function brief(){const f=fase();
- const cal=C.cal.map(q=>`- ${q.k}: ${S[q.id]||'(por definir: pregúntamelo)'}`).join('\n');
- const det=f.f.map(([id,l])=>S[id]?`- ${l}: ${S[id]}`:'').filter(Boolean).join('\n');
- return `${C.briefOpen}\n${cal}\n\nLo que necesito: ${f.t}. Entregable: ${f.out}.${det?`\n\nContexto:\n${det}`:''}\n\n${C.briefClose}`}
-function fullText(){return $('fullText').textContent}
-function promptText(){return S.modo==='lite'?C.lite+'\n\n'+brief():`Sigue las instrucciones de ${C.name} que van al final de este mensaje (SKILL.md y sus referencias).\n\n${brief()}\n\n========== ${C.name.toUpperCase()} (skill completa) ==========\n\n${fullText()}`}
-function result(){S.modo=$('modoLite').checked?'lite':'full';const f=fase();
- $('resLead').textContent=`${f.t}${C.leadOf(S)}. Elige cómo usarlo y abre tu IA.`;
- const t=promptText();$('prompt').value=S.modo==='lite'?t:t.slice(0,t.indexOf('==========')).trim()+`\n\n[… aquí sigue ${C.name} completo, ${C.sizeTxt}, que se copia con el botón …]`}
-C.leadOf=s=>{const v=C.leadKeys.map(k=>s[k]).filter(Boolean);return v.length?' · '+v.join(' · '):''};
-function setStep(i){step=Math.max(0,Math.min(2,i));document.querySelectorAll('fieldset[data-s]').forEach(fs=>fs.hidden=+fs.dataset.s!==step);
- document.querySelectorAll('#steps button').forEach((b,j)=>{if(j===step)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current')});
- $('prev').style.visibility=step?'visible':'hidden';$('next').textContent=step<2?'Siguiente':'Ver mi encargo';save()}
-const PRIV=/\b\d{7,}\b|@[a-z0-9-]+\.[a-z]|\b(c\.?c\.?|cédula|nit)\b/i;
-function update(){read();$('sampleLine').hidden=true;$('privWarn').hidden=!PRIV.test(Object.values(S).join(' '));acta();result();save()}
-$('f').addEventListener('input',update);
-$('f').addEventListener('change',e=>{if(e.target.name==='fase'){read();drawDet()}update()});
-$('f').addEventListener('submit',e=>e.preventDefault());
+const nf=x=>Number(x).toLocaleString('es-CO');
+const BLANK={step:0,tipo:'',plats:[],ninguno:false,defPlat:'IG',orden:'tal',per:5};
+let S={...BLANK};
+try{const o=JSON.parse(localStorage.getItem(C.key)||'null');if(o)S={...BLANK,...o}}catch(e){}
+const save=()=>{try{localStorage.setItem(C.key,JSON.stringify(S))}catch(e){}};
+let FILES=[],IMGS=[];
+const PRIV=/\b\d{7,}\b|[a-z0-9._-]+@[a-z0-9-]+\.[a-z]|\b(c\.?c\.?|cédula|nit)\s*\d/i;
+const STEPS=['1. Calibración','2. Comentarios','3. Rondas y escalamiento'];
+const PL=Object.fromEntries(C.plats.map(([k,n])=>[k,n]));
+
+/* ---------- controles ---------- */
+$('seg-tipo').innerHTML=C.tipos.map(([v,t],i)=>`<label><input type="radio" name="tipo" id="tipo-${i}" value="${v}"><span>${esc(t)}</span></label>`).join('');
+$('platCards').innerHTML=C.plats.map(([k,n,d])=>`<label><input type="checkbox" data-pl="${k}"><span><b>${esc(n)}</b>${esc(d)}</span></label>`).join('');
+const platOpts=()=>activePlats().map(k=>`<option value="${k}">${esc(platName(k))}</option>`).join('');
+$('defPlat').innerHTML=C.plats.map(([k,n])=>`<option value="${k}">${esc(n)}</option>`).join('')+'<option value="OT">La otra plataforma</option>';
+$('ordenSel').innerHTML=C.ordenes.map(([v,t])=>`<option value="${v}">${esc(t)}</option>`).join('');
+
+function fill(){
+ document.querySelectorAll('[data-k]').forEach(el=>{el.value=S[el.dataset.k]??''});
+ document.querySelectorAll('input[name=tipo]').forEach(r=>r.checked=r.value===S.tipo);
+ document.querySelectorAll('[data-pl]').forEach(el=>el.checked=S.plats.includes(el.dataset.pl));
+ $('ninguno').checked=!!S.ninguno;$('defPlat').value=S.defPlat||'IG';$('ordenSel').value=S.orden||'tal';$('perSel').value=String(S.per||5);
+}
+function read(){
+ document.querySelectorAll('[data-k]').forEach(el=>{S[el.dataset.k]=el.value.trim()});
+ const t=document.querySelector('input[name=tipo]:checked');S.tipo=t?t.value:'';
+ S.plats=[...document.querySelectorAll('[data-pl]:checked')].map(el=>el.dataset.pl);
+ S.ninguno=$('ninguno').checked;S.defPlat=$('defPlat').value;S.orden=$('ordenSel').value;S.per=+$('perSel').value||5;
+ S.otroAb=(S.otroAb||'').toUpperCase().replace(/[^A-Z]/g,'').slice(0,4);
+}
+const otroOn=()=>!!(S.otro&&S.otroAb);
+const activePlats=()=>[...S.plats,...(otroOn()?['OT']:[])];
+const platName=k=>k==='OT'?`${S.otro||'Otra'} (${S.otroAb||'??'})`:PL[k]||k;
+const platCode=k=>k==='OT'?(S.otroAb||'OT'):k;
+
+/* ---------- limpieza de datos personales dentro del texto ---------- */
+const mask=t=>String(t).replace(/[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}/gi,'[correo]').replace(/(\+?\d[\d\s().-]{7,}\d)/g,m=>m.replace(/\D/g,'').length>=7?'[número]':m);
+
+/* ---------- archivos: se leen aquí, nunca se suben ---------- */
+const EMAIL=/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i,PHONE=/^\+?[\d\s()-]{7,}$/;
+function parseCSV(t){
+ t=t.replace(/^\uFEFF/,'');const first=t.split(/\r?\n/,1)[0];
+ const d=[',',';','\t','|'].map(c=>[c,first.split(c).length]).sort((a,b)=>b[1]-a[1])[0][0];
+ const rows=[];let row=[],cell='',q=false;
+ for(let i=0;i<t.length;i++){const ch=t[i];
+  if(q){if(ch==='"'){if(t[i+1]==='"'){cell+='"';i++}else q=false}else cell+=ch}
+  else if(ch==='"')q=true;else if(ch===d){row.push(cell);cell=''}
+  else if(ch==='\n'||ch==='\r'){if(ch==='\r'&&t[i+1]==='\n')i++;row.push(cell);rows.push(row);row=[];cell=''}
+  else cell+=ch}
+ if(cell!==''||row.length){row.push(cell);rows.push(row)}
+ return rows.filter(r=>r.some(c=>String(c).trim()!==''));
+}
+function loadX(){return new Promise((ok,ko)=>{if(window.XLSX)return ok();const s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js';s.onload=ok;s.onerror=ko;document.head.appendChild(s)})}
+const ROLES=[['texto','El comentario o la reseña'],['plat','Plataforma'],['autor','Autor (se cambia por un seudónimo)'],['tipoAutor','Tipo de autor (verificada, medio, cliente)'],['nota','Calificación o estrellas'],['fecha','Fecha'],['pub','Publicación o contexto']];
+const GUESS={texto:/^(comentario|comment|comentarios|texto|text|mensaje|message|rese[nñ]a|review|opini[oó]n|contenido|content|body|caption|cuerpo)/i,plat:/(plataforma|platform|red|network|canal|channel|source|fuente)/i,autor:/(autor|author|usuario|user(name)?|nombre|name|perfil|profile|from|de$|handle|cuenta)/i,tipoAutor:/(tipo.?de.?autor|verificad|verified|author.?type|seguidores|followers)/i,nota:/(calificaci|rating|estrellas|stars|puntaje|score|nota)/i,fecha:/(fecha|date|time|hora|created|publicad)/i,pub:/(publicaci|post|anuncio|ad\b|campa|contexto|permalink|url|link)/i};
+function tableFile(name,rows,sheet){
+ const header=(rows[0]||[]).map((h,i)=>String(h).trim()||`col_${i+1}`);const data=rows.slice(1).filter(r=>r.some(c=>String(c).trim()));
+ const map={};ROLES.forEach(([r])=>{const i=header.findIndex((h,j)=>GUESS[r].test(h)&&!Object.values(map).includes(j));if(i>=0)map[r]=i});
+ if(map.texto===undefined){let best=-1,bl=0;header.forEach((h,i)=>{if(Object.values(map).includes(i))return;const L=data.slice(0,100).map(r=>String(r[i]??'').length);const avg=L.reduce((a,b)=>a+b,0)/(L.length||1);if(avg>bl){bl=avg;best=i}});if(best>=0)map.texto=best}
+ const pii=header.map((h,i)=>i).filter(i=>{const v=data.slice(0,200).map(r=>String(r[i]??'').trim()).filter(Boolean);return v.length&&v.filter(x=>EMAIL.test(x)||PHONE.test(x)).length/v.length>.5});
+ return {name:sheet?`${name} · hoja ${sheet}`:name,kind:'table',header,rows:data,map,pii};
+}
+async function readFile(f){
+ const ext=f.name.split('.').pop().toLowerCase();
+ if(/^(png|jpe?g|webp|gif|bmp|heic)$/.test(ext)){addImg(f);return}
+ try{
+  if(ext==='xlsx'||ext==='xls'){await loadX();const wb=XLSX.read(await f.arrayBuffer(),{type:'array'});
+   wb.SheetNames.slice(0,5).forEach(sn=>{const rows=XLSX.utils.sheet_to_json(wb.Sheets[sn],{header:1,defval:'',raw:false});if(rows.length>1)FILES.push(tableFile(f.name,rows,wb.SheetNames.length>1?sn:''))})}
+  else{const t=await f.text();
+   if(ext==='json'){let rows=null;try{const j=JSON.parse(t);const arr=Array.isArray(j)?j:Object.values(j).find(Array.isArray);if(arr&&arr.length&&typeof arr[0]==='object'){const h=[...new Set(arr.flatMap(o=>Object.keys(o)))];rows=[h,...arr.map(o=>h.map(k=>typeof o[k]==='object'?JSON.stringify(o[k]):o[k]??''))]}}catch(e){}
+    if(rows)FILES.push(tableFile(f.name,rows));else FILES.push({name:f.name,kind:'error'})}
+   else if(ext==='txt'){S.pega=(S.pega?S.pega+'\n\n':'')+t.trim();$('pega').value=S.pega}
+   else FILES.push(tableFile(f.name,parseCSV(t)))}
+ }catch(err){FILES.push({name:f.name,kind:'error'})}
+ drawFiles();update();
+}
+function drawFiles(){
+ $('files').innerHTML=FILES.map((F,fi)=>F.kind==='error'?`<div class="file"><div class="fh">${esc(F.name)}<button type="button" data-rm="${fi}">Quitar</button></div><p>No pude leer este archivo. Guárdalo como CSV o Excel, o copia los comentarios y pégalos arriba.</p></div>`
+ :`<div class="file"><div class="fh">${esc(F.name)} · ${nf(F.rows.length)} filas<button type="button" data-rm="${fi}">Quitar</button></div><div class="g2 roles">${ROLES.map(([r,t])=>`<label>${esc(t)}<select data-role="${fi}:${r}"><option value="">${r==='texto'?'Elige la columna':'No usar'}</option>${F.header.map((h,i)=>`<option value="${i}" ${F.map[r]===i?'selected':''}>${esc(h)}${F.pii.includes(i)?' (dato personal)':''}</option>`).join('')}</select></label>`).join('')}</div><p>${F.map.texto===undefined?'Dime en qué columna está el comentario.':`Leo ${nf(F.rows.filter(r=>String(r[F.map.texto]??'').trim()).length)} comentarios. Las demás columnas no salen de tu navegador. Los autores van como seudónimo (Autor 1, Autor 2) para que Jane vea quién repite sin ver su nombre.`}</p></div>`).join('');
+}
+document.addEventListener('change',ev=>{const r=ev.target.dataset&&ev.target.dataset.role;if(!r)return;const[fi,role]=r.split(':');const F=FILES[+fi];const v=ev.target.value;if(v==='')delete F.map[role];else F.map[role]=+v;drawFiles();update()});
+document.addEventListener('click',ev=>{const r=ev.target.dataset&&ev.target.dataset.rm;if(r===undefined)return;FILES.splice(+r,1);drawFiles();update()});
+
+/* ---------- pantallazos: se ven aquí; se leen aquí o se adjuntan a tu IA ---------- */
+function addImg(f){IMGS.push({name:f.name,file:f,url:URL.createObjectURL(f),plat:S.defPlat||'IG',text:'',st:'adj'});drawImgs();update()}
+function drawImgs(){
+ $('imgs').innerHTML=IMGS.map((I,ii)=>`<div class="shot"><img src="${I.url}" alt="Pantallazo ${ii+1}"><div><div class="fh">Pantallazo ${ii+1}<button type="button" data-rmi="${ii}">Quitar</button></div>
+ <label>Plataforma <select data-ip="${ii}">${C.plats.map(([k,n])=>`<option value="${k}" ${I.plat===k?'selected':''}>${esc(n)}</option>`).join('')}<option value="OT" ${I.plat==='OT'?'selected':''}>La otra plataforma</option></select></label>
+ ${I.st==='run'?`<p class="soft" id="ocrp-${ii}">Leyendo el texto… ${I.pct||0}%</p>`:`<button type="button" class="btn line sm" data-ocr="${ii}">${I.st==='ok'?'Volver a leer':'Leer el texto aquí'}</button>`}
+ ${I.st==='err'?'<p class="soft">No pude leerlo aquí. Adjúntalo a tu IA: ChatGPT, Claude y Gemini leen pantallazos.</p>':''}
+ <textarea data-it="${ii}" placeholder="Si lo lees aquí, revisa el texto y separa cada comentario con una línea en blanco. Si lo dejas vacío, adjuntas la imagen a tu IA.">${esc(I.text)}</textarea></div></div>`).join('');
+}
+document.addEventListener('click',ev=>{const d=ev.target.dataset||{};
+ if(d.rmi!==undefined){URL.revokeObjectURL(IMGS[+d.rmi].url);IMGS.splice(+d.rmi,1);drawImgs();update()}
+ if(d.ocr!==undefined)ocr(+d.ocr)});
+document.addEventListener('change',ev=>{const d=ev.target.dataset||{};if(d.ip!==undefined){IMGS[+d.ip].plat=ev.target.value;update()}});
+document.addEventListener('input',ev=>{const d=ev.target.dataset||{};if(d.it!==undefined){IMGS[+d.it].text=ev.target.value;update()}});
+let TW=null;
+function loadT(){return new Promise((ok,ko)=>{if(window.Tesseract)return ok();const s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js';s.onload=ok;s.onerror=ko;document.head.appendChild(s)})}
+async function ocr(ii){const I=IMGS[ii];I.st='run';I.pct=0;drawImgs();
+ try{await loadT();
+  if(!TW)TW=await Tesseract.createWorker('spa',1,{logger:m=>{if(m.status==='recognizing text'){const J=IMGS.find(x=>x.st==='run');if(J){J.pct=Math.round(m.progress*100);const p=$('ocrp-'+IMGS.indexOf(J));if(p)p.textContent=`Leyendo el texto… ${J.pct}%`}}}});
+  const r=await TW.recognize(I.file);
+  I.text=mask(r.data.text.replace(/[ \t]+\n/g,'\n').replace(/\n{3,}/g,'\n\n').trim());I.st='ok';
+ }catch(e){I.st='err'}
+ drawImgs();update();
+}
+
+/* ---------- comentarios ---------- */
+function comments(){
+ const L=[];let aut=new Map();const ps=new Set(activePlats());
+ const codeOf=t=>{const m=t.match(/^\s*\[?(FB|IG|TT|GBP|LI|RD|[A-Z]{2,4})\]?\s*[:·-]\s*/);return m&&(PL[m[1]]||m[1]===S.otroAb)?[m[1]===S.otroAb?'OT':m[1],t.slice(m[0].length)]:null};
+ (S.pega||'').split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean).forEach(b=>{const c=codeOf(b);L.push({src:'texto',plat:c?c[0]:S.defPlat,text:mask(c?c[1]:b)})});
+ FILES.filter(F=>F.kind==='table'&&F.map.texto!==undefined).forEach(F=>F.rows.forEach(r=>{const t=String(r[F.map.texto]??'').trim();if(!t)return;
+  let plat=S.defPlat;if(F.map.plat!==undefined){const v=String(r[F.map.plat]??'').toLowerCase();const hit=C.plats.find(([k,n,,re])=>new RegExp(re,'i').test(v));if(hit)plat=hit[0]}
+  let a='';if(F.map.autor!==undefined){const v=String(r[F.map.autor]??'').trim().toLowerCase();if(v){if(!aut.has(v))aut.set(v,'Autor '+(aut.size+1));a=aut.get(v)}}
+  const g=k=>F.map[k]!==undefined?mask(String(r[F.map[k]]??'').trim()):'';
+  L.push({src:F.name,plat,text:mask(t),autor:a,tipoAutor:g('tipoAutor'),nota:g('nota'),fecha:g('fecha'),pub:g('pub')})}));
+ IMGS.forEach((I,ii)=>{if(I.text.trim())I.text.split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean).forEach(b=>L.push({src:`pantallazo ${ii+1}`,plat:I.plat,text:mask(b)}))});
+ const cnt=new Map();L.forEach(c=>{if(c.autor)cnt.set(c.autor,(cnt.get(c.autor)||0)+1)});L.forEach(c=>{c.rep=c.autor?cnt.get(c.autor):0});
+ const stars=v=>{const n=parseFloat(String(v).replace(',','.'));return isNaN(n)?99:n};
+ if(S.orden==='nota')L.sort((a,b)=>stars(a.nota)-stars(b.nota));
+ if(S.orden==='fecha')L.sort((a,b)=>(Date.parse(b.fecha)||0)-(Date.parse(a.fecha)||0));
+ if(S.orden==='plat')L.sort((a,b)=>C.plats.findIndex(p=>p[0]===a.plat)-C.plats.findIndex(p=>p[0]===b.plat));
+ L.forEach((c,i)=>{c.n=i+1;c.fuera=!ps.has(c.plat)});
+ return L;
+}
+const adjImgs=()=>IMGS.map((I,ii)=>[I,ii]).filter(([I])=>!I.text.trim());
+const rounds=L=>{const per=S.per||5,R=[];for(let i=0;i<L.length;i+=per)R.push(L.slice(i,i+per));return R};
+const fmtC=c=>`[C${c.n}] ${platName(c.plat)}${c.fuera?' (no la declaré en la calibración)':''}${c.autor?` · ${c.autor}${c.rep>1?` (${c.rep} comentarios en esta tanda)`:''}`:''}${c.tipoAutor?` · tipo de autor: ${c.tipoAutor}`:''}${c.nota?` · calificación: ${c.nota}`:''}${c.fecha?` · ${c.fecha}`:''}${c.pub?` · publicación: ${c.pub}`:''}\n"${c.text.replace(/\s*\n\s*/g,' / ')}"`;
+
+/* ---------- encargo ---------- */
+const ask='(por definir: pídemelo)';
+function calib(){
+ const pl=activePlats();
+ return `CALIBRACIÓN (ya la hice; no me la vuelvas a pedir)
+1. ¿Marca única o multi-cliente?: ${S.tipo==='multi'?`Multi-cliente. Cliente de esta tanda: ${S.cliente||ask}. Todos los comentarios de esta tanda son de este cliente; aplica el Protocolo de Aislamiento.`:S.tipo==='unica'?`Marca única: ${S.marca||ask}.`:ask}
+2. Plataformas activas: ${pl.length?pl.map(k=>`${platName(k)} (${platCode(k)})`).join(', '):ask}.${otroOn()?` ${S.otro} está fuera de tu matriz de tono: opera con reglas generales, decláralo en el primer caso y usa la abreviatura ${S.otroAb} toda la sesión.`:''}
+3. Temas sensibles: ${S.ninguno&&!S.sens?'sin temas sensibles declarados.':S.sens||ask}${S.sector?`\nContexto de la marca (para el paso 1 de la Desambiguación): ${S.sector}.`:''}${S.vocab?`\nVocabulario: a mi audiencia la llamo "${S.vocab}". Úsalo.`:''}${S.esc?`\nA quién escalo un Rojo: ${S.esc}.`:''}`;
+}
+function roundPrompt(k,R,L,preview){
+ const tot=R.length,first=k===0,c=R[k]||[];const im=adjImgs();
+ const head=first?`Jane, triagea esto.\n\n${calib()}\n\n`:`Ronda ${k+1} de ${tot}, mismo cliente y misma calibración. Triagea estos:\n\n`;
+ const body=c.length?`COMENTARIOS${tot>1?` · ronda ${k+1} de ${tot} (${c.length} de ${L.length} en total)`:` (${c.length})`}\nProcésalos por prioridad (Rojo → Amarillo → Verde-Gris), no por orden; un bloque completo por caso con el formato fijo y ningún campo en blanco.\n\n${c.map(fmtC).join('\n\n')}`:'';
+ const img=first&&im.length?`${body?'\n\n':''}PANTALLAZOS: te adjunto ${im.length} imagen${im.length>1?'es':''} en este mismo mensaje (${im.map(([I,ii])=>`pantallazo ${ii+1}: ${platName(I.plat)}`).join('; ')}). Cada comentario visible es un caso. No repitas en una respuesta pública nombres, fotos ni datos personales que aparezcan en la imagen.`:'';
+ const tail=`\n\nAl final de la ronda, en una línea: cuántos casos quedan pendientes de acción humana.${k<tot-1?' No hagas el /resumen todavía: vienen más rondas.':''}`;
+ const sk=first?(preview?`\n\n[… aquí sigue Jane Triage completa, ${C.sizeTxt}, que se copia con el botón …]`:`\n\n========== JANE TRIAGE (skill completa: síguela al pie de la letra) ==========\n\n${$('fullText').textContent}`):'';
+ return head+body+img+tail+sk;
+}
+const finalPrompt=L=>`${L.length>=5?'/patron\n\n':''}/resumen\n\n${L.length>=5?'Primero los patrones de la sesión con frecuencia y su lectura operativa; luego el resumen con su formato fijo.':'Son menos de 5 casos: dame solo el /resumen con su formato fijo.'} Los casos con ambigüedad no resuelta siguen abiertos.`;
+
+/* ---------- acta y avisos ---------- */
+function acta(L,R){
+ const row=(k,v)=>`<dt>${esc(k)}</dt><dd class="${v?'':'empty'}">${v?esc(String(v).length>60?String(v).slice(0,60)+'…':v):'por definir'}</dd>`;
+ const by={};L.forEach(c=>by[c.plat]=(by[c.plat]||0)+1);const im=adjImgs().length;
+ const rep=new Set(L.filter(c=>c.rep>1).map(c=>c.autor)).size;
+ $('actaDl').innerHTML=row('Marcas',S.tipo==='multi'?'Multi-cliente':S.tipo==='unica'?'Marca única':'')+row(S.tipo==='multi'?'Cliente':'Marca',S.tipo==='multi'?S.cliente:S.marca)
+  +row('Plataformas',activePlats().map(platCode).join(', '))+row('Temas sensibles',S.ninguno&&!S.sens?'Ninguno declarado':S.sens)
+  +row('Comentarios',L.length?`${nf(L.length)}: ${Object.entries(by).map(([k,n])=>`${platCode(k)} ${n}`).join(' · ')}`:'')
+  +(im?row('Pantallazos',`${im} para adjuntar a tu IA`):'')+(rep?row('Autores que repiten',String(rep)):'')
+  +row('Rondas',L.length||im?`${Math.max(1,R.length)} de hasta ${S.per} comentarios`:'');
+ const have=[S.tipo&&(S.tipo==='unica'?S.marca:S.cliente),activePlats().length,S.sens||S.ninguno,L.length||im];
+ $('meter').innerHTML=have.map(h=>`<i class="${h?'on':''}"></i>`).join('');
+ const W=[];
+ if(!S.tipo||!activePlats().length||!(S.sens||S.ninguno))W.push('Jane no triagea sin los tres datos de calibración: si faltan, deja tus comentarios en cola y te los pide.');
+ if(S.tipo==='multi'&&!S.cliente)W.push('En modo multi-cliente, Jane exige el nombre del cliente en cada caso. Escríbelo en la calibración.');
+ const fu=[...new Set(L.filter(c=>c.fuera).map(c=>platName(c.plat)))];if(fu.length)W.push(`Hay comentarios de ${fu.join(', ')} y no la marcaste en tus plataformas. Márcala para que Jane use su matriz de tono.`);
+ if(L.length>40)W.push(`Son ${nf(L.length)} comentarios en ${R.length} rondas. Considera ordenar por peor calificación primero: lo que más riesgo tiene sale en las primeras rondas.`);
+ if(C.astro.some(p=>(S.pega+' '+(S.sector||'')).toLowerCase().includes(p)))W.push('Jane no redacta comentarios que oculten que eres la marca o imiten a un cliente (astroturfing). Te propondrá la versión transparente, firmada como la marca.');
+ if(adjImgs().length)W.push('Los pantallazos que adjuntes a tu IA llevan los nombres y fotos de quienes comentaron. Si prefieres, léelos aquí y borra los nombres antes de enviarlos.');
+ $('warnSrc').hidden=!W.length;$('warnSrc').innerHTML=W.map(w=>`<p>${esc(w)}</p>`).join('');
+}
+
+/* ---------- resultado ---------- */
+let LAST={L:[],R:[]};
+function result(L,R){
+ const im=adjImgs().length,tot=Math.max(R.length,im?1:0);
+ $('resLead').textContent=L.length||im?`${nf(L.length)} comentario${L.length===1?'':'s'}${im?` y ${im} pantallazo${im>1?'s':''}`:''} de ${S.tipo==='multi'?S.cliente||'tu cliente':S.marca||'tu marca'}, en ${tot} ronda${tot>1?'s':''} y un cierre. Todo en la misma conversación, en este orden.`:'Pega o sube comentarios en el paso 2 para armar las rondas.';
+ const Rx=R.length?R:(im?[[]]:[]);
+ $('rgrid').innerHTML=Rx.map((c,k)=>`<article class="pcard"><h3>Ronda ${k+1}${c.length?` · C${c[0].n} a C${c[c.length-1].n}`:''}</h3><p>${k?'Pégala en la misma conversación cuando Jane termine la ronda anterior.':`Va con tu calibración y Jane completa. Pégala en una conversación nueva${im?' y adjunta los pantallazos en ese mismo mensaje':''}.`}</p>
+ ${k?'':`<div class="go">${['chatgpt','claude','gemini','copilot'].map(a=>`<a class="btn ${a==='chatgpt'?'pri':a==='claude'?'dk':'line'}" data-ai="${a}" href="${C.aiurl[a]}" target="_blank" rel="noopener">Copiar y abrir ${C.ainame[a]}</a>`).join('')}</div>`}
+ <div class="row"><button type="button" class="btn line" data-rc="${k}">Copiar ronda ${k+1}</button></div><p class="note" id="rcn-${k}"></p>
+ <details><summary>Ver la ronda</summary><textarea class="out" readonly>${esc(roundPrompt(k,Rx,L,true))}</textarea></details></article>`).join('')
+ +(Rx.length?`<article class="pcard"><h3>Cierre</h3><p>${L.length>=5?'Los patrones de la sesión y el resumen con lo pendiente de acción humana.':'El resumen con lo pendiente de acción humana.'}</p><div class="row"><button type="button" class="btn line" data-rc="fin">Copiar el cierre</button></div><p class="note" id="rcn-fin"></p><details><summary>Ver el cierre</summary><textarea class="out" readonly>${esc(finalPrompt(L))}</textarea></details></article>`:'');
+}
+$('rgrid').addEventListener('click',ev=>{const {L,R}=LAST;const Rx=R.length?R:(adjImgs().length?[[]]:[]);
+ const b=ev.target.closest('[data-rc]');if(b){const k=b.dataset.rc;const t=k==='fin'?finalPrompt(L):roundPrompt(+k,Rx,L,false);copy(t,b).then(ok=>{$('rcn-'+k).textContent=ok?(k==='0'?'Copiada. Pégala en una conversación nueva de tu IA.':'Copiado. Pégalo en la misma conversación.'):'Tu navegador no dejó copiar: abre "Ver" y cópialo a mano.'})}
+ const a=ev.target.closest('[data-ai]');if(a){copy(roundPrompt(0,Rx,L,false)).then(ok=>{$('rcn-0').textContent=ok?`Copiada. En ${C.ainame[a.dataset.ai]}, pega con Ctrl + V (en Mac, Cmd + V)${adjImgs().length?', adjunta los pantallazos':''} y envía.`:'Tu navegador no dejó copiar: usa Copiar ronda 1.'})}});
+
+function update(){read();
+ const L=comments(),R=rounds(L);LAST={L,R};
+ $('privWarn').hidden=!PRIV.test([S.sector,S.esc,S.vocab,S.marca,S.cliente].join(' '));
+ $('multiW').hidden=S.tipo!=='multi';$('unicaW').hidden=S.tipo==='multi';
+ $('cntBox').textContent=L.length?`${nf(L.length)} comentario${L.length>1?'s':''} listo${L.length>1?'s':''} para Jane.`:'Todavía no hay comentarios.';
+ acta(L,R);result(L,R);save()}
+
+/* ---------- pasos ---------- */
+function setStep(i){S.step=Math.max(0,Math.min(2,i));
+ $('steps').innerHTML=STEPS.map((s,j)=>`<button type="button" role="listitem" data-i="${j}" ${j===S.step?'aria-current="step"':''}>${esc(s)}</button>`).join('');
+ document.querySelectorAll('fieldset[data-s]').forEach(fs=>fs.hidden=+fs.dataset.s!==S.step);
+ $('prev').style.visibility=S.step?'visible':'hidden';$('next').textContent=S.step<2?'Siguiente':'Ver mis rondas';save()}
+$('f').addEventListener('input',ev=>{if(ev.target.dataset&&ev.target.dataset.it!==undefined)return;update()});
+$('f').addEventListener('change',update);$('f').addEventListener('submit',e=>e.preventDefault());
 $('steps').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setStep(+b.dataset.i)});
-$('prev').addEventListener('click',()=>setStep(step-1));
-$('next').addEventListener('click',()=>{if(step<2)setStep(step+1);else $('resultado').scrollIntoView({behavior:'smooth'})});
-$('clearAll').addEventListener('click',()=>{S={...C.blank};fill();update();setStep(0)});
-document.querySelectorAll('input[name=modo]').forEach(r=>r.addEventListener('change',()=>{result();save()}));
-if(S.modo==='lite')$('modoLite').checked=true;
+$('prev').addEventListener('click',()=>setStep(S.step-1));
+$('next').addEventListener('click',()=>{if(S.step<2)setStep(S.step+1);else $('resultado').scrollIntoView({behavior:'smooth'})});
+$('fileIn').addEventListener('change',ev=>{[...ev.target.files].forEach(readFile);ev.target.value=''});
+const dz=$('drop');dz.addEventListener('dragover',ev=>{ev.preventDefault();dz.classList.add('over')});dz.addEventListener('dragleave',()=>dz.classList.remove('over'));
+dz.addEventListener('drop',ev=>{ev.preventDefault();dz.classList.remove('over');[...ev.dataTransfer.files].forEach(readFile)});
+document.addEventListener('paste',ev=>{if(ev.target.closest&&ev.target.closest('#mesa'))return;const it=[...(ev.clipboardData||{}).items||[]].filter(x=>x.type.startsWith('image/'));if(!it.length)return;ev.preventDefault();it.forEach((x,i)=>{const f=x.getAsFile();if(f)addImg(new File([f],`pegado-${IMGS.length+i+1}.png`,{type:f.type}))});if(S.step!==1)setStep(1)});
+$('clearAll').addEventListener('click',()=>{S={...BLANK};FILES=[];IMGS.forEach(I=>URL.revokeObjectURL(I.url));IMGS=[];drawFiles();drawImgs();fill();setStep(0);update()});
+$('sample').addEventListener('click',()=>{S={...BLANK,...C.sample.S};FILES=[];drawFiles();fill();setStep(1);update()});
+
+/* ---------- copiar ---------- */
 async function copy(t,btn,orig){try{await navigator.clipboard.writeText(t);if(btn){const o=orig||btn.textContent;btn.textContent='Copiado';setTimeout(()=>btn.textContent=o,1600)}return true}catch(e){return false}}
-$('copyPrompt').addEventListener('click',e=>{result();copy(promptText(),e.currentTarget).then(ok=>{if(!ok){$('prompt').select();e.currentTarget.textContent='Cópialo a mano'}})});
-$('copyFull').addEventListener('click',e=>copy(fullText(),e.currentTarget,`Copiar ${C.name} completo`).then(ok=>{$('fullNote').textContent=ok?`Copiado. Pégalo en tu IA o guárdalo como ${C.file}.`:'Tu navegador no dejó copiar. Usa la carpeta de GitHub.'}));
-document.querySelectorAll('[data-ai]').forEach(a=>a.addEventListener('click',()=>{result();copy(promptText()).then(ok=>{$('goNote').textContent=ok?`Copiado. En ${a.textContent.replace('Copiar y abrir ','')}, pega con Ctrl + V (en Mac, Cmd + V) y envía.${S.modo!=='lite'&&a.dataset.ai==='copilot'?' Si Copilot no acepta un mensaje tan largo, usa la versión corta.':''}`:'Tu navegador no dejó copiar: usa el botón Copiar de abajo.'})}));
-/* instalar */
+$('copyFull').addEventListener('click',e=>copy($('fullText').textContent,e.currentTarget,'Copiar Jane completa').then(ok=>{$('fullNote').textContent=ok?'Copiada. Pégala en tu IA o guárdala como jane-triage.md.':'Tu navegador no dejó copiar. Usa la carpeta de GitHub.'}));
+
+/* ---------- revisar los casos que te devolvió Jane (§6, §8, §10) ---------- */
+const TIPOS=C.tipos7.map(t=>t.toLowerCase());
+function parseCases(t){
+ return t.split(/(?=CASO\s*:)/i).filter(b=>/^CASO\s*:/i.test(b.trim())).map(b=>{
+  const g=(re)=>{const m=b.match(re);return m?m[1].trim():''};
+  const sec=(a,z)=>{const m=b.match(new RegExp(a+'[^\\n]*\\n([\\s\\S]*?)(?='+z+'|━━|$)','i'));return m?m[1].trim():''};
+  return {raw:b,id:g(/CASO\s*:\s*(\S+)/i),cliente:g(/Cliente\s*:\s*([^\n]+)/i),tri:g(/TRIAGE\s*:\s*([^\n]+)/i),tipo:g(/TIPO\s*:\s*([^\n]+)/i),conf:g(/CONFIANZA\s*:\s*([^\n]+)/i),
+   lect:sec('LECTURA','✍️|RESPUESTA SUGERIDA'),resp:sec('RESPUESTA SUGERIDA','⚠️|ACCI[OÓ]N HUMANA'),acc:sec('ACCI[OÓ]N HUMANA REQUERIDA','━━|CASO\\s*:')};
+ });
+}
+const colorOf=s=>/rojo|🔴/i.test(s)?'ROJO':/amarillo|🟡/i.test(s)?'AMARILLO':/verde|🟢/i.test(s)?'VERDE':'';
+let CASES=[];
+function revisar(){
+ const t=$('rvIn').value;CASES=parseCases(t);const B=$('rvBig'),U=$('rvList');
+ if(!CASES.length){B.className='big wait';B.textContent=t.trim()?'No encuentro casos con el formato fijo':'Esperando los casos';U.innerHTML=t.trim()?'<li class="no"><i>✗</i><span>Cada caso debe empezar con "CASO: JT-…". Pídele a Jane que use el formato fijo de entrega.</span></li>':'';$('rvFix').hidden=true;$('rvTbl').innerHTML='';return}
+ const R=[],fx=[];const multi=S.tipo==='multi';
+ CASES.forEach(c=>{const p=[];const id=c.id;
+  const m=id.match(/^JT-(ROJO|AMARILLO|VERDE)-([A-Z]{2,4})-([a-z0-9]+(?:-[a-z0-9]+)*)$/);
+  if(!m)p.push(['no',`${id||'(sin ID)'}: el ID no sigue JT-[ROJO/AMARILLO/VERDE]-[PLATAFORMA]-[descriptor en minúsculas, sin tildes]`]);
+  const col=colorOf(c.tri);if(m&&col&&m[1]!==col)p.push(['no',`${id}: el color del ID no coincide con el TRIAGE`]);
+  if(!col)p.push(['no',`${id}: falta el TRIAGE (Rojo, Amarillo o Verde-Gris)`]);
+  if(!TIPOS.some(x=>c.tipo.toLowerCase().includes(x)))p.push(['no',`${id}: el TIPO no es una de las 7 categorías`]);
+  if(!/alta|media|ambig/i.test(c.conf))p.push(['no',`${id}: falta la CONFIANZA (Alta, Media o Ambigüedad no resuelta)`]);
+  ['lect','resp','acc'].forEach((k,i)=>{if(!c[k])p.push(['no',`${id}: el campo ${['LECTURA','RESPUESTA SUGERIDA','ACCIÓN HUMANA'][i]} está vacío`])});
+  if(multi&&!c.cliente)p.push(['no',`${id}: en multi-cliente cada caso lleva el nombre del cliente`]);
+  const noR=/no responder|no redacto/i.test(c.resp);
+  if(col==='ROJO'&&!/no redacto respuesta p[uú]blica/i.test(c.resp))p.push(['no',`${id}: un Rojo no lleva respuesta pública sin aprobación`]);
+  if(col==='ROJO'&&!/(direcci[oó]n|legal|gerencia|servicio al cliente|calidad|escal)/i.test(c.acc))p.push(['mid',`${id}: un Rojo nombra a quién se escala`]);
+  if(m&&m[2]==='RD'&&!noR&&!/^\W*(trabajo|soy|hablo|lo aclaro|aclaro|escribo en nombre|desde el equipo de)/i.test(c.resp.replace(/^[^\wÁÉÍÓÚáéíóúñ]+/,'')))p.push(['no',`${id}: en Reddit la respuesta abre declarando la afiliación con la marca`]);
+  const slop=C.slop.filter(s=>c.resp.toLowerCase().includes(s));if(slop.length)p.push(['mid',`${id}: frase genérica en la respuesta (${slop.join(', ')})`]);
+  if(!noR&&/(te escrib|te contact|le escrib|le contact|reembols|compens|descuento|reponer|repon|mantener (la|tu) tarifa|hoy mismo)/i.test(c.resp)&&!/verific|confirm|autoriz|antes de publicar/i.test(c.acc))p.push(['mid',`${id}: la respuesta promete algo; la acción humana debe pedir verificarlo o autorizarlo antes de publicar`]);
+  if(/ambig/i.test(c.conf)&&!/dato|confirma|\?/i.test(c.acc))p.push(['mid',`${id}: con ambigüedad no resuelta, la acción pide el dato que desempata`]);
+  c.ok=!p.some(x=>x[0]==='no');R.push(...p);p.forEach(x=>fx.push(x[1]));
+ });
+ const ord=CASES.map(c=>({ROJO:0,AMARILLO:1,VERDE:2})[colorOf(c.tri)]??3);if(ord.some((v,i)=>i&&v<ord[i-1]))R.push(['mid','Los casos no vienen en orden de prioridad (Rojo → Amarillo → Verde-Gris)']);
+ const n={ROJO:0,AMARILLO:0,VERDE:0};CASES.forEach(c=>{const k=colorOf(c.tri);if(k)n[k]++});
+ const bad=R.filter(r=>r[0]==='no').length,mid=R.filter(r=>r[0]==='mid').length;
+ B.className='big '+(bad?'no':mid?'mid':'ok');B.textContent=bad?`Devuélvelos a Jane: ${bad} problema${bad>1?'s':''}`:mid?'Revisa lo marcado antes de publicar':'Formato completo. Ahora decide y publica tú';
+ U.innerHTML=`<li class="ok"><i>✓</i><span>${CASES.length} caso${CASES.length>1?'s':''}: 🔴 ${n.ROJO} · 🟡 ${n.AMARILLO} · 🟢 ${n.VERDE}</span></li>`+(R.length?R:[['ok','Cada caso trae todos sus campos, su ID y su recomendación']]).map(([s,t])=>`<li class="${s}"><i>${s==='ok'?'✓':s==='mid'?'!':'✗'}</i><span>${esc(t)}</span></li>`).join('');
+ $('rvFix').hidden=!fx.length;$('rvFixOut').value=fx.length?`Revisa estos casos contra tu formato fijo de entrega (§6), Código Rojo (§8) y Anti-Slop (§10), y entrégalos de nuevo completos:\n${fx.map(x=>'- '+x).join('\n')}`:'';
+ $('rvTbl').innerHTML=`<table><thead><tr><th>Caso</th><th>Triage</th><th>Tipo</th><th>Acción humana</th></tr></thead><tbody>${CASES.map(c=>`<tr><td>${esc(c.id)}</td><td>${esc(c.tri)}</td><td>${esc(c.tipo)}</td><td>${esc(c.acc.slice(0,140))}${c.acc.length>140?'…':''}</td></tr>`).join('')}</tbody></table>`;
+}
+$('rvIn').addEventListener('input',revisar);
+$('rvCopy').addEventListener('click',e=>copy($('rvFixOut').value,e.currentTarget));
+$('rvXlsx').addEventListener('click',async e=>{const b=e.currentTarget;if(!CASES.length){$('rvNote').textContent='Primero pega los casos que te devolvió Jane.';return}
+ b.disabled=true;try{await loadX();const X=XLSX,wb=X.utils.book_new();
+  const H=['Caso','Cliente','Triage','Tipo','Confianza','Lectura','Respuesta sugerida','Acción humana requerida','Estado','Responsable','Fecha de publicación'];
+  const rows=CASES.map(c=>[c.id,c.cliente||S.marca||S.cliente||'',c.tri.replace(/[🔴🟡🟢]\s*/g,''),c.tipo,c.conf,c.lect,c.resp,c.acc,/no responder|no redacto/i.test(c.resp)?'No responder (registrado)':'Pendiente de aprobación','','']);
+  const ws=X.utils.aoa_to_sheet([H,...rows]);ws['!cols']=[34,16,12,22,18,50,60,50,24,16,16].map(w=>({wch:w}));X.utils.book_append_sheet(wb,ws,'Casos');
+  const n=rows.length+1,cf=(k)=>({f:`COUNTIF(Casos!C2:C${n},"${k}*")`});
+  const res=X.utils.aoa_to_sheet([['Resumen de sesión — Jane Triage'],['Cliente',S.tipo==='multi'?S.cliente||'':S.marca||''],['Fecha',new Date().toISOString().slice(0,10)],[],['Total procesados',{f:`COUNTA(Casos!A2:A${n})`}],['Rojo',cf('Rojo')],['Amarillo',cf('Amarillo')],['Verde-Gris',cf('Verde')],['Pendientes de aprobación',{f:`COUNTIF(Casos!I2:I${n},"Pendiente*")`}],['Ambigüedad no resuelta (siguen abiertos)',{f:`COUNTIF(Casos!E2:E${n},"Ambig*")`}],[],['Cambia la columna Estado a: Pendiente de aprobación, Aprobado, Publicado, Escalado o No responder (registrado).'],[],[C.autoria]]);
+  res['!cols']=[{wch:40},{wch:22}];X.utils.book_append_sheet(wb,res,'Resumen');
+  const name=`Bitacora_JaneTriage_${(S.marca||S.cliente||'marca').replace(/[^\w\u00C0-\u017F-]+/g,'_').slice(0,40)}_${new Date().toISOString().slice(0,10)}.xlsx`;
+  X.writeFile(wb,name);$('rvNote').textContent=`Listo: ${name}. Una fila por caso, con su estado para que marques lo aprobado y lo publicado.`}
+ catch(err){$('rvNote').textContent='No pude armar el Excel aquí. Revisa tu conexión e inténtalo otra vez.'}b.disabled=false});
+
+/* ---------- comandos ---------- */
+$('cmds').innerHTML=C.cmds.map(([c,d,lim,arg],i)=>`<div class="cmd"><div><b>${esc(c)}</b> ${esc(d)}<small>${esc(lim)}</small></div>${arg?`<input type="text" id="cmda-${i}" placeholder="${esc(arg)}" aria-label="${esc(arg)}">`:''}<button type="button" class="copy" data-cmd="${i}">Copiar</button></div>`).join('');
+$('cmds').addEventListener('click',e=>{const b=e.target.closest('[data-cmd]');if(!b)return;const i=+b.dataset.cmd;const a=$('cmda-'+i);copy(C.cmds[i][0]+(a&&a.value.trim()?' '+a.value.trim():''),b,'Copiar')});
+
+/* ---------- mesa ---------- */
+document.querySelectorAll('[data-mesa]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-mesa]').forEach(x=>x.setAttribute('aria-selected',x===b));document.querySelectorAll('.mesa-p').forEach(p=>p.hidden=p.id!==b.dataset.mesa)}));
+
+/* ---------- instalar ---------- */
 const HOW=C.how;let cur=Object.keys(HOW)[0];
-function drawHow(){$('tabs').innerHTML=Object.keys(HOW).map(k=>`<button type="button" role="tab" aria-selected="${k===cur}" data-k="${k}">${k}</button>`).join('');$('howSteps').innerHTML=HOW[cur].map(s=>`<li>${esc(s)}</li>`).join('')}
-$('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){cur=b.dataset.k;drawHow()}});
-drawHow();fill();acta();result();setStep(step);
+function drawHow(){$('tabs').innerHTML=Object.keys(HOW).map(k=>`<button type="button" role="tab" aria-selected="${k===cur}" data-tab="${k}">${k}</button>`).join('');$('howSteps').innerHTML=HOW[cur].map(s=>`<li>${esc(s)}</li>`).join('')}
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){cur=b.dataset.tab;drawHow()}});
+drawHow();fill();drawFiles();drawImgs();setStep(S.step||0);update();revisar();
 }
 </script>
+
 </body>
 </html>
