@@ -88,7 +88,7 @@
       "slug": "remor-ia",
       "nombre": "REMOR-IA",
       "emoji": "🦈",
-      "estado": "nuevo",
+      "estado": "hecho",
       "descripcion": "estratega joven de marketing guerrillero, de unos 30 años, ágil, con una rémora pequeña y amistosa de cerámica azul pegada al hombro como mascota",
       "ropa": "chaqueta táctica ligera azul petróleo con muchos bolsillos llenos de notas adhesivas, pantalón cargo y tenis",
       "objeto_firma": "una lupa de latón cuya lente brilla con una barra de búsqueda luminosa",
@@ -105,52 +105,55 @@
       "slug": "jarvis-leonardo-cerbero",
       "nombre": "Jarvis Leonardo Cerbero",
       "emoji": "🐕‍🦺",
-      "estado": "nuevo",
-      "descripcion": "perro guardián amable de tres cabezas, raza Australian Cattle Dog (Blue Heeler) como Milca, la perra de Mauricio: pelaje gris azulado moteado, máscara negra en los ojos con puntos color fuego en las cejas, franja blanca en la frente, orejas grandes y erguidas; la cabeza izquierda lleva gafas de laboratorio, la del centro una gorra de inventor renacentista, la derecha un micrófono de diadema",
-      "ropa": "delantal de taller de cuero con herramientas de dibujo y circuitos bordados",
-      "objeto_firma": "con una pata delantera, un pergamino de planos que brilla con líneas de prototipo",
-      "acento": "collar con una placa naranja sin letras",
-      "pose": "sentado erguido, las tres cabezas mirando en direcciones distintas",
-      "expresion": "las tres cabezas atentas y simpáticas",
+      "estado": "hecho",
+      "descripcion": "perro Cattle Dog (blue heeler moteado gris, negro y fuego, como Milca) de tres cabezas y exactamente 4 patas",
+      "ropa": "collar de cuero con placa naranja y reloj de bolsillo",
+      "objeto_firma": "cabeza izquierda con monóculo y libreta (Validador), central con boina vino tinto, pluma y gafas de inventor (Prototipador), derecha con audífono de micrófono (Pitcher); maqueta de cartón de una app a sus pies",
+      "acento": "placa naranja",
+      "pose": "de pie en marcha sobre el pedestal",
+      "expresion": "curiosa y alegre",
       "mood": {
-        "nombre": "taller de inventor al atardecer",
-        "fondo": "ámbar y cobre cálido a marrón oscuro, polvo de luz flotando"
+        "nombre": "portón del taller de noche",
+        "fondo": "arco de piedra con farol encendido, noche azul"
       },
-      "herramienta": "chatgpt"
+      "herramienta": "gemini",
+      "elegido": "mezcla: pose y maqueta de la opción 4, caras y portón de la 6 (17 dic 2026)"
     },
     {
       "slug": "jano",
       "nombre": "JANO",
       "emoji": "🎅",
-      "estado": "nuevo",
-      "descripcion": "arquitecto de servicio latinoamericano de unos 50 años, barba recortada, de pie bajo un arco de piedra pequeño que sirve de umbral",
-      "ropa": "abrigo sastre color vino sobre suéter gris, bufanda roja de lana",
-      "objeto_firma": "una llave antigua de bronce que brilla y un rollo de planos con un recorrido dibujado",
-      "acento": "cinta naranja que ata el rollo de planos",
-      "pose": "un pie a cada lado del umbral, mirando de frente, la llave en alto",
-      "expresion": "cálida y analítica",
+      "estado": "hecho",
+      "descripcion": "Jano bifronte: una sola cabeza con dos perfiles, joven de pelo castaño mirando al pasado y viejo canoso con barba mirando al futuro",
+      "ropa": "abrigo largo vino tinto, chaleco marrón con cinturón, bufanda roja, botas",
+      "objeto_firma": "llave dorada con cinta naranja en alto, báculo de madera con anillos y remate de sol y media luna, plano doble (journey y blueprint) asomando del bolso de cuero",
+      "acento": "cinta naranja",
+      "pose": "de pie bajo un arco de piedra junto a una puerta",
+      "expresion": "serena, mirando en dos direcciones",
       "mood": {
-        "nombre": "umbral del amanecer",
-        "fondo": "mitad izquierda azul noche, mitad derecha naranja y rosa del amanecer, unidas en degradado"
+        "nombre": "umbral entre el día y la noche",
+        "fondo": "amanecer rosado tras la cara joven, noche azul con luna tras la vieja"
       },
-      "herramienta": "chatgpt"
+      "herramienta": "gemini",
+      "elegido": "mezcla: opción 4 con el báculo de la 1 y el plano de la 2 (17 dic 2026)"
     },
     {
       "slug": "jane-triage",
       "nombre": "Jane Triage",
       "emoji": "❤️‍🩹",
-      "estado": "nuevo",
-      "descripcion": "coordinadora de triage latinoamericana de unos 35 años, cabello recogido, diadema con auricular",
-      "ropa": "chaqueta de trabajo azul marino estilo uniforme de turno, con mangas recogidas",
-      "objeto_firma": "una tableta que brilla con tarjetas de colores verde, amarillo y rojo ordenadas",
-      "acento": "broche de corazón con una curita, en naranja",
-      "pose": "de pie, tableta en una mano, la otra señalando una tarjeta",
-      "expresion": "calmada y resolutiva",
+      "estado": "hecho",
+      "descripcion": "jefa de triage latina de unos 35 años, pelo negro largo y ondulado con un mechón plateado, joya verde luminosa en la oreja (la que escucha todo)",
+      "ropa": "abrigo largo liso azul petróleo de cuello alto mandarín, pantalón negro, botas altas, cinturón y correa cruzada de cuero",
+      "objeto_firma": "tablet de vidrio y tres bandejas de vidrio flotantes roja, amarilla y verde llenas de comentarios; lleva un comentario con una estela de luz a la bandeja amarilla",
+      "acento": "pin naranja en forma de cruz y etiquetas de colores en el cinturón",
+      "pose": "de pie, una mano sostiene la tablet y la otra clasifica",
+      "expresion": "enfocada y serena",
       "mood": {
-        "nombre": "turno sereno de madrugada",
-        "fondo": "verde azulado sereno a azul petróleo, luz limpia"
+        "nombre": "sala de triage",
+        "fondo": "azul petróleo oscuro"
       },
-      "herramienta": "gemini"
+      "herramienta": "gemini",
+      "elegido": "mezcla: opción 5 con cara, pelo y abrigo de la 4 y bandejas de la 1 (17 dic 2026)"
     }
   ]
 }
