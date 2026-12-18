@@ -1966,11 +1966,11 @@ const PRIV=/\b\d{7,}\b|@[a-z0-9-]+\.[a-z]|\b(c\.?c\.?|cédula|nit)\b/i;
 /*END*/
 const FULL=()=>$('fullText').textContent.replace(/<\\\/script/gi,'</script');
 const HOW={
- Claude:["Descarga la carpeta cheldon-javier de GitHub y comprímela en un .zip.","En Claude, ve a Personalizar, luego Skills, luego Subir skill (necesita la ejecución de código activada).","Abre un chat nuevo y escribe: Hola Cheldon."],
- ChatGPT:["Comprime la carpeta cheldon-javier en un .zip.","Súbelo en chatgpt.com/skills.","Úsalo en modo Work y escribe: Hola Cheldon."],
- Gemini:["En Gemini, ve a Personalizar, luego Habilidades, luego Crear, luego Subir.","Sube el archivo SKILL.md de la carpeta.","Escribe: Hola Cheldon."],
- Copilot:["En Agent Builder, usa el archivo COPILOT_instrucciones_agente.md como instrucciones del agente.","En Habilidades, carga el .zip de la carpeta.","Escribe: Hola Cheldon."],
- Otra:["Abre un chat nuevo.","Adjunta SKILL.md y los archivos de la carpeta references.","Escribe: Sigue las instrucciones de este archivo. Empieza. Luego: Hola Cheldon."]
+ Claude:["Descarga cheldon-javier_claude.zip de la carpeta dist/ del repositorio en GitHub.", "En Claude, ve a Plugins, luego Agregar, luego Subir, y elige el .zip (necesitas la ejecución de código activada).", "Abre un chat nuevo y escribe: Hola Cheldon."],
+ ChatGPT:["Descarga cheldon-javier_claude.zip de la carpeta dist/.", "Súbelo en chatgpt.com/skills (en los planes de ChatGPT que traen Skills; si el tuyo no, adjunta el _SKILL_COMPLETO.md en un chat).", "Escribe: Hola Cheldon."],
+ Gemini:["Descarga cheldon-javier_raiz.zip de la carpeta dist/.", "En Gemini, ve a Personalizar, luego Habilidades, luego Crear, luego Subir, y elige el .zip.", "Escribe: Hola Cheldon."],
+ Copilot:["Descarga cheldon-javier_raiz.zip de la carpeta dist/.", "Con licencia Copilot Premium, súbelo como skill en Copilot Chat; o en Agent Builder pega COPILOT_instrucciones_agente.md como instrucciones y carga el .zip en Habilidades.", "Escribe: Hola Cheldon."],
+ Otra:["Abre un chat nuevo.","Adjunta cheldon-javier_SKILL_COMPLETO.md (carpeta dist/ del repositorio).","Escribe: Sigue las instrucciones de este archivo. Empieza. Luego: Hola Cheldon."]
 };
 
 let S=JSON.parse(JSON.stringify(SAMPLE)),step=0,touched=false;
