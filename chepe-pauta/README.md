@@ -18,7 +18,7 @@ Diseñado por **Mauricio Ortega** (.digma. · [@invernante](https://bit.ly/inver
 
 ## Qué hay en esta carpeta
 
-- `SKILL.md`: las instrucciones del asistente. Funciona solo: trae lo esencial de la plataforma, las políticas, los copys y SIGNAL.
+- `SKILL.md`: las instrucciones del asistente (menos de 20.000 caracteres). Lo esencial de la plataforma y las políticas está en `references/08`; si necesitas un solo archivo, usa `chepe-pauta_SKILL_COMPLETO.md` de la carpeta `dist/`.
 - `references/`: plataforma, políticas (v1.8, dic-2026), playbook de copys, SIGNAL para anuncios, framework SIGNAL V3.0 y acta de bautizo.
 - `metadata.yaml`: versión, autor e historial de cambios.
 - `COPILOT_instrucciones_agente.md`: versión corta para Microsoft Copilot.

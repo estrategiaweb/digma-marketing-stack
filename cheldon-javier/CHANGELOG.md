@@ -2,6 +2,10 @@
 
 Formato: versión — fecha. La versión vive en `metadata.yaml`.
 
+## 1.2.0 — 2026-12-18
+
+- El SKILL.md baja de 38.800 a menos de 20.000 caracteres: el catálogo corto (Anexo A) pasa completo a `references/05_catalogo_corto.md`, y los Anexos 0, B y C apuntan a `references/00`, `02` y `03`, que ya tenían ese mismo contenido. El archivo único queda en `cheldon-javier_SKILL_COMPLETO.md`.
+
 ## 1.1.1 — 2026-12-18
 
 - Pruebas de activación, negativa e inyección en `evals/pruebas.md` (estándar v3.0).

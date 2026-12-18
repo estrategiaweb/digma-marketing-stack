@@ -12,7 +12,7 @@ Diseñado por **Mauricio Ortega** (.digma. · [@invernante](https://bit.ly/inver
 
 | Archivo | Para qué sirve |
 | --- | --- |
-| `SKILL.md` | Las instrucciones del asistente. Funciona solo (menos de 40 KB): trae dentro el ADN, el catálogo de los 43 en una línea cada uno, las 12 recetas y las plantillas. |
+| `SKILL.md` | Las instrucciones del asistente (menos de 20.000 caracteres). El ADN, el catálogo corto, las 12 recetas y las plantillas están en `references/`; si necesitas un solo archivo, usa `cheldon-javier_SKILL_COMPLETO.md` de la carpeta `dist/`. |
 | `CHANGELOG.md` | Historial de versiones del asistente. |
 | `references/00_ADN_Cheldon_Javier.md` | El ADN del personaje (voz, trato, repertorio, prohibiciones). |
 | `references/01_catalogo_ejercito.md` | La ficha completa de los 43 asistentes: frente, arranque, insumos, fases, entrega, traspaso y lo que no hacen. Si la skill se instala con su carpeta, la usa para verificar cada misión. |
