@@ -21,13 +21,13 @@ Diseñado por **Mauricio Ortega** (.digma. · [@invernante](https://bit.ly/inver
 
 ## Cómo instalarlo
 
-Descarga el paquete de tu plataforma desde la [última versión publicada](https://github.com/estrategiaweb/digma-marketing-stack/releases/latest):
+Descarga el paquete de tu plataforma desde la [carpeta de paquetes](https://github.com/estrategiaweb/digma-marketing-stack/tree/main/dist):
 
-- **Claude:** [`whatsapp-link-master_claude.zip`](https://github.com/estrategiaweb/digma-marketing-stack/releases/latest/download/whatsapp-link-master_claude.zip) → *Plugins → Agregar → Subir*.
-- **Gemini:** [`whatsapp-link-master_raiz.zip`](https://github.com/estrategiaweb/digma-marketing-stack/releases/latest/download/whatsapp-link-master_raiz.zip) → *Personalizar → Habilidades → Crear → Subir*.
-- **ChatGPT** (planes con Skills): [`whatsapp-link-master_claude.zip`](https://github.com/estrategiaweb/digma-marketing-stack/releases/latest/download/whatsapp-link-master_claude.zip) → chatgpt.com/skills → *Agregar → Subir*.
-- **Microsoft Copilot:** [`whatsapp-link-master_raiz.zip`](https://github.com/estrategiaweb/digma-marketing-stack/releases/latest/download/whatsapp-link-master_raiz.zip) en Copilot Chat (licencia Premium) o como habilidad de un agente en Agent Builder, con `COPILOT_instrucciones_agente.md` como instrucciones.
-- **Cualquier otra IA:** adjunta [`whatsapp-link-master_SKILL_COMPLETO.md`](https://github.com/estrategiaweb/digma-marketing-stack/releases/latest/download/whatsapp-link-master_SKILL_COMPLETO.md) en un chat nuevo y escribe: *"Sigue las instrucciones de este archivo. Empieza."*
+- **Claude:** [`whatsapp-link-master_claude.zip`](https://github.com/estrategiaweb/digma-marketing-stack/raw/main/dist/whatsapp-link-master_claude.zip) → *Plugins → Agregar → Subir*.
+- **Gemini:** [`whatsapp-link-master_raiz.zip`](https://github.com/estrategiaweb/digma-marketing-stack/raw/main/dist/whatsapp-link-master_raiz.zip) → *Personalizar → Habilidades → Crear → Subir*.
+- **ChatGPT** (planes con Skills): [`whatsapp-link-master_claude.zip`](https://github.com/estrategiaweb/digma-marketing-stack/raw/main/dist/whatsapp-link-master_claude.zip) → chatgpt.com/skills → *Agregar → Subir*.
+- **Microsoft Copilot:** [`whatsapp-link-master_raiz.zip`](https://github.com/estrategiaweb/digma-marketing-stack/raw/main/dist/whatsapp-link-master_raiz.zip) en Copilot Chat (licencia Premium) o como habilidad de un agente en Agent Builder, con `COPILOT_instrucciones_agente.md` como instrucciones.
+- **Cualquier otra IA:** adjunta [`whatsapp-link-master_SKILL_COMPLETO.md`](https://github.com/estrategiaweb/digma-marketing-stack/raw/main/dist/whatsapp-link-master_SKILL_COMPLETO.md) en un chat nuevo y escribe: *"Sigue las instrucciones de este archivo. Empieza."*
 
 También puedes comprimir esta carpeta tú mismo: con la carpeta `whatsapp-link-master/` dentro del .zip para Claude y ChatGPT, o con `SKILL.md` en la raíz del .zip para Gemini y Copilot.
 
@@ -46,4 +46,4 @@ WhatsApp Link Master Pro turns phone numbers from any country into working Whats
 
 Designed by **Mauricio Ortega** (.digma. · @invernante).
 
-**Install:** download your platform's package from the [latest release](https://github.com/estrategiaweb/digma-marketing-stack/releases/latest): Claude `whatsapp-link-master_claude.zip` (*Plugins → Add → Upload*); Gemini `whatsapp-link-master_raiz.zip` (*Customize → Skills → Create → Upload*); ChatGPT, on plans with Skills, `whatsapp-link-master_claude.zip` (chatgpt.com/skills); Microsoft Copilot `whatsapp-link-master_raiz.zip` (Copilot Chat with a Premium license, or as a skill of an Agent Builder agent with `COPILOT_instrucciones_agente.md` as instructions). For any other AI, attach `whatsapp-link-master_SKILL_COMPLETO.md` and say *"Follow the instructions in this file. Start."* Then type **Hola Link Master**.
+**Install:** download your platform's package from the [packages folder](https://github.com/estrategiaweb/digma-marketing-stack/tree/main/dist): Claude `whatsapp-link-master_claude.zip` (*Plugins → Add → Upload*); Gemini `whatsapp-link-master_raiz.zip` (*Customize → Skills → Create → Upload*); ChatGPT, on plans with Skills, `whatsapp-link-master_claude.zip` (chatgpt.com/skills); Microsoft Copilot `whatsapp-link-master_raiz.zip` (Copilot Chat with a Premium license, or as a skill of an Agent Builder agent with `COPILOT_instrucciones_agente.md` as instructions). For any other AI, attach `whatsapp-link-master_SKILL_COMPLETO.md` and say *"Follow the instructions in this file. Start."* Then type **Hola Link Master**.

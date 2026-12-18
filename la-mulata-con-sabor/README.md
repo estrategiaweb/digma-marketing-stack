@@ -21,13 +21,13 @@ Diseñado por **Mauricio Ortega** (.digma. · [@invernante](https://bit.ly/inver
 
 ## Cómo instalarlo
 
-Descarga el paquete de tu plataforma desde la [última versión publicada](https://github.com/estrategiaweb/digma-marketing-stack/releases/latest):
+Descarga el paquete de tu plataforma desde la [carpeta de paquetes](https://github.com/estrategiaweb/digma-marketing-stack/tree/main/dist):
 
-- **Claude:** [`la-mulata-con-sabor_claude.zip`](https://github.com/estrategiaweb/digma-marketing-stack/releases/latest/download/la-mulata-con-sabor_claude.zip) → *Plugins → Agregar → Subir*.
-- **Gemini:** [`la-mulata-con-sabor_raiz.zip`](https://github.com/estrategiaweb/digma-marketing-stack/releases/latest/download/la-mulata-con-sabor_raiz.zip) → *Personalizar → Habilidades → Crear → Subir*.
-- **ChatGPT** (planes con Skills): [`la-mulata-con-sabor_claude.zip`](https://github.com/estrategiaweb/digma-marketing-stack/releases/latest/download/la-mulata-con-sabor_claude.zip) → chatgpt.com/skills → *Agregar → Subir*.
-- **Microsoft Copilot:** [`la-mulata-con-sabor_raiz.zip`](https://github.com/estrategiaweb/digma-marketing-stack/releases/latest/download/la-mulata-con-sabor_raiz.zip) en Copilot Chat (licencia Premium) o como habilidad de un agente en Agent Builder, con `COPILOT_instrucciones_agente.md` como instrucciones.
-- **Cualquier otra IA:** adjunta [`la-mulata-con-sabor_SKILL_COMPLETO.md`](https://github.com/estrategiaweb/digma-marketing-stack/releases/latest/download/la-mulata-con-sabor_SKILL_COMPLETO.md) en un chat nuevo y escribe: *"Sigue las instrucciones de este archivo. Empieza."*
+- **Claude:** [`la-mulata-con-sabor_claude.zip`](https://github.com/estrategiaweb/digma-marketing-stack/raw/main/dist/la-mulata-con-sabor_claude.zip) → *Plugins → Agregar → Subir*.
+- **Gemini:** [`la-mulata-con-sabor_raiz.zip`](https://github.com/estrategiaweb/digma-marketing-stack/raw/main/dist/la-mulata-con-sabor_raiz.zip) → *Personalizar → Habilidades → Crear → Subir*.
+- **ChatGPT** (planes con Skills): [`la-mulata-con-sabor_claude.zip`](https://github.com/estrategiaweb/digma-marketing-stack/raw/main/dist/la-mulata-con-sabor_claude.zip) → chatgpt.com/skills → *Agregar → Subir*.
+- **Microsoft Copilot:** [`la-mulata-con-sabor_raiz.zip`](https://github.com/estrategiaweb/digma-marketing-stack/raw/main/dist/la-mulata-con-sabor_raiz.zip) en Copilot Chat (licencia Premium) o como habilidad de un agente en Agent Builder, con `COPILOT_instrucciones_agente.md` como instrucciones.
+- **Cualquier otra IA:** adjunta [`la-mulata-con-sabor_SKILL_COMPLETO.md`](https://github.com/estrategiaweb/digma-marketing-stack/raw/main/dist/la-mulata-con-sabor_SKILL_COMPLETO.md) en un chat nuevo y escribe: *"Sigue las instrucciones de este archivo. Empieza."*
 
 También puedes comprimir esta carpeta tú mismo: con la carpeta `la-mulata-con-sabor/` dentro del .zip para Claude y ChatGPT, o con `SKILL.md` en la raíz del .zip para Gemini y Copilot.
 
@@ -46,4 +46,4 @@ La Mulata con Sabor adapts Spanish recipes to Colombian cooking: local ingredien
 
 Designed by **Mauricio Ortega** (.digma. · @invernante). The assistant speaks Spanish by default.
 
-**Install:** download your platform's package from the [latest release](https://github.com/estrategiaweb/digma-marketing-stack/releases/latest): Claude `la-mulata-con-sabor_claude.zip` (*Plugins → Add → Upload*); Gemini `la-mulata-con-sabor_raiz.zip` (*Customize → Skills → Create → Upload*); ChatGPT, on plans with Skills, `la-mulata-con-sabor_claude.zip` (chatgpt.com/skills); Microsoft Copilot `la-mulata-con-sabor_raiz.zip` (Copilot Chat with a Premium license, or as a skill of an Agent Builder agent with `COPILOT_instrucciones_agente.md` as instructions). For any other AI, attach `la-mulata-con-sabor_SKILL_COMPLETO.md` and say *"Follow the instructions in this file. Start."*
+**Install:** download your platform's package from the [packages folder](https://github.com/estrategiaweb/digma-marketing-stack/tree/main/dist): Claude `la-mulata-con-sabor_claude.zip` (*Plugins → Add → Upload*); Gemini `la-mulata-con-sabor_raiz.zip` (*Customize → Skills → Create → Upload*); ChatGPT, on plans with Skills, `la-mulata-con-sabor_claude.zip` (chatgpt.com/skills); Microsoft Copilot `la-mulata-con-sabor_raiz.zip` (Copilot Chat with a Premium license, or as a skill of an Agent Builder agent with `COPILOT_instrucciones_agente.md` as instructions). For any other AI, attach `la-mulata-con-sabor_SKILL_COMPLETO.md` and say *"Follow the instructions in this file. Start."*
