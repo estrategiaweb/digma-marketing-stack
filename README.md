@@ -6,6 +6,10 @@
 
 Diseñado por **Mauricio Ortega** (.digma. · [@invernante](https://bit.ly/invernante)), con más de 25 años en marketing digital.
 
+## ¿No sabes por dónde empezar? Pregúntale al Cuartel General
+
+[🎖️ Xavier Seldon](xavier-seldon/) lee tu caso con 6 preguntas, encuentra lo que hoy frena tu negocio y arma el **Plan Seldon**: de 3 a 6 misiones con los asistentes justos, en orden, con lo que debes llevar a cada uno, la frase para arrancarlo y dónde parar a decidir. Úsalo en la web sin instalar nada: [digma.co/herramientas/plan-de-asistentes-ia-para-empresas](https://digma.co/herramientas/plan-de-asistentes-ia-para-empresas).
+
 ## El recorrido: de "tengo un negocio" a "tengo una web que vende"
 
 ```mermaid
@@ -38,7 +42,7 @@ flowchart LR
 
 Cada asistente funciona solo, pero juntos son el Frankenstein: la salida de uno es la entrada del siguiente.
 
-**Úsalos en la web, sin instalar nada:** [🦇 Néstor Wayne](https://digma.co/herramientas/estrategia-ia-alta-gerencia) · [🦈 REMOR-IA](https://digma.co/herramientas/posicionamiento-guerrillero-seo-geo-aeo) · [🐕‍🦺 Cerbero](https://digma.co/herramientas/validador-prototipador-pitcher) · [🎅 JANO](https://digma.co/herramientas/buyer-persona-customer-journey-service-blueprint) · [❤️‍🩹 Jane Triage](https://digma.co/herramientas/clasificar-comentarios-redes-sociales) · [📣 Eco Ogilvy](https://digma.co/herramientas/campanas-en-chatgpt-ads). La página arma el encargo y tú lo pegas en tu propia IA: no se gasta ningún plan de .digma.
+**Úsalos en la web, sin instalar nada:** [🎖️ Xavier Seldon](https://digma.co/herramientas/plan-de-asistentes-ia-para-empresas) · [🦇 Néstor Wayne](https://digma.co/herramientas/estrategia-ia-alta-gerencia) · [🦈 REMOR-IA](https://digma.co/herramientas/posicionamiento-guerrillero-seo-geo-aeo) · [🐕‍🦺 Cerbero](https://digma.co/herramientas/validador-prototipador-pitcher) · [🎅 JANO](https://digma.co/herramientas/buyer-persona-customer-journey-service-blueprint) · [❤️‍🩹 Jane Triage](https://digma.co/herramientas/clasificar-comentarios-redes-sociales) · [📣 Eco Ogilvy](https://digma.co/herramientas/campanas-en-chatgpt-ads). La página arma el encargo y tú lo pegas en tu propia IA: no se gasta ningún plan de .digma.
 
 ## Más del ejército
 
@@ -46,6 +50,7 @@ Asistentes que no son parte del recorrido web, pero salen del mismo taller:
 
 | Asistente | Para qué sirve |
 | --- | --- |
+| [🎖️ Xavier Seldon](xavier-seldon/) | Cuartel General: te dice qué asistentes usar, en qué orden y dónde parar a decidir |
 | [👨‍🏫 Profesor Chapatín](profesor-chapatin/) | Diseña cursos, talleres y conferencias de la idea al material listo para el aula |
 | [🎎 VIRGILIO](virgilio-ingenieria-de-contexto/) | Tutor de ingeniería de contexto: de prompts a skills y sistemas de agentes |
 | [♟ Toby](toby-arquitecto-de-talento/) | Tutor de gestión del talento humano en Colombia |
@@ -86,9 +91,10 @@ Mira cómo se usó con la [Academia Musical Jorge Villamil](demo/academia-jorge-
 
 ## Cómo empezar
 
-1. Instala los asistentes que necesites (cada carpeta tiene su README con instrucciones para Claude, ChatGPT, Gemini o cualquier IA).
-2. Empieza por JANO o, si ya conoces bien a tu cliente, por Laura Gate.
-3. Lleva el resultado de cada paso al siguiente.
+1. Si no sabes cuáles necesitas, empieza por [🎖️ Xavier Seldon](xavier-seldon/): te arma el plan.
+2. Instala los asistentes que necesites (cada carpeta tiene su README con instrucciones para Claude, ChatGPT, Gemini o cualquier IA).
+3. Empieza por JANO o, si ya conoces bien a tu cliente, por Laura Gate.
+4. Lleva el resultado de cada paso al siguiente.
 
 ## Metodología
 
@@ -108,6 +114,8 @@ Licencia [CC BY 4.0](LICENSE): úsalo, cópialo y adáptalo para lo que quieras,
 ## English
 
 **digma-marketing-stack** is a set of AI assistants stitched together ("the Frankenstein") so any business or person can get a first-class website that people and AI search engines can find, and that keeps working after launch. Free and open source.
+
+Not sure where to start? **Xavier Seldon** (the army headquarters) reads your case with 6 questions and builds a plan of 3 to 6 missions with the right assistants, in order, with checkpoints.
 
 The journey: **JANO** (who am I talking to?) → **Laura Gate** (what am I selling?) → **Avalon Gate** (builds the landing page) → **REMOR-IA** (get found on Google and in AI answers) → **Kubrick Kusama** (media plan) → **Jane Triage** (handle comments). **SIGNAL V3.0**, **Argos** (anti-slop audit) and **Salud del Chat** (chat health) support every step. **Cerbero** helps if you only have an idea.
 

@@ -173,6 +173,24 @@
         "fondo": "degradado violeta a lila con anillos de onda sonora"
       },
       "elegido": "opción 1 de ChatGPT, rehecha en vertical (18 dic 2026)"
+    },
+    {
+      "slug": "xavier-seldon",
+      "nombre": "Xavier Seldon",
+      "emoji": "🎖️",
+      "estado": "hecho",
+      "descripcion": "estratega latinoamericano de unos 55 años, cabello entrecano con volumen, barba de candado entrecana, gafas redondas de montura delgada",
+      "ropa": "abrigo largo índigo de cuello alto sobre suéter tejido oscuro, pantalón oscuro y botas de cuero",
+      "objeto_firma": "una esfera de cristal en la palma derecha de la que sale una ruta de luces en espiral (el plan por fases) que señala con el índice izquierdo",
+      "acento": "pin naranja con forma de brújula en la solapa",
+      "pose": "de pie, esfera a la altura del pecho, índice sobre el primer punto de la ruta",
+      "expresion": "serena y segura, media sonrisa",
+      "mood": {
+        "nombre": "amanecer del plan",
+        "fondo": "azul pizarra arriba a dorado suave abajo"
+      },
+      "herramienta": "chatgpt",
+      "elegido": "variante 2 (amanecer) de las opciones de ChatGPT; Gemini dio las mismas tres moods con la esfera en ambas manos (18 dic 2026)"
     }
   ]
 }

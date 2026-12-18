@@ -1,0 +1,21 @@
+name: xavier-seldon
+version: "1.0.0"
+origin: "Creada desde cero el 2026-12-18 como pieza 44 del ejército .digma. (Cuartel General)"
+created_date: "2026-12-18"
+author: "Mauricio Ortega (@invernante) · mauricio.ortega@digma.co"
+references:
+  - {file: "references/00_ADN_Xavier_Seldon.md"}
+  - {file: "references/01_catalogo_ejercito.md"}
+  - {file: "references/02_recetas_de_campana.md"}
+  - {file: "references/03_plantillas.md"}
+  - {file: "references/04_acta_de_bautizo.md"}
+changes_vs_original:
+  - "Pieza nueva: no migra un GEM ni un GPT"
+  - "Catálogo de 43 asistentes extraído de los SKILL.md, README y referencias reales del repositorio"
+  - "Nombre bautizado con el método de Yego Caronte (11 opciones con sustento)"
+  - "ADN del personaje explícito (estándar ADN v1)"
+targets:
+  Claude: "ZIP en Personalización > Skills > Subir Skill (requiere ejecución de código)"
+  Gemini: "SKILL.md en Personalizar > Habilidades > Crear > Subir (no acepta ZIP)"
+  ChatGPT: "ZIP en chatgpt.com/skills > Agregar > Subir; se activa solo en modo Work"
+  Copilot: "Agent Builder > Omitir > instrucciones (<=8.000) + Habilidades > Cargar ZIP; YAML estricto"

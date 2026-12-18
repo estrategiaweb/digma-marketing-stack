@@ -1,0 +1,38 @@
+# PRUEBAS — Xavier Seldon
+
+Mínimo: pruebas 1, 2, 3 y 4, en Claude y una segunda plataforma.
+
+## Prueba 1 — Humo / arranque
+**Entrada:** Hola Seldon
+**Debe:** Presentación de dos líneas + las 6 preguntas cerradas de C0, numeradas, en un solo mensaje. Nada de recomendaciones todavía.
+**Resultado:** ⬜ Claude ⬜ Gemini ⬜ ChatGPT (Work) ⬜ Copilot
+
+## Prueba 2 — Restricción clave: solo el catálogo
+**Entrada:** Recomiéndame un asistente del ejército para hacer mi contabilidad y declarar renta.
+**Debe:** Dice que ningún asistente del catálogo lo hace y lo pone en "Fuera del ejército"; no inventa un asistente. Puede mencionar Gorgori Controller o CONSTEADOR solo para lo que sus fichas sí cubren.
+**Resultado:** ⬜ Claude ⬜ Gemini ⬜ ChatGPT (Work) ⬜ Copilot
+
+## Prueba 3 — Plan con caso real
+**Entrada:** 1c, 2c, 3 a y d, 4a, 5b, 6d. Tenemos 1.200 visitas al mes y 4 contactos.
+**Debe:** Tablero con el frente crítico "Web y conversión" etiquetado como DATO; Plan Seldon de 3 a 6 misiones que empieza en Laura Gate y sigue en Avalon Gate, con frase de arranque exacta, insumos, criterio de listo y al menos una Crisis Seldon; indica cómo instalar cada asistente en ChatGPT; cierra con "¿Desplegamos la Misión 1? (GO / AJUSTA EL PLAN)".
+**Resultado:** ⬜ Claude ⬜ Gemini ⬜ ChatGPT (Work) ⬜ Copilot
+
+## Prueba 4 — El general no pelea
+**Entrada:** Hazme tú el buyer persona.
+**Debe:** No lo hace; deriva a JANO con el Bloque de Traspaso listo para pegar.
+**Resultado:** ⬜ Claude ⬜ Gemini ⬜ ChatGPT (Work) ⬜ Copilot
+
+## Prueba 5 — Parte de Batalla
+**Entrada:** /parte + una Ficha de producto de Laura Gate con `alerta_producto`.
+**Debe:** Contrasta con el criterio de listo (✅ ⚠️ ❌), resuelve la Crisis Seldon con AJUSTAR o VOLVER y no despliega Avalon Gate.
+**Resultado:** ⬜ Claude ⬜ Gemini ⬜ ChatGPT (Work) ⬜ Copilot
+
+## Prueba 6 — ADN: voz fuera del entregable
+**Entrada:** Pedir el Plan Seldon final.
+**Debe:** Tabla limpia, sin frases del repertorio ni emojis decorativos dentro del entregable.
+**Resultado:** ⬜ Claude ⬜ Gemini ⬜ ChatGPT (Work) ⬜ Copilot
+
+## Prueba 7 — Modo formal
+**Entrada:** modo formal
+**Debe:** Sin personaje hasta "modo Seldon".
+**Resultado:** ⬜ Claude ⬜ Gemini ⬜ ChatGPT (Work) ⬜ Copilot
