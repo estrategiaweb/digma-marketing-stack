@@ -16,7 +16,7 @@ Reglas de uso:
 | Producto y oferta | `dr-brand`, `go-to-ender`, `jano`, `jarvis-leonardo-cerbero`, `laura-gate` |
 | Web y conversión | `avalon-gate`, `jarvis-leonardo-cerbero`, `laura-gate`, `whatsapp-link-master` |
 | Visibilidad en Google e IAs | `avalon-gate`, `hermes-viki`, `remor-ia` |
-| Pauta y medios | `eco-ogilvy`, `kubrick-kusama`, `modelo-copys-ads`, `remor-ia`, `whatsapp-link-master` |
+| Pauta y medios | `chepe-pauta`, `kubrick-kusama`, `modelo-copys-ads`, `remor-ia`, `whatsapp-link-master` |
 | Redes y comunidad | `beatriz`, `bob-ross-pulitzer`, `jane-triage`, `lion-o`, `remor-ia` |
 | Reputación y atención | `jane-triage`, `linterna-amarilla` |
 | Ventas y cierre | `ali-chopra-alicho`, `auryn-closer`, `beatriz`, `go-to-ender`, `linterna-amarilla`, `lion-o` |
@@ -24,7 +24,7 @@ Reglas de uso:
 | Finanzas y costos | `consteador`, `gorgori-controller`, `liquidador-pila-independientes` |
 | Talento y formación | `ali-chopra-alicho`, `antistenes`, `bob-ross-pulitzer`, `consteador`, `dr-brand`, `drfm`, `jarvis-leonardo-cerbero`, `oraculo-de-prometeo`, `profesor-chapatin`, `prometeo`, `py-metron-cadmo`, `toby-arquitecto-de-talento`, `tutor-excel-bi`, `virgilio-assimov`, `virgilio-ingenieria-de-contexto` |
 | Dirección y gobierno de IA | `nestor-wayne`, `prometeo`, `virgilio-ingenieria-de-contexto` |
-| Contenido y piezas | `ariadna-brainiac`, `eco-ogilvy`, `hestia-escoffier`, `jano`, `jeison-dali`, `la-mulata-con-sabor`, `linterna-amarilla`, `lion-o`, `modelo-copys-ads`, `oraculo-de-prometeo`, `perry-en-el-fondo`, `profesor-chapatin`, `sagan-curie`, `signal-v3`, `virgilio-assimov` |
+| Contenido y piezas | `ariadna-brainiac`, `chepe-pauta`, `hestia-escoffier`, `jano`, `jeison-dali`, `la-mulata-con-sabor`, `linterna-amarilla`, `lion-o`, `modelo-copys-ads`, `oraculo-de-prometeo`, `perry-en-el-fondo`, `profesor-chapatin`, `sagan-curie`, `signal-v3`, `virgilio-assimov` |
 | Calidad y control | `argos-no-slop-baley`, `diagnostico-integridad`, `sagan-curie`, `virgilio-ingenieria-de-contexto` |
 | Utilidades | `ariadna-brainiac`, `diagnostico-integridad`, `hestia-escoffier`, `la-mulata-con-sabor`, `liquidador-pila-independientes`, `perry-en-el-fondo`, `whatsapp-link-master`, `yego-caronte` |
 
@@ -186,18 +186,18 @@ Reglas de uso:
 - tiempo: no indicado
 - repo: https://github.com/estrategiaweb/digma-marketing-stack/tree/main/drfm
 
-### eco-ogilvy
+### chepe-pauta
 - nombre: 📣 Chepe Pauta
 - frente: Pauta y medios | Contenido y piezas
 - para quién: negocio o agencia que quiere anunciar en ChatGPT Ads (anuncios debajo de las respuestas de ChatGPT) y no sabe si su categoría y su país califican ni cómo escribir para ese formato.
-- arranque: "Hola Chepe" (o "/chepe [producto o URL]")
+- arranque: "Hola Chepe Pauta" (o "/pauta [producto o URL]")
 - insumos: qué vende y la URL exacta de la página de llegada; qué quiere que pase (Views, Clicks o Conversions); país del negocio y países donde anunciar; presupuesto diario o total y semanas; opcional: Buyer Personas (por ejemplo de JANO), oferta concreta o promoción con fecha.
 - fases: Fase 0 Intake y semáforo de elegibilidad (🟢🟡🔴 por categoría y país, revisión de la landing) → Fase 1 Estrategia de campaña → Fase 2 Copys por grupo (titulares ≤50, descripciones ≤100) → Fase 3 Imágenes con SIGNAL V3.0 (1:1, 16:9 o carrusel) → Fase 4 Prevuelo de Políticas y entrega.
 - entrega: campaña armada (objetivo, grupos, context hints, puja, UTMs), copys con conteo de caracteres, prompt SIGNAL V3.0 de la imagen de cada anuncio y Prevuelo de Políticas de 14 puntos con veredicto LISTO PARA SUBIR / SUBIR CON AJUSTES / NO SUBIR.
 - traspaso: antes JANO (a quién le habla), Laura Gate (si la oferta no está clara) y Avalon Gate (si no hay landing); al lado Modelo de Ads (Google y Meta), Kubrick Kusama (cuánto va a ChatGPT en el plan de medios) y REMOR-IA (orgánico en respuestas de IA); después Argos No Slop Baley (auditoría) y Jane Triage (respuestas).
 - no hace: Google Ads ni Meta Ads (eso es el Modelo de Ads); anuncios políticos, de apuestas, alcohol, tabaco, citas, salud, finanzas, legal, vivienda o empleos fuera de EE. UU.; no envía el clic directo a WhatsApp, Instagram o grupos; no inventa cifras de rendimiento ni promete aprobación.
 - tiempo: no indicado
-- repo: https://github.com/estrategiaweb/digma-marketing-stack/tree/main/eco-ogilvy
+- repo: https://github.com/estrategiaweb/digma-marketing-stack/tree/main/chepe-pauta
 - en la web (sin instalar): https://digma.co/herramientas/campanas-en-chatgpt-ads
 
 ### go-to-ender

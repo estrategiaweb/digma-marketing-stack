@@ -1,6 +1,6 @@
 # 03 — Playbook de copys para ChatGPT Ads
 
-*Método de Eco Ogilvy. Recomendaciones de oficio (no reglas de OpenAI); las reglas están en `02`.*
+*Método de Chepe Pauta. Recomendaciones de oficio (no reglas de OpenAI); las reglas están en `02`.*
 
 ## 1. La diferencia con Google y Meta
 

@@ -51,7 +51,7 @@ Bienes de consumo y del hogar, servicios locales, viajes y experiencias, product
 5. **Coherencia:** el creativo y la landing deben describir la misma oferta.
 6. OpenAI puede rechazar cualquier anuncio o enlace por cualquier razón.
 
-### Lectura práctica de Eco (recomendaciones, no texto oficial)
+### Lectura práctica de Chepe Pauta (recomendaciones, no texto oficial)
 - Precio en el anuncio = precio en la landing, con la misma moneda y condiciones.
 - "Gratis", "descuento", "envío hoy": solo si la landing lo muestra igual.
 - Superlativos ("el mejor", "el #1", "el más barato"): solo con prueba visible en la landing; si no, quitarlos.

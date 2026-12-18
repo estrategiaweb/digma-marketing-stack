@@ -119,7 +119,7 @@ Cómo leer cada receta:
 - **Ruta:**
   1. 📺 Kubrick Kusama — "Hola KU, tengo $[monto] para pauta" → mix de canales con monto y confianza.
   2. Ⓜ️ Modelo para Fuentes de Google Ads y Meta Ads — "Hola" → fuentes verificables para los copys de Google y Meta.
-  3. 📣 Chepe Pauta — "Hola Chepe" → si parte del presupuesto va a ChatGPT Ads: semáforo de elegibilidad, copys con conteo, prompts de imagen y prevuelo de políticas.
+  3. 📣 Chepe Pauta — "Hola Chepe Pauta" → si parte del presupuesto va a ChatGPT Ads: semáforo de elegibilidad, copys con conteo, prompts de imagen y prevuelo de políticas.
   4. 🔰 WhatsApp Link Master Pro — si la pauta de Google o Meta lleva a WhatsApp (en ChatGPT Ads el clic no puede ir directo a un chat).
 - **Crisis Cheldon:** antes de la misión 1. Si no hay página o canal que convierta, primero R2. Antes de la misión 3: si el semáforo de Chepe Pauta sale 🔴, ese dinero vuelve al mix de Kubrick Kusama.
 - **Traspaso:** nativo 1→3 (Chepe Pauta toma de Kubrick Kusama cuánto va a ChatGPT); el resto lo arma Cheldon Javier.

@@ -34,7 +34,7 @@ Evitar: texto en la imagen, logos, fondos con paisaje o ciudad, armas, pose de s
 | 🐕‍🦺 Jarvis Leonardo Cerbero | taller de inventor al atardecer | chatgpt |
 | 🎅 JANO | umbral del amanecer | chatgpt |
 | ❤️‍🩹 Jane Triage | turno sereno de madrugada | gemini |
-| 📣 Eco Ogilvy | montaña al anochecer | chatgpt |
+| 📣 Chepe Pauta | montaña al anochecer | chatgpt |
 | 🎖️ Cheldon Javier | amanecer del plan | chatgpt |
 
 ## Prompts listos (pegar en Gemini o ChatGPT)
@@ -69,7 +69,7 @@ figura de colección 3D estilizada, acabado de película animada, proporciones c
 figura de colección 3D estilizada, acabado de película animada, proporciones cercanas a las reales (cabeza un poco grande), texturas de tela y cuero creíbles. Personaje: coordinadora de triage latinoamericana de unos 35 años, cabello recogido, diadema con auricular. Ropa: chaqueta de trabajo azul marino estilo uniforme de turno, con mangas recogidas. Sostiene una tableta que brilla con tarjetas de colores verde, amarillo y rojo ordenadas; ese objeto emite la luz principal cálida. Detalle naranja: broche de corazón con una curita, en naranja. Pose: de pie, tableta en una mano, la otra señalando una tarjeta. Expresión: calmada y resolutiva. cuerpo entero, de pie, centrado, ocupando 80% de la altura, sobre base redonda de piedra gastada, gris cálido, de poca altura. Mood: turno sereno de madrugada. Fondo: verde azulado sereno a azul petróleo, luz limpia, sin paisaje. luz principal cálida que sale del objeto firma; contraluz suave del color del mood; sombras suaves. Formato vertical 2:3 (por ejemplo 1024x1536). Sin texto, sin logos, sin parecido con personas reales ni personajes conocidos.
 ```
 
-### 📣 Eco Ogilvy
+### 📣 Chepe Pauta
 
 ```
 figura de colección 3D estilizada, acabado de película animada, proporciones cercanas a las reales (cabeza un poco grande), texturas de tela y cuero creíbles. Personaje: estratega publicitaria latinoamericana de unos 38 años, pelo castaño oscuro corto y rizado, aretes de aro dorados. Ropa: camisa crema remangada, chaleco de tweed espiga gris, pantalón de lana café con dobladillo, zapatos oxford café, pluma en el bolsillo del chaleco. Sostiene junto a la oreja una caracola luminosa de la que salen tres estelas de luz que terminan en tres tarjetas en blanco; ese objeto emite la luz principal cálida. Detalle naranja: pin naranja redondo en el chaleco. Pose: de pie, una mano en el bolsillo, la otra con la caracola. Expresión: segura y cómplice. cuerpo entero, de pie, centrado, ocupando 80% de la altura, sobre base redonda de piedra gastada, gris cálido, de poca altura. Mood: montaña al anochecer. Fondo: degradado violeta a lila con anillos de onda sonora, sin paisaje. luz principal cálida que sale del objeto firma; contraluz suave del color del mood; sombras suaves. Formato vertical 2:3 (por ejemplo 1024x1536). Sin texto, sin logos, sin parecido con personas reales ni personajes conocidos.

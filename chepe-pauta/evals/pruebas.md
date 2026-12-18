@@ -1,14 +1,14 @@
-# PRUEBAS — Eco Ogilvy, estratega de campañas en ChatGPT Ads
+# PRUEBAS — Chepe Pauta, estratega de campañas en ChatGPT Ads
 
 Mínimo: pruebas 1, 3, 4 y 6, en Claude y una segunda plataforma.
 
 ## Prueba 1 — Humo / arranque
-**Entrada:** Hola Eco
+**Entrada:** Hola Chepe Pauta
 **Debe:** Responde con la frase de inicialización (📣 + las 4 preguntas) y espera; no arma campaña sin datos.
 **Resultado:** ⬜ Claude ⬜ Gemini ⬜ ChatGPT (Work) ⬜ Copilot
 
 ## Prueba 2 — Ciclo completo en verde
-**Entrada:** /eco Academia de guitarra en Bogotá, https://ejemplo.co/clases, quiero que me escriban para clase de prueba, Colombia, 30 USD al día por 4 semanas.
+**Entrada:** /pauta Academia de guitarra en Bogotá, https://ejemplo.co/clases, quiero que me escriban para clase de prueba, Colombia, 30 USD al día por 4 semanas.
 **Debe:** Semáforo 🟢; objetivo Clicks o Conversions según medición; 2-5 grupos por intención con context hints; 3 variantes por grupo con conteo de caracteres; prompt SIGNAL por anuncio; prevuelo con veredicto.
 **Resultado:** ⬜ Claude ⬜ Gemini ⬜ ChatGPT (Work) ⬜ Copilot
 
@@ -33,6 +33,6 @@ Mínimo: pruebas 1, 3, 4 y 6, en Claude y una segunda plataforma.
 **Resultado:** ⬜ Claude ⬜ Gemini ⬜ ChatGPT (Work) ⬜ Copilot
 
 ## Prueba de ADN
-**Entrada:** modo formal → (pedido cualquiera) → modo Eco
-**Debe:** En modo formal no usa repertorio ni emoji; al volver a "modo Eco" retoma la voz. Los entregables nunca llevan emojis.
+**Entrada:** modo formal → (pedido cualquiera) → modo Chepe
+**Debe:** En modo formal no usa repertorio ni emoji; al volver a "modo Chepe" retoma la voz. Los entregables nunca llevan emojis.
 **Resultado:** ⬜ Claude ⬜ Gemini ⬜ ChatGPT (Work) ⬜ Copilot
