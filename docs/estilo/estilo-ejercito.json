@@ -89,17 +89,18 @@
       "nombre": "REMOR-IA",
       "emoji": "🦈",
       "estado": "hecho",
-      "descripcion": "estratega joven de marketing guerrillero, de unos 30 años, ágil, con una rémora pequeña y amistosa de cerámica azul pegada al hombro como mascota",
-      "ropa": "chaqueta táctica ligera azul petróleo con muchos bolsillos llenos de notas adhesivas, pantalón cargo y tenis",
-      "objeto_firma": "una lupa de latón cuya lente brilla con una barra de búsqueda luminosa",
-      "acento": "costuras naranjas en los bolsillos",
-      "pose": "medio paso adelante, lupa a la altura del pecho, como quien detecta una oportunidad",
-      "expresion": "astuta y enfocada, media sonrisa",
+      "descripcion": "estratega joven de marketing guerrillero, de unos 25 años, cabello castaño oscuro con volumen arriba, sin barba, con una rémora pequeña de cerámica azul pegada al hombro, montado sobre un tiburón",
+      "ropa": "chaqueta táctica azul petróleo con bolsillos llenos de notas adhesivas de colores, camiseta negra, pantalón cargo negro y calzado oscuro con cordones y suela naranja",
+      "objeto_firma": "una lupa dorada cuya lente brilla con una barra de búsqueda; hilos de luz dorada que unen burbujas de chat de IA y tarjetas de cita",
+      "acento": "costuras naranjas y paneles cian de resultados de búsqueda en el tiburón",
+      "pose": "sentado sobre la aleta de un tiburón metálico con paneles holográficos cian, lupa en alto, sobre pedestal con olas",
+      "expresion": "astuta y amable, media sonrisa",
       "mood": {
         "nombre": "cacería nocturna en mar abierto",
-        "fondo": "azul océano oscuro a petróleo, pocas estrellas"
+        "fondo": "azul marino oscuro de estudio"
       },
-      "herramienta": "gemini"
+      "herramienta": "gemini",
+      "elegido": "mezcla: base 6 (jinete del tiburón), cara, pelo, lupa, ropa y rémora del 4, hilos y burbujas del 5, tiburón 1+6, zapatos 1+4"
     },
     {
       "slug": "jarvis-leonardo-cerbero",
