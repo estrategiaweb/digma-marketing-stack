@@ -4480,7 +4480,7 @@ function read(){
 }
 
 /* ---------- archivos: se leen aquí, nunca se suben ---------- */
-const PIIH=/(e-?mail|correo|tel[eé]f|phone|celular|m[oó]vil|whats|^nombres?$|nombre (completo|cliente)|first.?name|last.?name|full.?name|^name$|apellido|c[eé]dula|documento|^dni$|^nit$|^rut$|curp|direcci[oó]n|address|^ip$|password|contrase|tarjeta|card.?number|iban|cuenta)/i;
+const PIIH=/(e-?mail|correo|tel[eé]f|phone|celular|m[oó]vil|whats|^nombres?$|^nombre[ _]|^(cliente|contacto|titular|usuario|persona|responsable|paciente|comprador)$|^(customer|client|contact|user)(.?name)?$|first.?name|last.?name|full.?name|^name$|apellido|c[eé]dula|documento|^dni$|^nit$|^rut$|curp|direcci[oó]n|address|^ip$|password|contrase|tarjeta|card.?number|iban|cuenta)/i;
 const EMAIL=/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i, PHONE=/^\+?[\d\s()-]{7,}$/;
 function parseCSV(t){
  t=t.replace(/^\uFEFF/,'');const first=t.split(/\r?\n/,1)[0];
