@@ -339,7 +339,7 @@ details.sec label.t small{display:block}
 .chat{background:var(--bg);color:var(--ink);border-radius:14px;box-shadow:0 10px 30px rgba(16,34,58,.18);display:flex;flex-direction:column;min-height:560px;overflow:hidden}
 .chathead{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 16px;background:var(--deep);color:#fff}
 .chathead b{font:600 19px Outfit,sans-serif}.chathead small{opacity:.8;margin-left:6px}
-.pickm{font-size:14px;display:flex;align-items:center;gap:8px}
+.pickm{font-size:14px;white-space:nowrap;display:flex;align-items:center;gap:8px}
 .pickm select{background:#0b1726;color:#fff;border:1px solid #3a5878;border-radius:8px;padding:6px 10px;min-height:38px}
 .log{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:12px;max-height:62vh;min-height:300px}
 .msg{max-width:86%;padding:10px 14px;border-radius:12px;line-height:1.5;font-size:15.5px;overflow-wrap:anywhere}
@@ -3497,7 +3497,8 @@ function drawSide(){
   $('ents').innerHTML=S.ents.length?S.ents.map(e=>`<li><b>Fase ${e.n}</b> ${esc(e.t)} <button type="button" class="linkb" data-dl="${e.n}">Descargar</button></li>`).join(''):'<li class="none">Al aprobar cada fase, aquí queda tu entregable para descargar.</li>';
   $('entsAll').hidden=S.ents.length<2;
   const f=S.fase||0;
-  const chips=S.msgs.length?['/audita','Dame mi Bitácora','No entendí, explícamelo con un ejemplo'].concat(f<6?[`Quiero empezar la Fase ${f+1||1}`]:[]):[];
+  const nx=Math.max(0,...S.ents.map(e=>e.n))+1;
+  const chips=S.msgs.length?['/audita','Dame mi Bitácora','No entendí, explícamelo con un ejemplo'].concat(nx<=6&&f<nx&&S.ents.length?[`Quiero empezar la Fase ${nx}`]:[]):[];
   $('chips').innerHTML=chips.map(c=>`<button type="button" data-chip="${esc(c)}">${esc(c)}</button>`).join('');
   $('model').value=S.model;
 }
@@ -3526,7 +3527,7 @@ async function ask(text){
   if(busy||!text.trim())return;
   busy=true;$('send').disabled=true;status('');
   S.msgs.push({r:'user',c:text.trim()});save();
-  if(!(S.msgs.length===1&&text==='Hola VIRGILIO'))bubble('me',md(text));
+  const mine=(S.msgs.length===1&&text==='Hola VIRGILIO')?null:bubble('me',md(text));
   const out=bubble('vi','<span class="typing">Virgilio está escribiendo…</span>');
   log.scrollTop=log.scrollHeight;
   let acc='',ok=false,lastErr=null;
@@ -3553,7 +3554,7 @@ async function ask(text){
     if(!S.fase)S.fase=1;
     save();drawSide();
   }else{
-    S.msgs.pop();save();out.remove();
+    S.msgs.pop();save();out.remove();if(mine)mine.remove();
     const m=JSON.stringify(lastErr&&(lastErr.message||lastErr.error||lastErr))||'';
     if(lastErr&&lastErr.message==='noputer')status('No cargó la conexión con la IA. Revisa tu internet y recarga la página.');
     else if(/auth_window_closed|popup_blocked/.test(m))status('Para conversar con Virgilio tienes que entrar con tu cuenta de Puter. Si no se abrió la ventana, permite las ventanas emergentes de esta página y vuelve a intentarlo.');
