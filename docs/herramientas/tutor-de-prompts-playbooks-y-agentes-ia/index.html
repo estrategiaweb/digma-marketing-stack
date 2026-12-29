@@ -378,6 +378,9 @@ details.sec label.t small{display:block}
 @media(max-width:900px){.chatgrid{grid-template-columns:minmax(0,1fr)}.msg{max-width:94%}.log{max-height:65vh}}
 @media(max-width:520px){.composer{flex-direction:column}.composer .btn{width:100%}.chathead{padding:10px 12px}.log{padding:12px}}
 
+[hidden]{display:none!important}
+.msg.hello{max-width:100%}
+
 </style>
 </head>
 <body>
@@ -3486,7 +3489,7 @@ function viewAssistant(t){
 const log=$('log');
 function bubble(role,html){const d=document.createElement('div');d.className='msg '+role;d.innerHTML=html;log.appendChild(d);return d}
 function drawLog(){
-  log.innerHTML='';
+  log.innerHTML=S.msgs.length?'':'<div class="msg vi hello"><p><b>Soy Virgilio, tu guía.</b> Te llevo de tu primer prompt a tus propios agentes, paso a paso y sobre tu propio trabajo. Dale a <b>Empezar con Virgilio</b> y arrancamos.</p></div>';
   S.msgs.forEach((m,i)=>{if(i===0&&m.r==='user'&&m.c==='Hola VIRGILIO')return;bubble(m.r==='user'?'me':'vi',m.r==='user'?md(m.c):viewAssistant(m.c))});
   log.scrollTop=log.scrollHeight;
 }
@@ -3588,7 +3591,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-dl]');if(b
 $('bitCopy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(S.bit);$('bitCopy').textContent='Copiada';setTimeout(()=>$('bitCopy').textContent='Copiar',1600)}catch(e){status('No pude copiar; selecciona el texto y cópialo.')}});
 $('bitDown').addEventListener('click',()=>dl('bitacora-del-viajero.md',S.bit+firma));
 $('entsAll').addEventListener('click',()=>dl('virgilio-mis-entregables.md',S.ents.map(e=>`# Fase ${e.n}: ${e.t}\n\n${e.c}`).join('\n\n')+(S.bit?'\n\n# Bitácora del Viajero\n\n'+S.bit:'')+firma));
-$('reset').addEventListener('click',()=>{if(!S.msgs.length&&!S.bit)return;if(!confirm('¿Borrar la conversación, la Bitácora y los entregables de este navegador?'))return;const m=S.model;S=JSON.parse(JSON.stringify(BLANK));S.model=m;save();drawLog();drawSide();setReady(false);status('')});
+$('reset').addEventListener('click',()=>{if(!S.msgs.length&&!S.bit)return;if(!confirm('¿Borrar la conversación, la Bitácora y los entregables de este navegador?'))return;const m=S.model;S=JSON.parse(JSON.stringify(BLANK));S.model=m;save();drawLog();drawSide();setReady(false);$('go').textContent='Empezar con Virgilio';status('')});
 
 /* ---------- camino e instalación ---------- */
 $('road').innerHTML=F.map(f=>`<li><span class="stone">${f[0]}</span><div><b>${esc(f[1])}</b><small>${esc(f[4])}</small><em>Te llevas: ${esc(f[2])}</em><code>${esc(f[3])}</code></div></li>`).join('');
