@@ -192,6 +192,25 @@
       },
       "herramienta": "chatgpt",
       "elegido": "variante 2 (amanecer) de las opciones de ChatGPT; Gemini dio las mismas tres moods con la esfera en ambas manos (18 dic 2026)"
+    },
+    {
+      "slug": "virgilio-ingenieria-de-contexto",
+      "nombre": "Virgilio",
+      "emoji": "🎎",
+      "estado": "hecho",
+      "descripcion": "guía latinoamericano de unos 45 años con el rostro de Mauricio Ortega, gafas de montura oscura y corona de laurel",
+      "ropa": "túnica romana crema con manto ocre y vino, sandalias de cuero",
+      "objeto_firma": "una llama encendida en la palma derecha (El Fuego Entregado) mientras la izquierda señala el camino hacia arriba",
+      "acento": "pedestal tallado con \"La EneIdA\", la I y la A en naranja, sobre un mapa de la oscuridad a la luz",
+      "pose": "al pie de una escalinata neoclásica iluminada con nodos de luz, invitando a subir",
+      "expresion": "cálida y segura, media sonrisa",
+      "mood": {
+        "nombre": "subida a la luz",
+        "fondo": "sombra azul grisácea abajo a luz dorada arriba"
+      },
+      "herramienta": "gemini + chatgpt",
+      "excepciones": "rostro de Mauricio y texto \"La EneIdA\" en el pedestal, ambos pedidos por él",
+      "elegido": "cara de Gemini con pose y llama de ChatGPT 2, ropa y pergamino de ChatGPT 3; luego escalinata y podio redondo (29 dic 2026)"
     }
   ]
 }

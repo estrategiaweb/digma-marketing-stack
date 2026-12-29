@@ -36,6 +36,7 @@ Evitar: texto en la imagen, logos, fondos con paisaje o ciudad, armas, pose de s
 | ❤️‍🩹 Jane Triage | turno sereno de madrugada | gemini |
 | 📣 Chepe Pauta | montaña al anochecer | chatgpt |
 | 🎖️ Cheldon Javier | amanecer del plan | chatgpt |
+| 🎎 Virgilio | subida a la luz | gemini + chatgpt |
 
 ## Prompts listos (pegar en Gemini o ChatGPT)
 
@@ -81,6 +82,14 @@ Excepción a la regla de sin logos: el logo de ChatGPT en la base lo pidió Maur
 
 ```
 figura de colección 3D estilizada, acabado de película animada, proporciones cercanas a las reales (cabeza un poco grande), texturas de tela y cuero creíbles. Personaje: estratega latinoamericano de unos 55 años, cabello entrecano con volumen, barba de candado entrecana, gafas redondas de montura delgada. Ropa: abrigo largo índigo de cuello alto sobre suéter tejido oscuro, pantalón oscuro y botas de cuero. Sostiene una esfera de cristal en la palma derecha de la que sale una ruta de luces en espiral (el plan por fases) que señala con el índice izquierdo; ese objeto emite la luz principal cálida. Detalle naranja: pin naranja con forma de brújula en la solapa. Pose: de pie, esfera a la altura del pecho, índice sobre el primer punto de la ruta. Expresión: serena y segura, media sonrisa. cuerpo entero, de pie, centrado, ocupando 80% de la altura, sobre base redonda de piedra gastada, gris cálido, de poca altura. Mood: amanecer del plan. Fondo: azul pizarra arriba a dorado suave abajo, sin paisaje. luz principal cálida que sale del objeto firma; contraluz suave del color del mood; sombras suaves. Formato vertical 2:3 (por ejemplo 1024x1536). Sin texto, sin logos, sin parecido con personas reales ni personajes conocidos.
+```
+
+### 🎎 Virgilio
+
+Excepciones pedidas por Mauricio: el rostro es el suyo y el pedestal lleva el texto "La EneIdA".
+
+```
+figura de colección 3D estilizada, acabado de película animada, proporciones cercanas a las reales (cabeza un poco grande), texturas de tela y cuero creíbles. Personaje: Virgilio, guía latinoamericano de unos 45 años con el rostro de Mauricio Ortega (excepción pedida por él), gafas de montura oscura y corona de laurel. Ropa: túnica romana color crema con manto ocre y vino, sandalias de cuero. Sostiene en la palma derecha una llama encendida (El Fuego Entregado) y con la izquierda señala el camino hacia arriba; esa llama emite la luz principal cálida. Detalle naranja: en el pedestal a su lado está tallado "La EneIdA" con la I y la A en naranja, sobre un mapa que va de la zona oscura al camino iluminado (excepción de texto pedida por él). Pose: al pie de una escalinata neoclásica cuyos escalones se iluminan con nodos de luz hacia un edificio de columnas, invitando a subir. Expresión: cálida y segura, media sonrisa. cuerpo entero, de pie, centrado, toda la escena montada sobre base redonda de piedra gastada, gris cálido, de poca altura. Mood: subida a la luz. Fondo: de sombra azul grisácea abajo a luz dorada arriba, sin paisaje extra. luz principal cálida que sale del objeto firma; contraluz suave del color del mood; sombras suaves. Formato vertical 3:4. Sin logos, sin parecido con personajes conocidos.
 ```
 
 ## Personaje nuevo
