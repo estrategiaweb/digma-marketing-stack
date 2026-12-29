@@ -3397,6 +3397,7 @@ const KEY='virgilio-chat-v1';
 const BLANK={msgs:[],fase:0,bit:'',ents:[],model:'claude',mid:{}};
 let S=JSON.parse(JSON.stringify(BLANK));
 try{const o=JSON.parse(localStorage.getItem(KEY)||'null');if(o)S={...S,...o}}catch(e){}
+while(S.msgs.length&&S.msgs[S.msgs.length-1].r==='user')S.msgs.pop();
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 
 /* ---------- base de conocimiento ---------- */
