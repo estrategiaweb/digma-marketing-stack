@@ -4127,7 +4127,8 @@ function result(){
  $('out').value=prompt(true);
 }
 function update(){read();
- S._adj=false;if(+S.fin<+S.ini){S.fin=S.ini;S._adj=true;document.querySelectorAll('input[name=fin]').forEach(r=>r.checked=r.value===S.fin)}
+ if(+S.fin<+S.ini){S.fin=S.ini;S._adj=true;document.querySelectorAll('input[name=fin]').forEach(r=>r.checked=r.value===S.fin)}else if(S.fin!==S._lf||S.ini!==S._li)S._adj=false;
+ S._lf=S.fin;S._li=S.ini;
  $('privWarn').hidden=!PRIV.test([S.proc,S.pr,S.bit].join(' '));
  drawRuta();acta();result();save()}
 
