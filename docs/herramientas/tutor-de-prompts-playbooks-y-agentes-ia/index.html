@@ -4085,7 +4085,7 @@ function drawRuta(){
  const R=ruta();
  $('rutaCards').innerHTML=R.map(f=>`<div class="pick"><b>Paso ${f[0]} · ${esc(f[1])}</b><p>Te llevas: ${esc(f[2])}</p><small>Ejercicio ${esc(f[3])}</small></div>`).join('')+(+S.fin===6?`<div class="pick fire"><b>El Fuego Entregado</b><p>Con el paso 6 aprobado, presentas el proyecto final.</p></div>`:'');
  const w=[];
- if(+S.fin<+S.ini)w.push('El final queda antes del inicio: ajusté tu ruta para que termine donde empieza.');
+ if(S._adj)w.push('Elegiste un final antes del inicio, así que ajusté tu ruta para que termine donde empieza.');
  if(+S.ini>1&&!S.bit)w.push(`Empiezas en el paso ${S.ini} sin Bitácora. Virgilio te va a hacer una pregunta de control sobre el ejercicio ${fase(+S.ini-1)[3]} antes de seguir. Es verificación, no castigo.`);
  $('warnRuta').hidden=!w.length;$('warnRuta').innerHTML=w.map(esc).join('<br>');
 }
@@ -4098,11 +4098,11 @@ function brief(){
  if(S.bit)L.push(`\nRetomo con mi Bitácora del Viajero:\n${S.bit}`);
  L.push(`\nMI PROCESO REAL (sobre él quiero hacer todos los ejercicios)\n${S.proc||'(por definir: pregúntamelo antes de empezar)'}`);
  if(S.uso)L.push(`\nCómo uso IA hoy: ${lab(C.usos,S.uso)}`);
- L.push(`\nMI RUTA\n- Empiezo en: Fase ${a[0]} · ${a[1]}\n- Quiero llegar hasta: Fase ${b[0]} · ${b[1]}${+b[0]===6?' y presentar EL FUEGO ENTREGADO':''}\n- Entregables que quiero llevarme:\n${R.map(f=>`  · Fase ${f[0]}: ${f[2]} (ejercicio ${f[3]})`).join('\n')}`);
+ L.push(`\nMI RUTA\n- Empiezo en: Fase ${a[0]} · ${a[1]}\n- Quiero llegar hasta: Fase ${b[0]} · ${b[1]}${+b[0]===6?', y luego presentar EL FUEGO ENTREGADO':''}\n- Entregables que quiero llevarme:\n${R.map(f=>`  · Fase ${f[0]}: ${f[2]} (ejercicio ${f[3]})`).join('\n')}`);
  if(+a[0]>1&&!S.bit)L.push(`\nNo traigo Bitácora: hazme la pregunta de control de la fase anterior antes de abrir la Fase ${a[0]}.`);
  if(S.pr&&S.aud)L.push(`\nAntes de empezar:\n/audita ${S.pr}`);
  else if(S.pr)L.push(`\nEste es el prompt que uso hoy para ese proceso (no lo audites; úsalo como punto de partida):\n${S.pr}`);
- L.push(`\nCuando termine la Fase ${b[0]}, entrégame la Bitácora del Viajero y dime qué me llevo.`);
+ L.push(`\nEn cada fase que apruebe, entrégame la Bitácora del Viajero y dime qué me llevo.`);
  return L.join('\n');
 }
 const FULLHDR='\n\n========== VIRGILIO (skill completa) ==========\n\n';
@@ -4127,7 +4127,7 @@ function result(){
  $('out').value=prompt(true);
 }
 function update(){read();
- if(+S.fin<+S.ini){S.fin=S.ini;document.querySelectorAll('input[name=fin]').forEach(r=>r.checked=r.value===S.fin)}
+ S._adj=false;if(+S.fin<+S.ini){S.fin=S.ini;S._adj=true;document.querySelectorAll('input[name=fin]').forEach(r=>r.checked=r.value===S.fin)}
  $('privWarn').hidden=!PRIV.test([S.proc,S.pr,S.bit].join(' '));
  drawRuta();acta();result();save()}
 
