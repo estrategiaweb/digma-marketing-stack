@@ -503,6 +503,8 @@ details.sec label.t small{display:block}
     </div>
     <div>
       <h2 style="font-size:clamp(24px,3vw,32px)">Instalarlo en su IA</h2>
+      <div class="row" data-gh="carpeta" style="margin:6px 0 14px"><a class="btn dk" href="https://github.com/estrategiaweb/digma-marketing-stack/tree/main/nestor-wayne" target="_blank" rel="noopener">Abrir la carpeta de Néstor en GitHub</a></div>
+      <p class="note" style="margin-top:0">Descarga directa de los archivos que piden los pasos: <a href="https://github.com/estrategiaweb/digma-marketing-stack/raw/main/dist/nestor-wayne_claude.zip">nestor-wayne_claude.zip</a> (Claude y ChatGPT), <a href="https://github.com/estrategiaweb/digma-marketing-stack/raw/main/dist/nestor-wayne_raiz.zip">nestor-wayne_raiz.zip</a> (Gemini y Copilot) y <a href="https://github.com/estrategiaweb/digma-marketing-stack/blob/main/dist/nestor-wayne_SKILL_COMPLETO.md" target="_blank" rel="noopener">nestor-wayne_SKILL_COMPLETO.md</a> (cualquier IA).</p>
       <div class="tabs" role="tablist" id="tabs"></div>
       <ol class="stepsl" id="howSteps" role="tabpanel"></ol>
       <p class="note">Los menús cambian con las versiones. Si no encuentra la opción, en cualquier IA puede adjuntar el texto de Néstor completo y escribir: "Sigue las instrucciones de este archivo. Empieza."</p>
@@ -2200,7 +2202,8 @@ $('gq').addEventListener('input',drawGlos);
 /* ---------- instalar ---------- */
 const tabs=Object.keys(C.how);
 $('tabs').innerHTML=tabs.map((p,i)=>`<button type="button" role="tab" id="tab-${p}" data-p="${p}" aria-selected="${i===0}">${p}</button>`).join('');
-function setTab(p){document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.p===p));$('howSteps').setAttribute('aria-labelledby','tab-'+p);$('howSteps').innerHTML=C.how[p].map(s=>`<li>${esc(s)}</li>`).join('')}
+const GHU='https://github.com/estrategiaweb/digma-marketing-stack',GHS='nestor-wayne';const ghl=t=>t.replace(new RegExp(GHS+'(_claude\\.zip|_raiz\\.zip|_SKILL_COMPLETO\\.md)','g'),m=>`<a href="${GHU}/${/\.md$/.test(m)?'blob':'raw'}/main/dist/${m}" target="_blank" rel="noopener">${m}</a>`).replace(/COPILOT_instrucciones_agente\.md/g,m=>`<a href="${GHU}/blob/main/${GHS}/${m}" target="_blank" rel="noopener">${m}</a>`).replace(/carpeta dist\//g,`<a href="${GHU}/tree/main/dist" target="_blank" rel="noopener">carpeta dist/</a>`).replace(new RegExp('carpeta '+GHS+' ','g'),`<a href="${GHU}/tree/main/${GHS}" target="_blank" rel="noopener">carpeta ${GHS}</a> `);
+function setTab(p){document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.p===p));$('howSteps').setAttribute('aria-labelledby','tab-'+p);$('howSteps').innerHTML=C.how[p].map(s=>`<li>${ghl(esc(s))}</li>`).join('')}
 $('tabs').addEventListener('click',ev=>{const b=ev.target.closest('button');if(b)setTab(b.dataset.p)});
 setTab('Claude');
 

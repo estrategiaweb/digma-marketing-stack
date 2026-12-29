@@ -555,6 +555,8 @@ details.sec label.t small{display:block}
   <div class="wrap how">
     <div>
       <h2 id="t4">Instalarlo en tu IA</h2>
+      <div class="row" data-gh="carpeta" style="margin:6px 0 14px"><a class="btn dk" href="https://github.com/estrategiaweb/digma-marketing-stack/tree/main/remor-ia" target="_blank" rel="noopener">Abrir la carpeta de REMOR-IA en GitHub</a></div>
+      <p class="note" style="margin-top:0">Descarga directa de los archivos que piden los pasos: <a href="https://github.com/estrategiaweb/digma-marketing-stack/raw/main/dist/remor-ia_claude.zip">remor-ia_claude.zip</a> (Claude y ChatGPT), <a href="https://github.com/estrategiaweb/digma-marketing-stack/raw/main/dist/remor-ia_raiz.zip">remor-ia_raiz.zip</a> (Gemini y Copilot) y <a href="https://github.com/estrategiaweb/digma-marketing-stack/blob/main/dist/remor-ia_SKILL_COMPLETO.md" target="_blank" rel="noopener">remor-ia_SKILL_COMPLETO.md</a> (cualquier IA).</p>
       <div class="tabs" role="tablist" id="tabs"></div>
       <ol class="stepsl" id="howSteps" role="tabpanel"></ol>
       <p class="note">Los menús cambian con las versiones. Si no encuentras la opción, adjunta el texto de REMOR-IA completo en cualquier IA y escribe: "Sigue las instrucciones de este archivo. /remoria".</p>
@@ -2087,7 +2089,8 @@ document.querySelectorAll('[data-mesa]').forEach(b=>b.addEventListener('click',(
 
 /* ---------- instalar ---------- */
 const HOW=C.how;let cur=Object.keys(HOW)[0];
-function drawHow(){$('tabs').innerHTML=Object.keys(HOW).map(k=>`<button type="button" role="tab" aria-selected="${k===cur}" data-tab="${k}">${k}</button>`).join('');$('howSteps').innerHTML=HOW[cur].map(s=>`<li>${esc(s)}</li>`).join('')}
+const GHU='https://github.com/estrategiaweb/digma-marketing-stack',GHS='remor-ia';const ghl=t=>t.replace(new RegExp(GHS+'(_claude\\.zip|_raiz\\.zip|_SKILL_COMPLETO\\.md)','g'),m=>`<a href="${GHU}/${/\.md$/.test(m)?'blob':'raw'}/main/dist/${m}" target="_blank" rel="noopener">${m}</a>`).replace(/COPILOT_instrucciones_agente\.md/g,m=>`<a href="${GHU}/blob/main/${GHS}/${m}" target="_blank" rel="noopener">${m}</a>`).replace(/carpeta dist\//g,`<a href="${GHU}/tree/main/dist" target="_blank" rel="noopener">carpeta dist/</a>`).replace(new RegExp('carpeta '+GHS+' ','g'),`<a href="${GHU}/tree/main/${GHS}" target="_blank" rel="noopener">carpeta ${GHS}</a> `);
+function drawHow(){$('tabs').innerHTML=Object.keys(HOW).map(k=>`<button type="button" role="tab" aria-selected="${k===cur}" data-tab="${k}">${k}</button>`).join('');$('howSteps').innerHTML=HOW[cur].map(s=>`<li>${ghl(esc(s))}</li>`).join('')}
 $('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){cur=b.dataset.tab;drawHow()}});
 drawHow();drawFb();fill();setStep(S.step||0);update();medir();
 }

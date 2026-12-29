@@ -480,6 +480,8 @@ details.sec label.t small{display:block}
   <div class="wrap how">
     <div>
       <h2 id="t4">Llevarlo a tu IA</h2>
+      <div class="row" data-gh="carpeta" style="margin:6px 0 14px"><a class="btn dk" href="https://github.com/estrategiaweb/digma-marketing-stack/tree/main/virgilio-ingenieria-de-contexto" target="_blank" rel="noopener">Abrir la carpeta de Virgilio en GitHub</a></div>
+      <p class="note" style="margin-top:0">Descarga directa de los archivos que piden los pasos: <a href="https://github.com/estrategiaweb/digma-marketing-stack/raw/main/dist/virgilio-ingenieria-de-contexto_claude.zip">virgilio-ingenieria-de-contexto_claude.zip</a> (Claude y ChatGPT), <a href="https://github.com/estrategiaweb/digma-marketing-stack/raw/main/dist/virgilio-ingenieria-de-contexto_raiz.zip">virgilio-ingenieria-de-contexto_raiz.zip</a> (Gemini y Copilot) y <a href="https://github.com/estrategiaweb/digma-marketing-stack/blob/main/dist/virgilio-ingenieria-de-contexto_SKILL_COMPLETO.md" target="_blank" rel="noopener">virgilio-ingenieria-de-contexto_SKILL_COMPLETO.md</a> (cualquier IA).</p>
       <div class="tabs" role="tablist" id="tabs"></div>
       <ol class="stepsl" id="howSteps" role="tabpanel"></ol>
       <p class="note">Si prefieres tenerlo fijo en tu IA, los paquetes están en la <a href="https://github.com/estrategiaweb/digma-marketing-stack/tree/main/dist" target="_blank" rel="noopener">carpeta dist/ del repositorio</a>: virgilio-ingenieria-de-contexto_claude.zip, _raiz.zip y _SKILL_COMPLETO.md. Los menús de cada IA cambian seguido: si un botón no está donde dice, busca "Skills", "Habilidades" o "Conocimiento" en la configuración.</p>
@@ -3598,7 +3600,8 @@ $('reset').addEventListener('click',()=>{if(!S.msgs.length&&!S.bit)return;if(!co
 $('road').innerHTML=F.map(f=>`<li><span class="stone">${f[0]}</span><div><b>${esc(f[1])}</b><small>${esc(f[4])}</small><em>Te llevas: ${esc(f[2])}</em><code>${esc(f[3])}</code></div></li>`).join('');
 $('fuegos').innerHTML=C.fuegos.map((t,i)=>`<li><b>Fuego ${i+1}</b> ${esc(t)}</li>`).join('');
 const HOW=C.how;let cur=Object.keys(HOW)[0];
-function drawHow(){$('tabs').innerHTML=Object.keys(HOW).map(k=>`<button type="button" role="tab" aria-selected="${k===cur}" data-tab="${k}">${k}</button>`).join('');$('howSteps').innerHTML=HOW[cur].map(s=>`<li>${esc(s)}</li>`).join('')}
+const GHU='https://github.com/estrategiaweb/digma-marketing-stack',GHS='virgilio-ingenieria-de-contexto';const ghl=t=>t.replace(new RegExp(GHS+'(_claude\\.zip|_raiz\\.zip|_SKILL_COMPLETO\\.md)','g'),m=>`<a href="${GHU}/${/\.md$/.test(m)?'blob':'raw'}/main/dist/${m}" target="_blank" rel="noopener">${m}</a>`).replace(/COPILOT_instrucciones_agente\.md/g,m=>`<a href="${GHU}/blob/main/${GHS}/${m}" target="_blank" rel="noopener">${m}</a>`).replace(/carpeta dist\//g,`<a href="${GHU}/tree/main/dist" target="_blank" rel="noopener">carpeta dist/</a>`).replace(new RegExp('carpeta '+GHS+' ','g'),`<a href="${GHU}/tree/main/${GHS}" target="_blank" rel="noopener">carpeta ${GHS}</a> `);
+function drawHow(){$('tabs').innerHTML=Object.keys(HOW).map(k=>`<button type="button" role="tab" aria-selected="${k===cur}" data-tab="${k}">${k}</button>`).join('');$('howSteps').innerHTML=HOW[cur].map(s=>`<li>${ghl(esc(s))}</li>`).join('')}
 $('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){cur=b.dataset.tab;drawHow()}});
 drawHow();
 
