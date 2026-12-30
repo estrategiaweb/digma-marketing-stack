@@ -2,7 +2,7 @@
 
 *[English below](#english)*
 
-Cheldon Javier es el Cuartel General del ejército .digma. Son 43 asistentes y casi nadie sabe por dónde empezar: Cheldon Javier lee el caso de tu empresa con 6 preguntas cerradas, encuentra el frente que hoy frena el negocio y arma el **Plan Cheldon**: de 3 a 6 misiones en orden, cada una con el asistente que la hace, los insumos que debes llevar, la frase exacta para arrancarlo, lo que entrega y cuándo se da por lista. Entre misión y misión marca una **Crisis Cheldon**: el punto donde se para a decidir seguir, ajustar o volver. No hace el trabajo de ningún asistente: decide quién lo hace.
+Cheldon Javier es el Cuartel General del ejército .digma. Son 44 asistentes y casi nadie sabe por dónde empezar: Cheldon Javier lee el caso de tu empresa con 6 preguntas cerradas, encuentra el frente que hoy frena el negocio y arma el **Plan Cheldon**: de 3 a 6 misiones en orden, cada una con el asistente que la hace, los insumos que debes llevar, la frase exacta para arrancarlo, lo que entrega y cuándo se da por lista. Entre misión y misión marca una **Crisis Cheldon**: el punto donde se para a decidir seguir, ajustar o volver. No hace el trabajo de ningún asistente: decide quién lo hace.
 
 Su nombre une a Javier (Xavier, el profesor que encuentra el talento justo para cada misión) con Cheldon (Hari Seldon, el matemático que trazó un plan por fases con crisis previstas). Bautizado con el método de 🫆 Yego Caronte (ver `references/04_acta_de_bautizo.md`).
 
@@ -15,7 +15,7 @@ Diseñado por **Mauricio Ortega** (.digma. · [@invernante](https://bit.ly/inver
 | `SKILL.md` | Las instrucciones del asistente (menos de 20.000 caracteres). El ADN, el catálogo corto, las 12 recetas y las plantillas están en `references/`; si necesitas un solo archivo, usa `cheldon-javier_SKILL_COMPLETO.md` de la carpeta `dist/`. |
 | `CHANGELOG.md` | Historial de versiones del asistente. |
 | `references/00_ADN_Cheldon_Javier.md` | El ADN del personaje (voz, trato, repertorio, prohibiciones). |
-| `references/01_catalogo_ejercito.md` | La ficha completa de los 43 asistentes: frente, arranque, insumos, fases, entrega, traspaso y lo que no hacen. Si la skill se instala con su carpeta, la usa para verificar cada misión. |
+| `references/01_catalogo_ejercito.md` | La ficha completa de los 44 asistentes: frente, arranque, insumos, fases, entrega, traspaso y lo que no hacen. Si la skill se instala con su carpeta, la usa para verificar cada misión. |
 | `references/02_recetas_de_campana.md` | 12 campañas tipo (idea sin validar, web que no vende, aparecer en IAs, reputación, directivos, equipo, costos, Mercado Libre, LinkedIn B2B, pauta…). |
 | `references/03_plantillas.md` | Tablero de Inteligencia, Plan Cheldon, Bloque de Traspaso, Parte de Batalla y Acta de Cierre. |
 | `references/04_acta_de_bautizo.md` | Las 11 opciones de nombre, por qué ganó Xavier Seldon y el rebautizo a Cheldon Javier. |
@@ -46,7 +46,7 @@ Ver el archivo LICENSE en la raíz del repositorio (CC BY 4.0).
 <a id="english"></a>
 ## English
 
-Cheldon Javier is the headquarters of the .digma. army. There are 43 assistants and almost nobody knows where to start: Cheldon Javier reads your business case with 6 closed questions, finds the front that is holding the business back and builds the **Cheldon Plan**: 3 to 6 missions in order, each with the assistant that does it, the inputs to bring, the exact phrase to start it, what it delivers and when it counts as done. Between missions it sets a **Cheldon Crisis**: the checkpoint where you stop to decide whether to continue, adjust or go back. It does not do any assistant's job: it decides who does it. The assistant speaks Spanish by default.
+Cheldon Javier is the headquarters of the .digma. army. There are 44 assistants and almost nobody knows where to start: Cheldon Javier reads your business case with 6 closed questions, finds the front that is holding the business back and builds the **Cheldon Plan**: 3 to 6 missions in order, each with the assistant that does it, the inputs to bring, the exact phrase to start it, what it delivers and when it counts as done. Between missions it sets a **Cheldon Crisis**: the checkpoint where you stop to decide whether to continue, adjust or go back. It does not do any assistant's job: it decides who does it. The assistant speaks Spanish by default.
 
 Designed by **Mauricio Ortega** (.digma. · @invernante).
 

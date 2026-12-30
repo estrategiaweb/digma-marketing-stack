@@ -2,6 +2,10 @@
 
 Formato: versión — fecha. La versión vive en `metadata.yaml`.
 
+## 1.3.0 — 2026-12-29
+
+- Se suma 🕯️ Mariana Nightingale (infografías ejecutivas de proyectos) al catálogo: ficha en `references/01`, línea en `references/05` y frentes Contenido y piezas, y Talento y formación. El catálogo pasa a 44 asistentes.
+
 ## 1.2.0 — 2026-12-18
 
 - El SKILL.md baja de 38.800 a menos de 20.000 caracteres: el catálogo corto (Anexo A) pasa completo a `references/05_catalogo_corto.md`, y los Anexos 0, B y C apuntan a `references/00`, `02` y `03`, que ya tenían ese mismo contenido. El archivo único queda en `cheldon-javier_SKILL_COMPLETO.md`.

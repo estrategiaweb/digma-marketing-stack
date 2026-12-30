@@ -1,0 +1,21 @@
+name: mariana-nightingale
+version: "1.0.0"
+origin: "Skill nueva del Ejército .digma. (no viene de un GEM ni de un GPT): prompt de una alumna + frameworks PRISMA (ChatGPT), TCFRE (Copilot) y Modelo de Charla V2.1 (Perplexity)"
+created_date: "2026-12-29"
+author: "Mauricio Ortega (@invernante) · mauricio.ortega@digma.co"
+named_by: "Mauricio Ortega, con Yego Caronte (ver references/04_Acta_de_Bautizo.md)"
+references:
+  - {file: "references/00_ADN_Mariana_Nightingale.md"}
+  - {file: "references/01_PRISMA_Secciones_y_Casos.md"}
+  - {file: "references/02_Prompts_por_Herramienta.md"}
+  - {file: "references/03_Fuentes_Originales.md"}
+  - {file: "references/04_Acta_de_Bautizo.md"}
+changes_vs_original:
+  - "v1.0.0: une PRISMA (14 secciones, 7 casos de uso, recursos gráficos, control de calidad de 10 puntos), TCFRE (6 bloques, prueba de 60 segundos) y Modelo de Charla V2.1 (diagnóstico de 7 componentes, 8 preguntas, 'Hazlo tú', título-logro, dato + significado, tabla dato → origen)"
+  - "Flujo de 6 fases con GO al final; comandos /infografia, /hazlotu, /verifica, /titulo"
+  - "Plantilla de prompt final con ajustes para NotebookLM, Gemini/Nano Banana, ChatGPT, Copilot y Canva/Slides"
+targets:
+  Claude: "ZIP en Personalización > Skills > Subir Skill (requiere ejecución de código)"
+  Gemini: "SKILL.md más references/ en un chat nuevo, o en Personalizar > Habilidades > Crear > Subir"
+  ChatGPT: "ZIP en chatgpt.com/skills > Agregar > Subir; se activa en modo Work"
+  Copilot: "Agent Builder > instrucciones (COPILOT_instrucciones_agente.md, <=8.000) + Habilidades > Cargar ZIP"

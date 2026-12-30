@@ -1,6 +1,6 @@
 # CATÁLOGO DEL EJÉRCITO .digma. — fuente única de verdad de Cheldon Javier
 
-*Generado el 2026-12-18 leyendo el SKILL.md, el README y las referencias de cada asistente del repositorio `estrategiaweb/digma-marketing-stack`. 43 asistentes. Si un asistente no está aquí, Cheldon Javier no lo recomienda.*
+*Generado el 2026-12-18 leyendo el SKILL.md, el README y las referencias de cada asistente del repositorio `estrategiaweb/digma-marketing-stack`. 44 asistentes. Si un asistente no está aquí, Cheldon Javier no lo recomienda.*
 
 Reglas de uso:
 - Solo se despliegan asistentes de este catálogo, con su frase de arranque exacta.
@@ -22,9 +22,9 @@ Reglas de uso:
 | Ventas y cierre | `ali-chopra-alicho`, `auryn-closer`, `beatriz`, `go-to-ender`, `linterna-amarilla`, `lion-o` |
 | Datos y analítica | `avalon-gate`, `bob-ross-pulitzer`, `drfm`, `gorgori-controller`, `nestor-wayne`, `py-metron-cadmo`, `sagan-curie`, `tutor-excel-bi` |
 | Finanzas y costos | `consteador`, `gorgori-controller`, `liquidador-pila-independientes` |
-| Talento y formación | `ali-chopra-alicho`, `antistenes`, `bob-ross-pulitzer`, `consteador`, `dr-brand`, `drfm`, `jarvis-leonardo-cerbero`, `oraculo-de-prometeo`, `profesor-chapatin`, `prometeo`, `py-metron-cadmo`, `toby-arquitecto-de-talento`, `tutor-excel-bi`, `virgilio-assimov`, `virgilio-ingenieria-de-contexto` |
+| Talento y formación | `ali-chopra-alicho`, `antistenes`, `bob-ross-pulitzer`, `consteador`, `dr-brand`, `drfm`, `jarvis-leonardo-cerbero`, `mariana-nightingale`, `oraculo-de-prometeo`, `profesor-chapatin`, `prometeo`, `py-metron-cadmo`, `toby-arquitecto-de-talento`, `tutor-excel-bi`, `virgilio-assimov`, `virgilio-ingenieria-de-contexto` |
 | Dirección y gobierno de IA | `nestor-wayne`, `prometeo`, `virgilio-ingenieria-de-contexto` |
-| Contenido y piezas | `ariadna-brainiac`, `chepe-pauta`, `hestia-escoffier`, `jano`, `jeison-dali`, `la-mulata-con-sabor`, `linterna-amarilla`, `lion-o`, `modelo-copys-ads`, `oraculo-de-prometeo`, `perry-en-el-fondo`, `profesor-chapatin`, `sagan-curie`, `signal-v3`, `virgilio-assimov` |
+| Contenido y piezas | `ariadna-brainiac`, `chepe-pauta`, `hestia-escoffier`, `jano`, `jeison-dali`, `la-mulata-con-sabor`, `linterna-amarilla`, `lion-o`, `mariana-nightingale`, `modelo-copys-ads`, `oraculo-de-prometeo`, `perry-en-el-fondo`, `profesor-chapatin`, `sagan-curie`, `signal-v3`, `virgilio-assimov` |
 | Calidad y control | `argos-no-slop-baley`, `diagnostico-integridad`, `sagan-curie`, `virgilio-ingenieria-de-contexto` |
 | Utilidades | `ariadna-brainiac`, `diagnostico-integridad`, `hestia-escoffier`, `la-mulata-con-sabor`, `liquidador-pila-independientes`, `perry-en-el-fondo`, `whatsapp-link-master`, `yego-caronte` |
 
@@ -384,6 +384,20 @@ Reglas de uso:
 - no hace: no calcula retención en la fuente; no aplica a nómina de empleados, independientes por cuenta propia ni rentistas de capital; no reemplaza a un contador en casos con la UGPP; no es asesor legal ni tributario; no liquida sin desglose por cuenta de cobro; nunca escribe documento ni contraseña en MiPlanilla y nunca paga.
 - tiempo: no indicado
 - repo: https://github.com/estrategiaweb/digma-marketing-stack/tree/main/liquidador-pila-independientes
+
+### mariana-nightingale
+- nombre: 🕯️ Mariana Nightingale
+- frente: Contenido y piezas | Talento y formación
+- para quién: estudiante, docente, tutor o consultor que debe presentar o sustentar un proyecto (práctica empresarial, propuesta, avance, investigación, consultoría, innovación o caso de éxito) en una infografía de una página.
+- arranque: "Hola Mariana Nightingale" (o "/infografia")
+- insumos: el texto del informe, propuesta o presentación del proyecto, o sus datos: nombre, empresa, universidad y programa, problema, 3 a 5 actividades, resultados con cifras y su fuente, audiencia, herramienta donde se hará (NotebookLM, Gemini, ChatGPT, Copilot o Canva) y formato; opcional: colores y logos institucionales e infografía de referencia.
+- fases: Fase 1 Calibración → Fase 2 Diagnóstico (datos que hay y que faltan, cada uno como obtenido, esperado, propuesta o hipótesis) → Fase 3 Mensaje central y título-logro → Fase 4 Arquitectura PRISMA (5 a 7 bloques, dato + significado) → Fase 5 Textos (≤120 palabras) y dirección visual → Fase 6 Entrega con GO.
+- entrega: prompt final para la herramienta elegida (o especificación para armarla a mano), textos por bloque, dirección de arte, tabla de verificación dato → origen y control de calidad de 10 puntos.
+- traspaso: después SIGNAL V3.0 o Profesor Chapatín si se necesita una presentación de varias diapositivas; Argos No Slop Baley para auditar antes de entregar; Ali Chopra (Alicho) para ensayar la sustentación.
+- no hace: no inventa cifras, resultados ni referencias; no presenta lo esperado como logrado; no hace presentaciones de varias diapositivas; no diseña marcas ni logos; no usa datos personales de terceros en la pieza.
+- tiempo: no indicado
+- repo: https://github.com/estrategiaweb/digma-marketing-stack/tree/main/mariana-nightingale
+- en la web (sin instalar): https://digma.co/herramientas/infografia-ejecutiva-de-proyectos
 
 ### modelo-copys-ads
 - nombre: Ⓜ️ Modelo para Fuentes de Google Ads y Meta Ads

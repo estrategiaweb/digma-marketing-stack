@@ -211,6 +211,25 @@
       "herramienta": "gemini + chatgpt",
       "excepciones": "rostro de Mauricio y texto \"La EneIdA\" en el pedestal, ambos pedidos por él",
       "elegido": "cara de Gemini con pose y llama de ChatGPT 2, ropa y pergamino de ChatGPT 3; luego escalinata y podio redondo (29 dic 2026)"
+    },
+    {
+      "slug": "mariana-nightingale",
+      "nombre": "Mariana Nightingale",
+      "emoji": "🕯️",
+      "estado": "hecho",
+      "descripcion": "diseñadora de información latinoamericana de unos 30 años, trenza larga oscura sobre el hombro, expresión serena",
+      "ropa": "chaqueta de lino crema remangada, camiseta negra, jean azul oscuro con correa café y tenis blancos",
+      "objeto_firma": "farol de latón en alto (la dama de la lámpara) junto a una rosa de datos de pétalos de colores, y una hoja con bloques de colores (la infografía de una página)",
+      "acento": "pin naranja redondo en la solapa",
+      "pose": "de pie, farol en alto, hoja en la otra mano",
+      "expresion": "serena y segura",
+      "mood": {
+        "nombre": "noche de estudio con farol",
+        "fondo": "degradado azul índigo con retícula tenue"
+      },
+      "base": "podio redondo de colección con la rosa de pétalos de colores brillando bajo sus pies",
+      "herramienta": "gemini + chatgpt",
+      "elegido": "cara y trenza de la opción 3 de Gemini, ropa de la 2 de ChatGPT y podio de ChatGPT, rehecho en Gemini en vertical (29 dic 2026)"
     }
   ]
 }

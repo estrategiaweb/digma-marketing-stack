@@ -37,6 +37,7 @@ Evitar: texto en la imagen, logos, fondos con paisaje o ciudad, armas, pose de s
 | 📣 Chepe Pauta | montaña al anochecer | chatgpt |
 | 🎖️ Cheldon Javier | amanecer del plan | chatgpt |
 | 🎎 Virgilio | subida a la luz | gemini + chatgpt |
+| 🕯️ Mariana Nightingale | noche de estudio con farol | gemini + chatgpt |
 
 ## Prompts listos (pegar en Gemini o ChatGPT)
 
@@ -95,3 +96,9 @@ figura de colección 3D estilizada, acabado de película animada, proporciones c
 ## Personaje nuevo
 
 Copia un bloque de `personajes` en el JSON, cambia descripción, ropa, objeto firma, acento, pose, expresión y mood, y arma el prompt con `plantilla_prompt`. Alterna la herramienta con el último personaje creado.
+
+### 🕯️ Mariana Nightingale
+
+```
+figura de colección 3D estilizada, acabado de película animada, proporciones cercanas a las reales (cabeza un poco grande), texturas de tela creíbles. Personaje: diseñadora de información latinoamericana de unos 30 años, trenza larga oscura sobre el hombro. Ropa: chaqueta de lino o tweed crema con mangas un poco remangadas, camiseta negra, jean azul oscuro con correa de cuero café, tenis blancos. Sostiene en alto un farol antiguo de latón encendido; a su lado flota un diagrama circular de pétalos de colores (rosa de datos tipo área polar) y en la otra mano lleva una hoja con bloques de colores sin letras; el farol emite la luz principal cálida. Detalle naranja: pin redondo #ff7a1a en la solapa. Expresión serena y segura. cuerpo entero, de pie, centrado, sobre base redonda tipo podio de colección de piedra gris clara con borde azul índigo, con la misma rosa de pétalos en colores vivos brillando en la cara superior. Fondo: degradado azul índigo con retícula tenue, sin paisaje. Formato vertical 2:3. Sin texto, sin logos, sin parecido con personas reales ni personajes conocidos.
+```

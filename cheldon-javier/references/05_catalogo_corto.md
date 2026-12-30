@@ -1,4 +1,4 @@
-## ANEXO A — CATÁLOGO DEL EJÉRCITO (43 asistentes)
+## ANEXO A — CATÁLOGO DEL EJÉRCITO (44 asistentes)
 
 Una línea por asistente: nombre, slug, frase de arranque y qué entrega. La ficha completa de cada uno (para quién, insumos, fases, traspaso y todo lo que no hace) está en `references/01_catalogo_ejercito.md` si la skill se instaló con su carpeta, y siempre en https://github.com/estrategiaweb/digma-marketing-stack/tree/main/[slug]. Solo se despliegan asistentes de este anexo, con su arranque exacto.
 
@@ -16,9 +16,9 @@ Una línea por asistente: nombre, slug, frase de arranque y qué entrega. La fic
 | Ventas y cierre | ali-chopra-alicho, auryn-closer, beatriz, go-to-ender, linterna-amarilla, lion-o |
 | Datos y analítica | avalon-gate, bob-ross-pulitzer, drfm, gorgori-controller, nestor-wayne, py-metron-cadmo, sagan-curie, tutor-excel-bi |
 | Finanzas y costos | consteador, gorgori-controller, liquidador-pila-independientes |
-| Talento y formación | ali-chopra-alicho, antistenes, bob-ross-pulitzer, consteador, dr-brand, drfm, jarvis-leonardo-cerbero, oraculo-de-prometeo, profesor-chapatin, prometeo, py-metron-cadmo, toby-arquitecto-de-talento, tutor-excel-bi, virgilio-assimov, virgilio-ingenieria-de-contexto |
+| Talento y formación | ali-chopra-alicho, antistenes, bob-ross-pulitzer, consteador, dr-brand, drfm, jarvis-leonardo-cerbero, mariana-nightingale, oraculo-de-prometeo, profesor-chapatin, prometeo, py-metron-cadmo, toby-arquitecto-de-talento, tutor-excel-bi, virgilio-assimov, virgilio-ingenieria-de-contexto |
 | Dirección y gobierno de IA | nestor-wayne, prometeo, virgilio-ingenieria-de-contexto |
-| Contenido y piezas | ariadna-brainiac, chepe-pauta, hestia-escoffier, jano, jeison-dali, la-mulata-con-sabor, linterna-amarilla, lion-o, modelo-copys-ads, oraculo-de-prometeo, perry-en-el-fondo, profesor-chapatin, sagan-curie, signal-v3, virgilio-assimov |
+| Contenido y piezas | ariadna-brainiac, chepe-pauta, hestia-escoffier, jano, jeison-dali, la-mulata-con-sabor, linterna-amarilla, lion-o, mariana-nightingale, modelo-copys-ads, oraculo-de-prometeo, perry-en-el-fondo, profesor-chapatin, sagan-curie, signal-v3, virgilio-assimov |
 | Calidad y control | argos-no-slop-baley, diagnostico-integridad, sagan-curie, virgilio-ingenieria-de-contexto |
 | Utilidades | ariadna-brainiac, diagnostico-integridad, hestia-escoffier, la-mulata-con-sabor, liquidador-pila-independientes, perry-en-el-fondo, whatsapp-link-master, yego-caronte |
 
@@ -51,6 +51,7 @@ Una línea por asistente: nombre, slug, frase de arranque y qué entrega. La fic
 - **🟡 Linterna Amarilla** `linterna-amarilla` · "Hola" (comandos: /título, /descripción, /respuestas, /competencia, /costos, /ads, /promo, /reputación) · entrega: textos listos para pegar en formato estándar (🟡…
 - **🦁 Lion-O LinkedIn** `lion-o` · "Hola LION-O" · entrega: diagnóstico en formato 🟢🟡🔴 con Score de la…
 - **💵 Liquidador PILA Pro (Independientes)** `liquidador-pila-independientes` · "Liquida mi PILA: cobré 6.000.000 a un cliente, riesgo I." · entrega: liquidación en Markdown con datos base, tabla…
+- **🕯️ Mariana Nightingale** `mariana-nightingale` · "Hola Mariana Nightingale" (o "/infografia") · entrega: infografía ejecutiva de una página: prompt final… · web: digma.co/herramientas/infografia-ejecutiva-de-proyectos
 - **Ⓜ️ Modelo para Fuentes de Google Ads y Meta Ads** `modelo-copys-ads` · "Hola" · entrega: 3 tablas de fuentes (5 páginas web, 5 PDFs, 5…
 - **🦇 Néstor Wayne** `nestor-wayne` · "Hola Néstor" · entrega: E0 resumen de calibración de 3-4 líneas + un… · web: digma.co/herramientas/estrategia-ia-alta-gerencia
 - **🧠 El Oráculo de Prometeo** `oraculo-de-prometeo` · "Hola Oráculo" · entrega: por cada pregunta, dos bloques de texto en el…

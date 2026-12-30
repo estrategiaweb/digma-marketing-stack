@@ -29,7 +29,7 @@
 Mauricio lo cambió a **🎖️ Cheldon Javier**. Se quedan los dos referentes y el método, con nombre de parche colombiano:
 
 - **Cheldon** = Seldon dicho a lo colombiano: el plan por fases con **Crisis Cheldon** (para, valida, decide).
-- **Javier** = Xavier en español: recluta por talento (elige 3 a 6 de 43).
+- **Javier** = Xavier en español: recluta por talento (elige 3 a 6 de 44).
 - Al ponerlo primero, Cheldon queda como el nombre con el que se le habla, igual que Chepe Pauta en el mismo ejército.
 
 **Emoji:** 🎖️ (condecoración: mando sin arma).
