@@ -969,7 +969,7 @@ function drawSide(){
 }
 function setReady(on){
   $('startBox').hidden=on;$('msg').disabled=$('send').disabled=!on;
-  $('who').textContent=on?'en línea':'tu guía';
+  $('who').textContent=on?'en línea':'tu diseñadora';
 }
 const status=t=>{$('status').textContent=t||''};
 
@@ -1057,7 +1057,7 @@ $('reset').addEventListener('click',()=>{if(!S.msgs.length&&!S.bit)return;if(!co
 
 /* ---------- camino e instalación ---------- */
 $('road').innerHTML=F.map(f=>`<li><span class="stone">${f[0]}</span><div><b>${esc(f[1])}</b><small>${esc(f[4])}</small><em>Te llevas: ${esc(f[2])}</em></div></li>`).join('');
-$('fuegos').innerHTML=C.fuegos.map((t,i)=>{const p=t.split(': ');return`<li><b>${esc(p[0])}</b> ${esc(p[1]||'')}</li>`}).join('');
+$('fuegos').innerHTML=C.fuegos.map((t,i)=>{const p=t.split(': ');return`<li><b>${esc(p[0])}:</b> ${esc(p[1]||'')}</li>`}).join('');
 const HOW=C.how;let cur=Object.keys(HOW)[0];
 const GHU='https://github.com/estrategiaweb/digma-marketing-stack',GHS='mariana-nightingale';const ghl=t=>t.replace(new RegExp(GHS+'(_claude\\.zip|_raiz\\.zip|_SKILL_COMPLETO\\.md)','g'),m=>`<a href="${GHU}/${/\.md$/.test(m)?'blob':'raw'}/main/dist/${m}" target="_blank" rel="noopener">${m}</a>`).replace(/COPILOT_instrucciones_agente\.md/g,m=>`<a href="${GHU}/blob/main/${GHS}/${m}" target="_blank" rel="noopener">${m}</a>`).replace(/carpeta dist\//g,`<a href="${GHU}/tree/main/dist" target="_blank" rel="noopener">carpeta dist/</a>`).replace(new RegExp('carpeta '+GHS+' ','g'),`<a href="${GHU}/tree/main/${GHS}" target="_blank" rel="noopener">carpeta ${GHS}</a> `);
 function drawHow(){$('tabs').innerHTML=Object.keys(HOW).map(k=>`<button type="button" role="tab" aria-selected="${k===cur}" data-tab="${k}">${k}</button>`).join('');$('howSteps').innerHTML=HOW[cur].map(s=>`<li>${ghl(esc(s))}</li>`).join('')}
